@@ -1,0 +1,15 @@
+{
+ "rest": 217,
+ "blinks": 4,
+ "talk": {
+  "ch": 8,
+  "minOpen": 209,
+  "maxClosed": 217
+ },
+ "talking": {
+  "ch": 16,
+  "minOpen": 209,
+  "maxClosed": 217
+ },
+ "after": 217
+}
