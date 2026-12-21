@@ -1,0 +1,483 @@
+{
+ "runtime": "@rive-app/canvas-single@2.61.0",
+ "artboards": [
+  "mascot"
+ ],
+ "checks": {
+  "idle-20s": {
+   "frames": 1200,
+   "maxDiffPixels": 0,
+   "faceMoved": 6551,
+   "gestures": []
+  },
+  "gap0": {
+   "frames": 25,
+   "maxDiffPixels": 0,
+   "faceMoved": 6551,
+   "gestures": []
+  },
+  "blink-0": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 9885,
+   "gestures": []
+  },
+  "gap1": {
+   "frames": 32,
+   "maxDiffPixels": 0,
+   "faceMoved": 6551,
+   "gestures": []
+  },
+  "blink-1": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap2": {
+   "frames": 39,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "blink-2": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap3": {
+   "frames": 46,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "blink-3": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap4": {
+   "frames": 53,
+   "maxDiffPixels": 0,
+   "faceMoved": 6551,
+   "gestures": []
+  },
+  "blink-4": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 9127,
+   "gestures": []
+  },
+  "gap5": {
+   "frames": 60,
+   "maxDiffPixels": 0,
+   "faceMoved": 6551,
+   "gestures": []
+  },
+  "blink-5": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap6": {
+   "frames": 67,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "blink-6": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap7": {
+   "frames": 74,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "blink-7": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap8": {
+   "frames": 81,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "blink-8": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "gap9": {
+   "frames": 88,
+   "maxDiffPixels": 0,
+   "faceMoved": 9127,
+   "gestures": []
+  },
+  "blink-9": {
+   "frames": 16,
+   "maxDiffPixels": 0,
+   "faceMoved": 6923,
+   "gestures": []
+  },
+  "look-move": {
+   "frames": 4,
+   "maxDiffPixels": 0,
+   "faceMoved": 160,
+   "gestures": []
+  },
+  "look 0,0": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "look -1,-1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 480,
+   "gestures": []
+  },
+  "look 0,-1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "look 1,-1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 160,
+   "gestures": []
+  },
+  "look -1,0": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 459,
+   "gestures": []
+  },
+  "look 1,0": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 6711,
+   "gestures": []
+  },
+  "look -1,1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 7041,
+   "gestures": []
+  },
+  "look 0,1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 6778,
+   "gestures": []
+  },
+  "look 1,1": {
+   "frames": 12,
+   "maxDiffPixels": 0,
+   "faceMoved": 160,
+   "gestures": []
+  },
+  "settle": {
+   "frames": 30,
+   "maxDiffPixels": 0,
+   "faceMoved": 160,
+   "gestures": []
+  },
+  "after-talk0": {
+   "frames": 30,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "talk-0": {
+   "gestures": [
+    "Present"
+   ],
+   "gestureFrames": 121,
+   "faceDiffVsBase": 0,
+   "faceMoved": 9885
+  },
+  "after-talk1": {
+   "frames": 30,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "talk-1": {
+   "gestures": [
+    "Shrug"
+   ],
+   "gestureFrames": 121,
+   "faceDiffVsBase": 0,
+   "faceMoved": 8281
+  },
+  "after-talk2": {
+   "frames": 30,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "talk-2": {
+   "gestures": [
+    "Shrug"
+   ],
+   "gestureFrames": 121,
+   "faceDiffVsBase": 0,
+   "faceMoved": 6551
+  },
+  "after-talk3": {
+   "frames": 30,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "talk-3": {
+   "gestures": [
+    "Victory"
+   ],
+   "gestureFrames": 121,
+   "faceDiffVsBase": 0,
+   "faceMoved": 6551
+  },
+  "talking": {
+   "seconds": 40,
+   "sequence": [
+    "Shrug",
+    "Wave",
+    "Index",
+    "Present",
+    "Point",
+    "Present",
+    "Point",
+    "Victory",
+    "Point",
+    "Victory",
+    "Shrug",
+    "Point",
+    "Shrug",
+    "Point",
+    "Shrug",
+    "Present",
+    "Index",
+    "Wave",
+    "Victory",
+    "Wave"
+   ],
+   "distinct": [
+    "Shrug",
+    "Wave",
+    "Index",
+    "Present",
+    "Point",
+    "Victory"
+   ],
+   "adjacentRepeats": 0,
+   "faceDiffVsBase": 0,
+   "faceMoved": 9885
+  },
+  "offMidGesture": [
+   {
+    "offset": 5,
+    "diffBefore": 27756,
+    "diffTwoFramesAfter": 0,
+    "maxDiffNext2s": 0
+   },
+   {
+    "offset": 40,
+    "diffBefore": 31424,
+    "diffTwoFramesAfter": 0,
+    "maxDiffNext2s": 0
+   },
+   {
+    "offset": 77,
+    "diffBefore": 28670,
+    "diffTwoFramesAfter": 0,
+    "maxDiffNext2s": 0
+   },
+   {
+    "offset": 119,
+    "diffBefore": 33265,
+    "diffTwoFramesAfter": 0,
+    "maxDiffNext2s": 0
+   },
+   {
+    "offset": 150,
+    "diffBefore": 33126,
+    "diffTwoFramesAfter": 0,
+    "maxDiffNext2s": 0
+   }
+  ],
+  "off-5": {
+   "frames": 120,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "off-40": {
+   "frames": 120,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  },
+  "off-77": {
+   "frames": 120,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "off-119": {
+   "frames": 120,
+   "maxDiffPixels": 0,
+   "faceMoved": 0,
+   "gestures": []
+  },
+  "off-150": {
+   "frames": 120,
+   "maxDiffPixels": 0,
+   "faceMoved": 3334,
+   "gestures": []
+  }
+ },
+ "corners": [
+  0,
+  0,
+  0
+ ],
+ "look": [
+  {
+   "want": [
+    0,
+    0
+   ],
+   "got": [
+    0,
+    0
+   ]
+  },
+  {
+   "want": [
+    -1,
+    -1
+   ],
+   "got": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "want": [
+    0,
+    -1
+   ],
+   "got": [
+    0,
+    -1
+   ]
+  },
+  {
+   "want": [
+    1,
+    -1
+   ],
+   "got": [
+    1,
+    -1
+   ]
+  },
+  {
+   "want": [
+    -1,
+    0
+   ],
+   "got": [
+    -1,
+    0
+   ]
+  },
+  {
+   "want": [
+    1,
+    0
+   ],
+   "got": [
+    1,
+    0
+   ]
+  },
+  {
+   "want": [
+    -1,
+    1
+   ],
+   "got": [
+    -1,
+    1
+   ]
+  },
+  {
+   "want": [
+    0,
+    1
+   ],
+   "got": [
+    0,
+    1
+   ]
+  },
+  {
+   "want": [
+    1,
+    1
+   ],
+   "got": [
+    1,
+    1
+   ]
+  }
+ ],
+ "sequencesAcrossReloads": [
+  [
+   "Point",
+   "Index",
+   "Point",
+   "Present",
+   "Index",
+   "Shrug",
+   "Wave",
+   "Shrug"
+  ],
+  [
+   "Point",
+   "Wave",
+   "Present",
+   "Shrug",
+   "Index",
+   "Wave",
+   "Present",
+   "Shrug"
+  ],
+  [
+   "Present",
+   "Shrug",
+   "Index",
+   "Present",
+   "Victory",
+   "Point",
+   "Index",
+   "Victory"
+  ]
+ ]
+}

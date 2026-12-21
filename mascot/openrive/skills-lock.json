@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "openrive-create-animation": {
+      "commit": "55775067f358f85e30d2ffca7550e71a9bc17543",
+      "computedHash": "8a749b653965a35184197276c964573ead3accc98f27beef6acd51e244d7a575",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/openrive-create-animation/SKILL.md",
+      "source": "UpstandPlatform/OpenRive",
+      "sourceType": "github"
+    },
+    "openrive-embed-animation": {
+      "commit": "55775067f358f85e30d2ffca7550e71a9bc17543",
+      "computedHash": "08270c6822ac61613e5a4c72ae4110da592264a7ba6e527edc708bf3969f8d79",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/openrive-embed-animation/SKILL.md",
+      "source": "UpstandPlatform/OpenRive",
+      "sourceType": "github"
+    },
+    "openrive-verify-animation": {
+      "commit": "55775067f358f85e30d2ffca7550e71a9bc17543",
+      "computedHash": "cb10818b757a4f781c997f9adf004fd1ca01ab0b7d7c97e4a2b019eb6bb604c7",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/openrive-verify-animation/SKILL.md",
+      "source": "UpstandPlatform/OpenRive",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

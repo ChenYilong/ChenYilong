@@ -1,0 +1,210 @@
+{
+ "runtime": "@rive-app/canvas-single@2.61.0",
+ "contents": {
+  "artboards": [
+   {
+    "name": "mascot",
+    "animations": [
+     "BlinkIdle",
+     "Blink",
+     "MouthIdle",
+     "Phrase",
+     "Talking",
+     "LookL",
+     "LookC",
+     "LookR",
+     "LookU",
+     "LookM",
+     "LookD"
+    ],
+    "stateMachines": [
+     {
+      "name": "State Machine 1",
+      "inputs": []
+     }
+    ]
+   }
+  ]
+ },
+ "props": [
+  {
+   "name": "blink",
+   "type": "trigger"
+  },
+  {
+   "name": "talk",
+   "type": "trigger"
+  },
+  {
+   "name": "talking",
+   "type": "boolean"
+  },
+  {
+   "name": "lookX",
+   "type": "number"
+  },
+  {
+   "name": "lookY",
+   "type": "number"
+  }
+ ],
+ "corner": {
+  "50": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "400": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "2000": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "idle16s": {
+  "blinks": 4,
+  "mouthChanges": 30,
+  "brow": [
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170
+  ],
+  "mouthBottoms": [
+   "331",
+   "340",
+   "350"
+  ],
+  "browAtMouth": {
+   "331": [
+    167,
+    170
+   ],
+   "340": [
+    166,
+    170
+   ],
+   "350": [
+    163,
+    166
+   ]
+  }
+ },
+ "talk": {
+  "blinks": 0,
+  "mouthChanges": 9,
+  "brow": [
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170
+  ],
+  "mouthBottoms": [
+   "331",
+   "340",
+   "350"
+  ],
+  "browAtMouth": {
+   "331": [
+    166,
+    170
+   ],
+   "340": [
+    166,
+    170
+   ],
+   "350": [
+    163,
+    166
+   ]
+  }
+ },
+ "talkingOn": {
+  "blinks": 1,
+  "mouthChanges": 21,
+  "brow": [
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170
+  ],
+  "mouthBottoms": [
+   "331",
+   "340",
+   "350"
+  ],
+  "browAtMouth": {
+   "331": [
+    166,
+    170
+   ],
+   "340": [
+    166,
+    170
+   ],
+   "350": [
+    163,
+    166
+   ]
+  }
+ },
+ "talkingOff": {
+  "blinks": 0,
+  "mouthChanges": 0,
+  "brow": [
+   170
+  ],
+  "mouthBottoms": [
+   "331"
+  ],
+  "browAtMouth": {
+   "331": [
+    170,
+    170
+   ]
+  }
+ },
+ "blinkTrigger10": [
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "closedFrameDarkPixels": 0,
+ "look": [
+  "233,249 -> 0/0 glint 20,14",
+  "15,15 -> -1/-1 glint 12,8",
+  "233,15 -> 0/-1 glint 20,8",
+  "450,15 -> 1/-1 glint 29,8",
+  "15,280 -> -1/0 glint 12,14",
+  "450,280 -> 1/0 glint 29,14",
+  "15,765 -> -1/1 glint 12,21",
+  "233,765 -> 0/1 glint 20,21",
+  "450,765 -> 1/1 glint 29,21"
+ ]
+}

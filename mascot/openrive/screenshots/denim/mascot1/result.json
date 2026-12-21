@@ -1,0 +1,294 @@
+{
+ "runtime": "@rive-app/canvas-single@2.61.0",
+ "artboards": {
+  "old": [
+   "mascot"
+  ],
+  "new": [
+   "mascot"
+  ]
+ },
+ "frames": 2347,
+ "maxOutsideDiff": 0,
+ "worstFrame": null,
+ "insideDiffMin": 61463,
+ "segments": {
+  "idle-17s": {
+   "frames": 1020,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 15
+  },
+  "talk-trigger": {
+   "frames": 110,
+   "outsideDiff": 0,
+   "facePixelsMoved": 12432,
+   "distinctFaces": 19
+  },
+  "talking-on": {
+   "frames": 200,
+   "outsideDiff": 0,
+   "facePixelsMoved": 12432,
+   "distinctFaces": 18
+  },
+  "talking-off": {
+   "frames": 40,
+   "outsideDiff": 0,
+   "facePixelsMoved": 0,
+   "distinctFaces": 1
+  },
+  "gap": {
+   "frames": 88,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 8
+  },
+  "blink-0": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-1": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-2": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 10
+  },
+  "blink-3": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 10
+  },
+  "blink-4": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-5": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-6": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-7": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 12432,
+   "distinctFaces": 12
+  },
+  "blink-8": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "blink-9": {
+   "frames": 16,
+   "outsideDiff": 0,
+   "facePixelsMoved": 7024,
+   "distinctFaces": 6
+  },
+  "look 0,0": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 777,
+   "distinctFaces": 2
+  },
+  "look -1,-1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 5334,
+   "distinctFaces": 5
+  },
+  "look 0,-1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 10845,
+   "distinctFaces": 11
+  },
+  "look 1,-1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 6240,
+   "distinctFaces": 5
+  },
+  "look -1,0": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 662,
+   "distinctFaces": 1
+  },
+  "look 1,0": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 668,
+   "distinctFaces": 1
+  },
+  "look -1,1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 822,
+   "distinctFaces": 1
+  },
+  "look 0,1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 682,
+   "distinctFaces": 1
+  },
+  "look 1,1": {
+   "frames": 12,
+   "outsideDiff": 0,
+   "facePixelsMoved": 820,
+   "distinctFaces": 1
+  }
+ },
+ "look": [
+  {
+   "want": [
+    0,
+    0
+   ],
+   "old": [
+    0,
+    0
+   ],
+   "new": [
+    0,
+    0
+   ]
+  },
+  {
+   "want": [
+    -1,
+    -1
+   ],
+   "old": [
+    -1,
+    -1
+   ],
+   "new": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "want": [
+    0,
+    -1
+   ],
+   "old": [
+    0,
+    -1
+   ],
+   "new": [
+    0,
+    -1
+   ]
+  },
+  {
+   "want": [
+    1,
+    -1
+   ],
+   "old": [
+    1,
+    -1
+   ],
+   "new": [
+    1,
+    -1
+   ]
+  },
+  {
+   "want": [
+    -1,
+    0
+   ],
+   "old": [
+    -1,
+    0
+   ],
+   "new": [
+    -1,
+    0
+   ]
+  },
+  {
+   "want": [
+    1,
+    0
+   ],
+   "old": [
+    1,
+    0
+   ],
+   "new": [
+    1,
+    0
+   ]
+  },
+  {
+   "want": [
+    -1,
+    1
+   ],
+   "old": [
+    -1,
+    1
+   ],
+   "new": [
+    -1,
+    1
+   ]
+  },
+  {
+   "want": [
+    0,
+    1
+   ],
+   "old": [
+    0,
+    1
+   ],
+   "new": [
+    0,
+    1
+   ]
+  },
+  {
+   "want": [
+    1,
+    1
+   ],
+   "old": [
+    1,
+    1
+   ],
+   "new": [
+    1,
+    1
+   ]
+  }
+ ],
+ "corners": [
+  0,
+  0,
+  0
+ ]
+}
