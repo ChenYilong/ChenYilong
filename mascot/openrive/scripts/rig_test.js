@@ -136,12 +136,12 @@ async function inPage(c, mode) {
 // each call is a fresh Chrome process, i.e. a fresh load of the file
 // a headless Chrome occasionally stops delivering animation frames; kill it and try once more
 async function inChrome(mode, attempt = 1) {
-  const chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+  const chrome = process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome');
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'gesture-'));
   const page = path.join(profile, 'index.html');
   fs.copyFileSync(riveJs, path.join(profile, 'rive.js'));
   fs.writeFileSync(page, '<!doctype html><meta charset=utf-8><body><script src="rive.js"></script>');
-  const proc = spawn(chrome, ['--headless=new', '--disable-gpu', '--remote-debugging-port=0', '--user-data-dir=' + profile, '--no-first-run', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', 'file://' + page]);
+  const proc = spawn(chrome, ['--headless=new', '--disable-gpu', '--remote-debugging-port=0', '--user-data-dir=' + profile, '--no-first-run', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', require('url').pathToFileURL(page).href]);
   let timedOut = false;
   const guard = setTimeout(() => { timedOut = true; proc.kill('SIGKILL'); }, 30 * 60 * 1000);
   try {

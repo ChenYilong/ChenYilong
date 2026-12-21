@@ -16,31 +16,7 @@ OUTFIT = json.load(open(os.path.join(root, "scripts/outfit.config.json")))
 LIGHT = np.array((-0.45, -0.55, 0.70), np.float32)
 LIGHT /= np.linalg.norm(LIGHT)
 SS = 2  # supersampling relative to artboard pixels
-HAND_SCALE = 1.0
-
-# hand parts in wrist coordinates (2x crop units), fingers to -y: (start, end, r0, r1)
-PALM = [(-84, -30), (-100, -135), (-72, -182), (72, -182), (100, -135), (84, -30), (46, 6), (-46, 6)]
-
-
-def curled(skip=()):
-    xs = (-66, -22, 24, 68)
-    return [((x, -128), (x * 1.04, -186), 38, 34) for i, x in enumerate(xs) if i not in skip]
-
-
-THUMB_ACROSS = ((-86, -70), (26, -122), 46, 37)
-HANDS = {
-    "open": [((-64, -150), (-110, -240), 40, 33), ((-24, -170), (-36, -280), 41, 35), ((28, -170), (40, -276), 41, 35),
-             ((70, -148), (108, -228), 37, 31), ((-70, -80), (-156, -142), 46, 34)],
-    "palm": [((-58, -160), (-70, -238), 39, 32), ((-14, -175), (-20, -262), 40, 34), ((34, -172), (40, -254), 40, 34),
-             ((74, -145), (90, -216), 36, 30), ((-70, -70), (-148, -156), 45, 34)],
-    "point": curled({0}) + [((-58, -150), (-66, -292), 43, 33), THUMB_ACROSS],
-    "victory": curled({0, 1}) + [((-56, -158), (-102, -296), 41, 32), ((-4, -170), (28, -302), 41, 32), THUMB_ACROSS],
-    "chin": curled() + [((-68, -104), (-56, -212), 48, 39)],  # loose fist, short thumb up under the chin
-    "cup": [((-58, -165), (-44, -262), 40, 31), ((-14, -180), (4, -280), 41, 32), ((32, -176), (52, -268), 40, 31),
-            ((74, -150), (94, -228), 36, 28), ((-78, -75), (-122, -168), 44, 32)],
-    "tap": curled({0}) + [((-58, -150), (-62, -288), 42, 31), THUMB_ACROSS],
-}
-
+HAND_SCALE = 1.04
 
 def capsule(shape, p, q, r0, r1):
     m = np.zeros(shape, np.uint8)
@@ -51,67 +27,149 @@ def capsule(shape, p, q, r0, r1):
     return m.astype(np.float32) / 255
 
 
-def dome(m, radius):
-    d = cv2.distanceTransform((m > 0.5).astype(np.uint8), cv2.DIST_L2, 5)
-    t = np.clip(d / max(radius, 1), 0, 1)
-    return np.sqrt(1 - (1 - t) ** 2) * radius
+# Hand skeleton in wrist coordinates (2x crop units): x right, y toward the fingers, z toward the viewer.
+# Drawn pointing up with the thumb on -x; add_rig.py turns and mirrors the image onto the arms.
+#          knuckle (MCP)   length radius: base, tip
+FINGERS = (((-70, 160, 0), 137, 29, 24),  # index  0.91 of middle
+           ((-21, 172, 0), 150, 29, 24),  # middle
+           ((27, 164, 0), 141, 28, 23),   # ring   0.94
+           ((73, 144, 0), 112, 25, 21))   # pinky  0.75
+PHALANGES = (0.47, 0.31, 0.22)
+
+CURL = (78, 98, 50)   # bend at knuckle, middle and end joint, degrees
+FLAT = (0, 0, 0)
+# thumb joints: base (CMC), MCP, IP, tip. It starts low on the side of the palm.
+THUMB_OUT = ((-46, 36, 8), (-100, 86, 10), (-132, 128, 14), (-150, 162, 16))
+THUMB_SIDE = ((-46, 36, 8), (-98, 94, 14), (-110, 140, 22), (-108, 176, 26))
+THUMB_FIST = ((-52, 48, 14), (-86, 112, 50), (-52, 142, 78), (-10, 150, 80))  # wraps over the curled fingers
+THUMB_HOLD = ((-52, 48, 14), (-78, 108, 54), (-30, 120, 88), (20, 122, 86))   # holds ring and pinky down
+THUMB_L = ((-46, 36, 8), (-100, 80, 16), (-144, 96, 20), (-184, 104, 20))  # square to the index
+THUMB_REST = ((-46, 36, 10), (-98, 82, 14), (-126, 122, 16), (-138, 158, 16))  # short, low on the palm: the tip stays below the index finger
+
+# per finger: (splay in degrees, + toward the pinky; bends)
+HANDS = {
+    "open": dict(fingers=[(-16, FLAT), (-4, FLAT), (9, FLAT), (23, FLAT)], thumb=THUMB_OUT),
+    "palm": dict(fingers=[(-9, (6, 8, 6)), (-2, (10, 12, 8)), (5, (16, 16, 10)), (13, (22, 20, 12))], thumb=THUMB_OUT),
+    "cup": dict(fingers=[(1, (16, 30, 20)), (0, (18, 32, 20)), (-1, (20, 34, 22)), (-3, (24, 36, 22))],
+                thumb=THUMB_SIDE, yaw=38),
+    "point": dict(fingers=[(-3, FLAT), (0, CURL), (2, (80, 100, 52)), (4, (82, 102, 54))], thumb=THUMB_FIST),
+    "victory": dict(fingers=[(-19, FLAT), (13, FLAT), (3, CURL), (8, (80, 100, 52))], thumb=THUMB_HOLD),
+    # seen from the back: the other fingers fold away from the viewer
+    "tap": dict(fingers=[(-2, FLAT), (0, (48, 112, 60)), (1, (58, 112, 60)), (2, (68, 112, 60))],
+                thumb=((-52, 48, -6), (-92, 108, -8), (-90, 156, -16), (-82, 190, -28)), back=True),
+    "chin": dict(fingers=[(-2, (0, 6, 4)), (0, (52, 108, 60)), (2, (62, 108, 60)), (4, (72, 108, 60))],
+                 thumb=THUMB_L, back=True),
+    # pointing at the viewer: finger axis mostly toward +z, thumb on top
+    "front": dict(fingers=[(0, (0, 10, 8)), (0, CURL), (1, (84, 100, 52)), (2, (90, 100, 54))], thumb=THUMB_REST,
+                  aim=((-0.54, -0.16, 0.83), (-0.12, 0.99, 0.0)), scale=1.38, detail=True),
+}
+
+
+def skeleton(kind):
+    """-> list of (part id, start, end, r0, r1, flatten z) capsules in 3D wrist coordinates."""
+    spec = HANDS[kind]
+    out = []
+    bend_to = -1.0 if spec.get("back") else 1.0
+    V = lambda *a: np.array(a, float)
+    # palm: wrist, one metacarpal per finger, and the thumb's pad
+    out.append((0, V(0, 0, 0), V(0, 74, 0), 70, 76, 0.62))
+    for (mcp, _, r0, _r1) in FINGERS:
+        base = V(mcp[0] * 0.45, 42, 0)
+        out.append((0, base, V(*mcp), 40, r0 + 4, 0.70))
+    thumb = [V(*p) for p in spec["thumb"]]
+    out.append((0, V(-26, 34, 4), thumb[1] * V(0.82, 0.92, 0.6), 38, 30, 0.75))
+    for i, ((mcp, length, r0, r1), (splay, bends)) in enumerate(zip(FINGERS, spec["fingers"])):
+        a, total, p = np.radians(splay), 0.0, V(*mcp)
+        u = V(np.sin(a), np.cos(a), 0)
+        radii = np.linspace(r0, r1, 4)
+        for j, (share, bend) in enumerate(zip(PHALANGES, bends)):
+            total += np.radians(bend)
+            d = np.cos(total) * u + np.sin(total) * V(0, 0, bend_to)
+            q = p + d * length * share
+            out.append((i + 1, p, q, radii[j], radii[j + 1], 1.0))
+            if spec.get("detail") and i == 0:
+                if j:  # knuckle swelling at the two finger joints
+                    out.append((i + 1, p - d * 4, p + d * 4, radii[j] * 1.015, radii[j] * 1.015, 1.0))
+                if j == 2:  # nail: a flat plate on the back of the last segment (part id 6)
+                    back = (-np.sin(total) * u + np.cos(total) * V(0, 0, bend_to)) * -1
+                    back = back + V(-1.0, 0, 0)  # turned toward the thumb side, where it can be seen
+                    lift = back / np.linalg.norm(back) * radii[3] * 0.80
+                    out.append((6, p + d * length * share * 0.38 + lift, q + d * 4 + lift, radii[3] * 0.60, radii[3] * 0.54, 0.6))
+            p = q
+    for j, (r0, r1) in enumerate(((40, 33), (33, 29), (29, 25))):
+        out.append((5, thumb[j], thumb[j + 1], r0, r1, 1.0))
+    if "aim" in spec:
+        f, t = (V(*v) / np.linalg.norm(v) for v in spec["aim"])
+        t = t - f * (t @ f)
+        x = -t / np.linalg.norm(t)
+        turn = np.column_stack([x, f, np.cross(x, f)])
+    else:
+        c, s = np.cos(np.radians(spec.get("yaw", 0))), np.sin(np.radians(spec.get("yaw", 0)))
+        turn = np.array(((c, 0, s), (0, 1, 0), (-s, 0, c)))
+    return [(n, turn @ p, turn @ q, r0, r1, flat) for n, p, q, r0, r1, flat in out]
 
 
 def build_hand(kind, ramp):
-    """Height field with stacked parts, lit once, then mapped onto the original hand's tones."""
-    size, o = 1000 * SS // 2, np.array((250, 390), float)  # wrist position in 2x-crop units
-    shape = (size, size)
-    px = lambda p: (np.array(p, float) * (HAND_SCALE * (1.3 if kind == "front" else 1.0)) + o) * SS / 2
-    scale = HAND_SCALE * (1.3 if kind == "front" else 1.0)
+    """Z-buffer of swept spheres (true finger joints and overlaps), lit once, mapped onto the original hand's tones."""
+    size, o = 1300 * SS // 2, np.array((650, 700), float)  # wrist position in 2x-crop units
+    scale = HAND_SCALE * HANDS[kind].get("scale", 1.0)
     k = scale * SS / 2
-    height, alpha, occl = np.zeros(shape, np.float32), np.zeros(shape, np.float32), np.ones(shape, np.float32)
-
-    def part(m, radius, z, shadow=0.32):
-        nonlocal height, alpha, occl
-        ring = cv2.GaussianBlur(m, (0, 0), 7 * SS / 2)
-        occl = occl * (1 - np.clip(ring * 1.8, 0, 1) * (1 - m) * alpha * shadow)
-        occl = occl * (1 - m) + m
-        height = height * (1 - m) + np.maximum(height * 0.6, dome(m, radius) + z * k) * m
-        alpha = alpha * (1 - m) + m
-
-    if kind == "front":  # seen head-on: index fingertip pointing at the viewer
-        part(capsule(shape, px((0, 10)), px((0, -70)), 70 * k, 90 * k), 80 * k, 0)
-        part(capsule(shape, px((0, -110)), px((0, -125)), 112 * k, 112 * k), 100 * k, 6)
-        for i, x in enumerate((-48, 14, 70)):
-            part(capsule(shape, px((x, -96)), px((x + 8, -46)), 38 * k, 34 * k), 36 * k, 40 + i)
-        part(capsule(shape, px((-98, -150)), px((-40, -96)), 44 * k, 36 * k), 40 * k, 55)
-        part(capsule(shape, px((-20, -168)), px((-20, -172)), 60 * k, 60 * k), 58 * k, 105, 0.45)
-    else:
-        parts = HANDS[kind]
-        fingers, thumb = parts[:-1], parts[-1]
-        fist = kind in ("point", "victory", "chin", "tap")
-        palm = np.zeros(shape, np.uint8)
-        cv2.fillPoly(palm, [np.round(np.array([px(p) for p in PALM]) * 8).astype(np.int32)], 255, cv2.LINE_AA, 3)
-        palm = np.maximum(palm.astype(np.float32) / 255, capsule(shape, px((0, -15)), px((0, -108)), 78 * k, 94 * k))
-        if not fist:
-            for s, e, r0, r1 in fingers:
-                part(capsule(shape, px(s), px(e), r0 * k, r1 * k), r0 * k, 0)
-        part(palm, 82 * k, 0, 0.16)
-        if fist:
-            for s, e, r0, r1 in fingers:
-                if e[1] > -200:  # curled: knuckle roll over the palm
-                    part(capsule(shape, px((s[0], -126)), px((e[0], -180)), r0 * k, r1 * k), r0 * k, 30)
-                else:  # extended
-                    part(capsule(shape, px(s), px(e), r0 * k, r1 * k), r0 * k, 22)
-        s, e, r0, r1 = thumb
-        part(capsule(shape, px(s), px(e), r0 * k, r1 * k), r0 * k, 48)
-    soft = cv2.GaussianBlur(height, (0, 0), 3.2 * SS / 2)
-    gx, gy = cv2.Sobel(soft, cv2.CV_32F, 1, 0, ksize=3) / 8, cv2.Sobel(soft, cv2.CV_32F, 0, 1, ksize=3) / 8
-    n = np.dstack([-gx, -gy, np.ones_like(gx)])
-    n /= np.linalg.norm(n, axis=2, keepdims=True)
-    value = np.clip(n @ LIGHT, 0, 1) * cv2.GaussianBlur(occl, (0, 0), 2.0)
-    inside = alpha > 0.5
-    order = np.sort(value[inside])
-    rank = np.interp(value, order[:: max(1, len(order) // 512)], np.linspace(0, len(ramp) - 1, len(order[:: max(1, len(order) // 512)])))
+    persp = 1 / 520 if "aim" in HANDS[kind] else 0.0
+    depth = np.full((size, size), -1e9, np.float32)
+    normal = np.zeros((size, size, 3), np.float32)
+    part = np.full((size, size), -1, np.int8)
+    for n, p, q, r0, r1, flat in skeleton(kind):
+        steps = max(int(np.linalg.norm(q - p) / 2.5), 2)
+        for t in np.linspace(0, 1, steps):
+            c = p + (q - p) * t
+            m = 1 + c[2] * persp  # nearer parts look bigger
+            cx, cy = o[0] * SS / 2 + c[0] * m * k, o[1] * SS / 2 - c[1] * m * k
+            r = (r0 + (r1 - r0) * t) * m * k
+            x0, x1, y0, y1 = int(cx - r) - 1, int(cx + r) + 2, int(cy - r) - 1, int(cy + r) + 2
+            assert x0 >= 0 and y0 >= 0 and x1 <= size and y1 <= size, (kind, "leaves the canvas")
+            dx, dy = np.arange(x0, x1) - cx, (np.arange(y0, y1) - cy)[:, None]
+            h = np.sqrt(np.maximum(r * r - dx * dx - dy * dy, 0))
+            z = (c[2] * k + h * flat).astype(np.float32)
+            win = depth[y0:y1, x0:x1]
+            top = (h > 0) & (z > win)
+            win[top] = z[top]
+            part[y0:y1, x0:x1][top] = n
+            nv = np.dstack(np.broadcast_arrays(dx / r, dy / r, h / r / flat))
+            normal[y0:y1, x0:x1][top] = nv[top]
+    inside = part >= 0
+    alpha = cv2.GaussianBlur(inside.astype(np.float32), (0, 0), 0.8)
+    soft = cv2.GaussianBlur(normal * inside[..., None], (0, 0), 2.2 * SS / 2)
+    soft /= np.maximum(np.linalg.norm(soft, axis=2, keepdims=True), 1e-6)
+    d = np.where(inside, depth, 0).astype(np.float32)
+    # ambient occlusion: darken what sits lower than its surroundings
+    blur = lambda a: cv2.GaussianBlur(a, (0, 0), 9 * k)
+    around = blur(d) / np.maximum(blur(inside.astype(np.float32)), 1e-6)
+    occl = np.clip((around - d) / (26 * k), 0, 1) * inside
+    # creases: where two fingers meet, and on the lower side of any overlap
+    line = np.zeros((size, size), np.float32)
+    w = max(int(round(3.2 * k)), 1)
+    for sy, sx in ((0, w), (0, -w), (w, 0), (-w, 0), (w, w), (-w, -w), (w, -w), (-w, w)):
+        other, od = np.roll(part, (sy, sx), (0, 1)), np.roll(d, (sy, sx), (0, 1))
+        meet = inside & (other >= 0) & (other != part)
+        over = meet & (od - d > 9 * k) & (other != 6)
+        side = meet & (part > 0) & (other > 0) & ((part != 6) & (other != 6) | (part == 6))
+        line = np.maximum(line, np.where(over, 1.0, np.where(side, 0.8, 0.0)))
+    # joint creases on the palm side of each finger are left to the occlusion term
+    line = cv2.GaussianBlur(line, (0, 0), 1.3 * SS / 2)
+    value = np.clip(soft @ LIGHT, 0, 1) * (1 - 0.30 * occl)
+    order = np.sort(value[inside])[:: max(1, int(inside.sum()) // 512)]
+    rank = np.interp(value, order, np.linspace(30, len(ramp) - 1, len(order)))
     col = ramp[np.clip(rank.round().astype(int), 0, len(ramp) - 1)]
-    noise = cv2.GaussianBlur(np.random.default_rng(3).normal(0, 1, shape).astype(np.float32), (0, 0), 1.2)
+    col = col * (1 - 0.46 * line * inside)[..., None]
+    nail = (cv2.GaussianBlur((part == 6).astype(np.float32), (0, 0), 3.0) > 0.45).astype(np.float32)  # rounded outline
+    nail = cv2.GaussianBlur(nail, (0, 0), 0.9)[..., None]
+    ring = np.clip(cv2.dilate((part == 6).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(np.float32) - (part == 6), 0, 1)
+    col = col * (1 - 0.12 * cv2.GaussianBlur(ring, (0, 0), 0.8) * inside)[..., None]
+    col = col * (1 - nail) + np.minimum(col * np.array((1.04, 0.97, 1.05), np.float32) + 10, 255) * nail  # BGR: pinker, lighter
+    col = cv2.dilate(col.astype(np.float32), np.ones((3, 3), np.uint8))
+    noise = cv2.GaussianBlur(np.random.default_rng(3).normal(0, 1, depth.shape).astype(np.float32), (0, 0), 1.2)
     col = col + (noise * 3.0)[..., None]
-    return col, alpha, px((0, 0))
+    return col, alpha, o * SS / 2
 
 
 def shrink(col, a, pivot, turn=False):
@@ -261,7 +319,7 @@ def build(name):
     order = np.argsort(lum)
     ramp = np.array([px[order[int(q * (len(order) - 1))]] for q in np.linspace(0.04, 0.985, 256)])
     ramp = cv2.GaussianBlur(ramp.reshape(256, 1, 3), (1, 0), sigmaX=0.1, sigmaY=4).reshape(256, 3)
-    for kind in list(HANDS) + ["front"]:
+    for kind in HANDS:
         col, a, pivot = build_hand(kind, ramp)
         im, pivot = shrink(col, a, pivot, turn=kind != "front")
         save("hand_" + kind, im, pivot)

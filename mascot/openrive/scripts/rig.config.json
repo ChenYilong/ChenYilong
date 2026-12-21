@@ -382,11 +382,11 @@
       430
      ],
      "wrist": [
-      500,
-      75
+      448,
+      190
      ],
-     "hand": "orig",
-     "angle": 180
+     "hand": "chin",
+     "angle": 0
     },
     "r": {
      "elbow": [
@@ -397,7 +397,7 @@
       560,
       500
      ],
-     "hand": "palm",
+     "hand": "cup",
      "angle": -92
     }
    },
