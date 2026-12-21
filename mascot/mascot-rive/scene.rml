@@ -1,0 +1,551 @@
+<Rive version="1" kind="fragment">
+    <ImageAsset file="assets/body.png" name="body" id="0:60"/>
+    <ImageAsset file="assets/brows.png" name="brows" id="0:61"/>
+    <ImageAsset file="assets/mouth_rest.png" name="mouth_rest" id="0:62"/>
+    <ImageAsset file="assets/mouth_half.png" name="mouth_half" id="0:63"/>
+    <ImageAsset file="assets/mouth_open.png" name="mouth_open" id="0:64"/>
+    <ImageAsset file="assets/thumb.png" name="thumb" id="0:65"/>
+
+    <ViewModel name="Mascot" defaultInstanceId="0:41" id="0:40">
+        <ViewModelPropertyTrigger name="blink" id="0:45"/>
+        <ViewModelPropertyTrigger name="cheer" id="0:46"/>
+        <ViewModelPropertyTrigger name="talk" id="0:47"/>
+        <ViewModelPropertyBoolean name="talking" id="0:48"/>
+        <ViewModelInstance name="Default" exports="true" id="0:41">
+            <ViewModelInstanceTrigger propertyValue="0" viewModelPropertyId="0:45"/>
+            <ViewModelInstanceTrigger propertyValue="0" viewModelPropertyId="0:46"/>
+            <ViewModelInstanceTrigger propertyValue="0" viewModelPropertyId="0:47"/>
+            <ViewModelInstanceBoolean propertyValue="false" viewModelPropertyId="0:48"/>
+        </ViewModelInstance>
+    </ViewModel>
+
+    <!-- Image layers are 1176x1800. The artboard adds 80 px of headroom for the cheer jump. -->
+    <Artboard name="Mascot" width="1176" height="1880" viewModelId="0:40" defaultStateMachineId="0:7" styleId="0:5" id="0:2">
+        <LayoutComponentStyle name="Mascot Style" id="0:5"/>
+
+        <!-- First declared paints on top. -->
+        <Node name="Character" id="0:100">
+            <!-- Sparkles (cheer only) -->
+            <Node name="Sparkles" opacity="0" id="0:110">
+                <Shape name="SparkA" x="1070" y="330">
+                    <Star width="110" height="110" points="4" innerRadius="0.35"/>
+                    <Fill><SolidColor colorValue="FFFFD54A"/></Fill>
+                </Shape>
+                <Shape name="SparkB" x="110" y="260">
+                    <Star width="88" height="88" points="4" innerRadius="0.35"/>
+                    <Fill><SolidColor colorValue="FFFFB300"/></Fill>
+                </Shape>
+                <Shape name="SparkC" x="1085" y="960">
+                    <Star width="66" height="66" points="4" innerRadius="0.35"/>
+                    <Fill><SolidColor colorValue="FFFFC93A"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Click target for the cheer -->
+            <Shape name="HitArea" id="0:120">
+                <Rectangle name="HeadHit" x="596" y="606" width="1060" height="1000" cornerRadiusTL="300"/>
+                <Rectangle name="BodyHit" x="588" y="1480" width="640" height="750"/>
+                <Fill><SolidColor colorValue="00FFFFFF"/></Fill>
+            </Shape>
+
+            <!-- Thumbs-up hand drawn again over the body so the cheer can enlarge it. Pivot: wrist. -->
+            <Image name="ThumbPop" assetId="0:65" x="890" y="1375" originX="0.756803" originY="0.719444" id="0:130"/>
+
+            <!-- Eyes: line, lid, glint, disc, cover. Only the glint follows the pointer. -->
+            <Node name="EyeL" x="321.5" y="722.5" id="0:310">
+                <Shape name="LidLineL" opacity="0" id="0:311">
+                    <PointsPath>
+                        <CubicDetachedVertex x="-78" y="8" outRotation="0.811032" outDistance="55.17"/>
+                        <CubicDetachedVertex x="78" y="8" inRotation="2.330560" inDistance="55.17"/>
+                    </PointsPath>
+                    <Stroke thickness="11" cap="round"><SolidColor colorValue="FF3A2318"/></Stroke>
+                </Shape>
+                <Shape name="UpperLidL" y="-97" scaleY="0" id="0:312">
+                    <Ellipse width="196" height="194" originY="0"/>
+                    <Fill>
+                        <LinearGradient startX="-98" endX="98">
+                            <GradientStop colorValue="FFE2C2A1" position="0"/>
+                            <GradientStop colorValue="FFDBBC9C" position="0.5"/>
+                            <GradientStop colorValue="FFDAB998" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+                <Node name="GlintL" x="-20" y="-36">
+                    <Node name="GlintFollowL">
+                        <TranslationConstraint targetId="0:401" sourceSpaceValue="local" destSpaceValue="local" minMaxSpaceValue="local" copyFactor="0.06" copyFactorY="0.06" min="true" max="true" minValue="-22" maxValue="22" minY="true" maxY="true" minValueY="-16" maxValueY="16"/>
+                        <Shape name="GlintShapeL">
+                            <Ellipse width="44" height="30"/>
+                            <Fill fillRule="clockwise"><SolidColor colorValue="B8FFFFFF"/><Feather strength="18"/></Fill>
+                        </Shape>
+                    </Node>
+                </Node>
+                <Shape name="DiscL">
+                    <Ellipse width="170" height="169"/>
+                    <Fill>
+                        <RadialGradient startX="-28" startY="-36" endX="92" endY="-36">
+                            <GradientStop colorValue="FF54565C" position="0"/>
+                            <GradientStop colorValue="FF1D1E22" position="0.4"/>
+                            <GradientStop colorValue="FF0A0A0C" position="1"/>
+                        </RadialGradient>
+                    </Fill>
+                </Shape>
+                <Shape name="CoverL">
+                    <Ellipse width="181" height="180"/>
+                    <Fill>
+                        <LinearGradient startX="-91" endX="91">
+                            <GradientStop colorValue="FFE2C2A1" position="0"/>
+                            <GradientStop colorValue="FFDBBC9C" position="0.5"/>
+                            <GradientStop colorValue="FFDAB998" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+            </Node>
+            <Node name="EyeR" x="837" y="728" id="0:320">
+                <Shape name="LidLineR" opacity="0" id="0:321">
+                    <PointsPath>
+                        <CubicDetachedVertex x="-78" y="8" outRotation="0.811032" outDistance="55.17"/>
+                        <CubicDetachedVertex x="78" y="8" inRotation="2.330560" inDistance="55.17"/>
+                    </PointsPath>
+                    <Stroke thickness="11" cap="round"><SolidColor colorValue="FF3A2318"/></Stroke>
+                </Shape>
+                <Shape name="UpperLidR" y="-98" scaleY="0" id="0:322">
+                    <Ellipse width="198" height="196" originY="0"/>
+                    <Fill>
+                        <LinearGradient startX="-99" endX="99">
+                            <GradientStop colorValue="FFD6B38F" position="0"/>
+                            <GradientStop colorValue="FFCCAB88" position="0.5"/>
+                            <GradientStop colorValue="FFBF9A77" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+                <Node name="GlintR" x="-20" y="-36">
+                    <Node name="GlintFollowR">
+                        <TranslationConstraint targetId="0:401" sourceSpaceValue="local" destSpaceValue="local" minMaxSpaceValue="local" copyFactor="0.06" copyFactorY="0.06" min="true" max="true" minValue="-22" maxValue="22" minY="true" maxY="true" minValueY="-16" maxValueY="16"/>
+                        <Shape name="GlintShapeR">
+                            <Ellipse width="44" height="30"/>
+                            <Fill fillRule="clockwise"><SolidColor colorValue="B8FFFFFF"/><Feather strength="18"/></Fill>
+                        </Shape>
+                    </Node>
+                </Node>
+                <Shape name="DiscR">
+                    <Ellipse width="173" height="173"/>
+                    <Fill>
+                        <RadialGradient startX="-28" startY="-36" endX="92" endY="-36">
+                            <GradientStop colorValue="FF54565C" position="0"/>
+                            <GradientStop colorValue="FF1D1E22" position="0.4"/>
+                            <GradientStop colorValue="FF0A0A0C" position="1"/>
+                        </RadialGradient>
+                    </Fill>
+                </Shape>
+                <Shape name="CoverR">
+                    <Ellipse width="184" height="183"/>
+                    <Fill>
+                        <LinearGradient startX="-92" endX="92">
+                            <GradientStop colorValue="FFD6B38F" position="0"/>
+                            <GradientStop colorValue="FFCCAB88" position="0.5"/>
+                            <GradientStop colorValue="FFBF9A77" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+            </Node>
+
+            <!-- BrowLift is keyed by the Body layer (cheer), Brows by the Mouth layer (speech). -->
+            <Node name="BrowLift" id="0:340">
+                <Image name="Brows" assetId="0:61" x="588" y="980" id="0:341"/>
+            </Node>
+
+            <Image name="MouthCheer" assetId="0:64" x="588" y="980" opacity="0" id="0:331"/>
+            <Image name="MouthOpen" assetId="0:64" x="588" y="980" opacity="0" id="0:334"/>
+            <Image name="MouthHalf" assetId="0:63" x="588" y="980" opacity="0" id="0:333"/>
+            <Image name="MouthRest" assetId="0:62" x="588" y="980" id="0:332"/>
+
+            <Image name="Body" assetId="0:60" x="588" y="980" id="0:350"/>
+        </Node>
+
+        <!-- Glint tracking: LookTarget follows the pointer, relative to LookOrigin -->
+        <Node name="LookOrigin" x="588" y="725" id="0:400">
+            <Node name="LookTarget" id="0:401"/>
+        </Node>
+
+        <StateMachine name="MascotMachine" id="0:7">
+            <StateMachineListenerSingle targetId="0:2" listenerTypeValue="move" name="Look move">
+                <ListenerAlignTarget targetId="0:401"/>
+            </StateMachineListenerSingle>
+            <StateMachineListenerSingle targetId="0:2" listenerTypeValue="down" name="Look down">
+                <ListenerAlignTarget targetId="0:401"/>
+            </StateMachineListenerSingle>
+            <StateMachineListenerSingle targetId="0:120" listenerTypeValue="click" name="Click cheer">
+                <ListenerViewModelChange>
+                    <BindablePropertyTrigger propertyValue="1">
+                        <DataBindContext sourcePathIds="0:40-0:46" propertyKey="686" direction="true"/>
+                    </BindablePropertyTrigger>
+                </ListenerViewModelChange>
+            </StateMachineListenerSingle>
+
+            <StateMachineLayer name="Body" id="0:8">
+                <AnyState x="0" y="-160"/>
+                <ExitState x="600" y="-160"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:600"/>
+                </EntryState>
+                <AnimationState x="200" y="0" animationId="0:700" id="0:600">
+                    <StateTransition stateToId="0:601" duration="120">
+                        <TransitionViewModelCondition>
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyTrigger>
+                                    <DataBindContext sourcePathIds="0:40-0:46" propertyKey="686"/>
+                                </BindablePropertyTrigger>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueTriggerComparator/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                </AnimationState>
+                <AnimationState x="400" y="0" animationId="0:701" reset="true" id="0:601">
+                    <StateTransition stateToId="0:600" duration="250" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+            </StateMachineLayer>
+
+            <!-- Blink: Hub picks a random wait, then blinks. The blink trigger forces one. -->
+            <StateMachineLayer name="Blink" id="0:9">
+                <AnyState x="0" y="-160">
+                    <StateTransition stateToId="0:614">
+                        <TransitionViewModelCondition>
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyTrigger>
+                                    <DataBindContext sourcePathIds="0:40-0:45" propertyKey="686"/>
+                                </BindablePropertyTrigger>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueTriggerComparator/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                </AnyState>
+                <ExitState x="800" y="-160"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:610"/>
+                </EntryState>
+                <AnimationState x="200" y="0" animationId="0:710" random="true" id="0:610">
+                    <StateTransition stateToId="0:611"/>
+                    <StateTransition stateToId="0:612"/>
+                    <StateTransition stateToId="0:613"/>
+                </AnimationState>
+                <AnimationState x="400" y="-80" animationId="0:711" reset="true" id="0:611">
+                    <StateTransition stateToId="0:614" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="400" y="0" animationId="0:712" reset="true" id="0:612">
+                    <StateTransition stateToId="0:614" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="400" y="80" animationId="0:713" reset="true" id="0:613">
+                    <StateTransition stateToId="0:614" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="600" y="0" animationId="0:714" reset="true" id="0:614">
+                    <StateTransition stateToId="0:610" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+            </StateMachineLayer>
+
+            <!-- Mouth and brows: speaks a phrase every few seconds; talk / talking drive it. -->
+            <StateMachineLayer name="Mouth" id="0:10">
+                <AnyState x="0" y="-160">
+                    <StateTransition stateToId="0:623">
+                        <TransitionViewModelCondition>
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyTrigger>
+                                    <DataBindContext sourcePathIds="0:40-0:47" propertyKey="686"/>
+                                </BindablePropertyTrigger>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueTriggerComparator/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                    <StateTransition stateToId="0:624">
+                        <TransitionViewModelCondition>
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyBoolean>
+                                    <DataBindContext sourcePathIds="0:40-0:48" propertyKey="634"/>
+                                </BindablePropertyBoolean>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueBooleanComparator value="true"/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                </AnyState>
+                <ExitState x="800" y="-160"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:620"/>
+                </EntryState>
+                <AnimationState x="200" y="0" animationId="0:720" random="true" id="0:620">
+                    <StateTransition stateToId="0:621"/>
+                    <StateTransition stateToId="0:622"/>
+                </AnimationState>
+                <AnimationState x="400" y="-80" animationId="0:721" reset="true" id="0:621">
+                    <StateTransition stateToId="0:623" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="400" y="80" animationId="0:722" reset="true" id="0:622">
+                    <StateTransition stateToId="0:623" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="600" y="0" animationId="0:723" reset="true" id="0:623">
+                    <StateTransition stateToId="0:620" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="600" y="160" animationId="0:724" reset="true" id="0:624">
+                    <StateTransition stateToId="0:620">
+                        <TransitionViewModelCondition>
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyBoolean>
+                                    <DataBindContext sourcePathIds="0:40-0:48" propertyKey="634"/>
+                                </BindablePropertyBoolean>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueBooleanComparator value="false"/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                </AnimationState>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <LinearAnimation name="Idle" loopValue="loop" duration="150" id="0:700">
+            <KeyedObject objectId="0:100">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="75" value="8" interpolationType="linear"/>
+                    <KeyFrameDouble frame="150" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="scaleX"><KeyFrameDouble value="1"/></KeyedProperty>
+                <KeyedProperty property="scaleY"><KeyFrameDouble value="1"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:340"><KeyedProperty property="y"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:110"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:331"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation name="Cheer" duration="90" id="0:701">
+            <KeyedObject objectId="0:100">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="14" value="-80" interpolationType="linear"/>
+                    <KeyFrameDouble frame="28" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="40" value="-44" interpolationType="linear"/>
+                    <KeyFrameDouble frame="52" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble frame="0" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="14" value="1.28" interpolationType="linear"/>
+                    <KeyFrameDouble frame="74" value="1.28" interpolationType="linear"/>
+                    <KeyFrameDouble frame="90" value="1" interpolationType="linear"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble frame="0" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="14" value="1.28" interpolationType="linear"/>
+                    <KeyFrameDouble frame="74" value="1.28" interpolationType="linear"/>
+                    <KeyFrameDouble frame="90" value="1" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:340">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="8" value="-16" interpolationType="linear"/>
+                    <KeyFrameDouble frame="74" value="-16" interpolationType="linear"/>
+                    <KeyFrameDouble frame="90" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:110">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="12" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="74" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="90" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:331"><KeyedProperty property="opacity"><KeyFrameDouble value="1"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+
+        <!-- Eyes open: one hub frame and three wait lengths (1.2 s, 2.6 s, 4.2 s) -->
+        <LinearAnimation name="EyesHub" duration="1" id="0:710">
+            <KeyedObject objectId="0:312"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:322"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:311"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:321"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="WaitShort" duration="72" id="0:711">
+            <KeyedObject objectId="0:312"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:322"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:311"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:321"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="WaitMid" duration="156" id="0:712">
+            <KeyedObject objectId="0:312"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:322"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:311"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:321"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="WaitLong" duration="252" id="0:713">
+            <KeyedObject objectId="0:312"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:322"><KeyedProperty property="scaleY"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:311"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:321"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="Blink" duration="12" id="0:714">
+            <KeyedObject objectId="0:312">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="5" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="7" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="12" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:322">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble frame="0" value="0" interpolationType="linear"/>
+                    <KeyFrameDouble frame="5" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="7" value="1" interpolationType="linear"/>
+                    <KeyFrameDouble frame="12" value="0" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:311">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="4" value="1"/>
+                    <KeyFrameDouble frame="9" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:321">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="4" value="1"/>
+                    <KeyFrameDouble frame="9" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Mouth: rest hub, two pause lengths, one phrase, and a looping talk -->
+        <LinearAnimation name="MouthRest" duration="60" id="0:720">
+            <KeyedObject objectId="0:332"><KeyedProperty property="opacity"><KeyFrameDouble value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:333"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:334"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:341"><KeyedProperty property="y"><KeyFrameDouble value="980"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="PauseShort" duration="150" id="0:721">
+            <KeyedObject objectId="0:332"><KeyedProperty property="opacity"><KeyFrameDouble value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:333"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:334"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:341"><KeyedProperty property="y"><KeyFrameDouble value="980"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="PauseLong" duration="300" id="0:722">
+            <KeyedObject objectId="0:332"><KeyedProperty property="opacity"><KeyFrameDouble value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:333"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:334"><KeyedProperty property="opacity"><KeyFrameDouble value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:341"><KeyedProperty property="y"><KeyFrameDouble value="980"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="Phrase" duration="96" id="0:723">
+            <KeyedObject objectId="0:333">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="1"/>
+                    <KeyFrameDouble frame="6" value="0"/>
+                    <KeyFrameDouble frame="26" value="1"/>
+                    <KeyFrameDouble frame="34" value="0"/>
+                    <KeyFrameDouble frame="64" value="1"/>
+                    <KeyFrameDouble frame="70" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:334">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="6" value="1"/>
+                    <KeyFrameDouble frame="18" value="0"/>
+                    <KeyFrameDouble frame="34" value="1"/>
+                    <KeyFrameDouble frame="46" value="0"/>
+                    <KeyFrameDouble frame="54" value="1"/>
+                    <KeyFrameDouble frame="64" value="0"/>
+                    <KeyFrameDouble frame="70" value="1"/>
+                    <KeyFrameDouble frame="82" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:332">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="18" value="1"/>
+                    <KeyFrameDouble frame="26" value="0"/>
+                    <KeyFrameDouble frame="46" value="1"/>
+                    <KeyFrameDouble frame="54" value="0"/>
+                    <KeyFrameDouble frame="82" value="1"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:341">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble frame="0" value="980"/>
+                    <KeyFrameDouble frame="4" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="8" value="964"/>
+                    <KeyFrameDouble frame="16" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="20" value="980"/>
+                    <KeyFrameDouble frame="32" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="36" value="964"/>
+                    <KeyFrameDouble frame="44" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="48" value="980"/>
+                    <KeyFrameDouble frame="52" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="56" value="964"/>
+                    <KeyFrameDouble frame="62" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="66" value="980"/>
+                    <KeyFrameDouble frame="68" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="72" value="964"/>
+                    <KeyFrameDouble frame="80" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="84" value="980"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+        <LinearAnimation name="Talking" loopValue="loop" duration="96" id="0:724">
+            <KeyedObject objectId="0:333">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="1"/>
+                    <KeyFrameDouble frame="6" value="0"/>
+                    <KeyFrameDouble frame="26" value="1"/>
+                    <KeyFrameDouble frame="34" value="0"/>
+                    <KeyFrameDouble frame="64" value="1"/>
+                    <KeyFrameDouble frame="70" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:334">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="6" value="1"/>
+                    <KeyFrameDouble frame="18" value="0"/>
+                    <KeyFrameDouble frame="34" value="1"/>
+                    <KeyFrameDouble frame="46" value="0"/>
+                    <KeyFrameDouble frame="54" value="1"/>
+                    <KeyFrameDouble frame="64" value="0"/>
+                    <KeyFrameDouble frame="70" value="1"/>
+                    <KeyFrameDouble frame="82" value="0"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:332">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble frame="0" value="0"/>
+                    <KeyFrameDouble frame="18" value="1"/>
+                    <KeyFrameDouble frame="26" value="0"/>
+                    <KeyFrameDouble frame="46" value="1"/>
+                    <KeyFrameDouble frame="54" value="0"/>
+                    <KeyFrameDouble frame="82" value="1"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:341">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble frame="0" value="980"/>
+                    <KeyFrameDouble frame="4" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="8" value="964"/>
+                    <KeyFrameDouble frame="16" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="20" value="980"/>
+                    <KeyFrameDouble frame="32" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="36" value="964"/>
+                    <KeyFrameDouble frame="44" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="48" value="980"/>
+                    <KeyFrameDouble frame="52" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="56" value="964"/>
+                    <KeyFrameDouble frame="62" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="66" value="980"/>
+                    <KeyFrameDouble frame="68" value="980" interpolationType="linear"/>
+                    <KeyFrameDouble frame="72" value="964"/>
+                    <KeyFrameDouble frame="80" value="964" interpolationType="linear"/>
+                    <KeyFrameDouble frame="84" value="980"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+</Rive>
