@@ -79,6 +79,12 @@ def motion(gesture, side):
         return [(f, 0, v * s, 0, 1) for f, v in ((0, 0), (20, 7), (40, 0), (60, 7), (80, 0), (100, 7), (120, 0), (144, 0))]
     if gesture == "Camera":
         return [(f, 0, 0, 0, v) for f, v in ((0, 1), (30, 1.1), (60, 1), (90, 1.1), (120, 1), (144, 1))]
+    if gesture == "Knock":  # three knocks of the fist into the palm
+        if side == "r":
+            return [(0, 0, 0, 0, 1), (144, 0, 0, 0, 1)]
+        return [(f, 0, v * s, v * s * 0.5, 1) for f, v in ((0, 0), (18, 11), (30, -2), (48, 11), (60, -2), (78, 11), (90, -2), (144, 0))]
+    if gesture == "Hello":  # small wave from the wrist
+        return [(f, 0, v * s * 0.3, v * s, 1) for f, v in ((0, 0), (20, 18), (44, -14), (68, 18), (92, -14), (116, 12), (144, 0))]
     if gesture == "Chin":
         return [(f, 0, v * s, v * s, 1) for f, v in ((0, 0), (48, 2.5), (96, -1.5), (144, 0))]
     return [(f, v * s * 0.4, v * s, v * s * 0.5, 1) for f, v in ((0, 0), (36, -6), (72, 1.5), (108, -3), (144, 0))]

@@ -57,6 +57,10 @@ HANDS = {
     # seen from the back: the other fingers fold away from the viewer
     "tap": dict(fingers=[(-2, FLAT), (0, (48, 112, 60)), (1, (58, 112, 60)), (2, (68, 112, 60))],
                 thumb=((-52, 48, -6), (-92, 108, -8), (-90, 156, -16), (-82, 190, -28)), back=True),
+    # fingers together, palm forward ("hold on")
+    "flat": dict(fingers=[(-3, FLAT), (-1, FLAT), (1, FLAT), (4, (2, 3, 2))], thumb=THUMB_SIDE),
+    # closed fist seen from the thumb side, for knocking into the other palm
+    "fist": dict(fingers=[(-2, (76, 98, 50)), (0, CURL), (1, (80, 100, 52)), (3, (84, 100, 52))], thumb=THUMB_FIST, yaw=24, scale=1.16),
     "chin": dict(fingers=[(-2, (0, 6, 4)), (0, (52, 108, 60)), (2, (62, 108, 60)), (4, (72, 108, 60))],
                  thumb=THUMB_L, back=True),
     # pointing at the viewer: finger axis mostly toward +z, thumb on top
@@ -300,7 +304,8 @@ def build(name):
         band, cuff, r = sample_sleeve(c["tex_r" if own else "tex"], c.get("r_r", c["r"]) if side == "r" else c["r"],
                                       o["sleeve_r" if own else "sleeve_l"], c.get("flat_r", 0.0) if own else 0.0)
         lens = {"up": [], "fore": []}
-        for pose in [p[side] for p in c["poses"].values() if side in p]:
+        # segment art is sized by the original gestures only, so adding gestures leaves their sleeves unchanged
+        for pose in [p[side] for g, p in c["poses"].items() if side in p and g not in c.get("extra", [])]:
             s, e, w = (np.array(q, float) for q in (c["rest"][side]["sh"], pose["elbow"], pose["wrist"]))
             lens["up"].append(np.linalg.norm(e - s) / 2)
             lens["fore"].append(np.linalg.norm(w - e) / 2)

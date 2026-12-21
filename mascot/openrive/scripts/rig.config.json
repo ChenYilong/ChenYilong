@@ -278,7 +278,12 @@
     ]
    }
   },
+  "extra": ["Explain", "Stop", "Knock", "Hello"],
   "poses": {
+   "Explain": {"l": {"elbow": [205, 460], "wrist": [130, 420], "hand": "palm", "angle": -78}, "r": {"elbow": [1150, 420], "wrist": [1230, 235], "hand": "point", "angle": 28}},
+   "Stop": {"l": {"elbow": [140, 450], "wrist": [215, 270], "hand": "flat", "angle": 0}},
+   "Knock": {"l": {"elbow": [190, 470], "wrist": [395, 335], "hand": "fist", "angle": 80}, "r": {"elbow": [1105, 480], "wrist": [915, 475], "hand": "palm", "angle": -84}},
+   "Hello": {"l": {"elbow": [120, 400], "wrist": [70, 215], "hand": "open", "angle": -20}},
    "Wave": {
     "l": {
      "elbow": [

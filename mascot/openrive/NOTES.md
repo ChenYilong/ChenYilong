@@ -161,3 +161,14 @@ build.py 修正监听器后没有从空白项目完整重跑过；本次的监�
 - 手臂改为关节骨架，新增 托下巴 / 拢耳 / 指镜头 / 双手对指。
 - 重建: `scripts/make_rig.py` (坐标 `scripts/rig.config.json`) → `scripts/add_rig.py` → `node scripts/rig_test.js <rive.js> <输出目录> <底版.riv> <新.riv> <w> <h>`。
 - 成品、哈希、测试结果、已知差距见 `screenshots/rig/REPORT.md`。
+
+## 手部重做与新手势 (mascot1 v12 / v13)
+
+- 底版 `mascot1-openrive.v8.riv`；只改了 mascot1，mascot 的成品未重建。
+- v12: 手型改为带指节的 3D 手指骨架 (`scripts/make_rig.py`)；食指 0.91、无名指 0.94、小指 0.75 (中指为 1)；拇指从掌根低处长出。Camera 重做 (斜向前指，带指节和指甲)，Chin 改为托下巴手型。sha256 `865c5a80aafbb9ade414c91ea15866ac5733ee67b1c10820efd8f8173d9e16ef`。
+- v13: 在 v12 上加 4 个手势，取自参考视频 `slefipmoreguestures.mp4` (秒): Explain (16, 98, 121)、Stop (70, 147)、Knock (33, 49, 127)、Hello (174)。原有 10 个手势保留。需要道具的 (放大镜、硬币、纸张) 未做。sha256 `6a582fc7a871ddd206896c0cdfdfcd8c034b73dd10c287e1d0853879e537db6c`。
+- 与说话时间的绑定沿用原机制: `talking` 开着时每约 2.4 s 从 13 个手势里随机换一个 (不连续重复)，关掉即收回；`victory` 仍单独触发。
+- `rig.config.json` 的 `extra` 列出后加的手势: 它们不参与袖子贴图长度的计算，原有袖子贴图逐字节不变。
+- `make_rig.py` 由两个角色共用: 以后重建 mascot 会换成新手型。
+- 测试: `node scripts/rig_test.js` 已支持 Windows (可用环境变量 `CHROME`)。对比图在 `screenshots/hands/`。
+- OpenRive / Rive 编辑器里的项目未更新。

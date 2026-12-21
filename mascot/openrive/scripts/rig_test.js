@@ -4,6 +4,8 @@
 const fs = require('fs'), os = require('os'), path = require('path'), { spawn } = require('child_process');
 const [riveJs, outDir, oldRiv, newRiv, W, H] = process.argv.slice(2);
 const b64 = p => fs.readFileSync(p).toString('base64');
+const poses = require('./rig.config.json')[/mascot1/.test(path.basename(oldRiv)) ? 'mascot1' : 'mascot'].poses;
+const pool = Object.keys(poses).length - 1; // every gesture but Victory is in the random pool
 
 async function inPage(c, mode) {
   const bytes = s => Uint8Array.from(atob(s), x => x.charCodeAt(0));
@@ -47,7 +49,7 @@ async function inPage(c, mode) {
 
   if (mode === 'shots') { // each gesture's hold frame at artboard size
     const shots = {}; let current = null, since = 0; set('talking', true);
-    for (let f = 0; f < 120 * 90 && Object.keys(shots).length < 9; f++) { await n.step(1 / 60); const g = gestures().filter(pose);
+    for (let f = 0; f < 120 * 90 && Object.keys(shots).length < c.pool; f++) { await n.step(1 / 60); const g = gestures().filter(pose);
       if (g.length) { current = g[g.length - 1]; since = f; }
       if (current && f - since === 60 && !shots[current]) shots[current] = png(); }
     set('talking', false); for (let f = 0; f < 200; f++) await n.step(1 / 60);
@@ -157,7 +159,7 @@ async function inChrome(mode, attempt = 1) {
     const evaluate = async expression => { const m = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
       if (m.result.exceptionDetails) throw new Error(JSON.stringify(m.result.exceptionDetails).slice(0, 1500)); return m.result.result.value; };
     const ready = async () => { while (await evaluate('typeof rive') !== 'object') await new Promise(r => setTimeout(r, 100)); };
-    const data = JSON.stringify({ w: mode === 'shots' ? 2 * W : +W, h: mode === 'shots' ? 2 * H : +H, oldData: b64(oldRiv), newData: b64(newRiv) });
+    const data = JSON.stringify({ pool, w: mode === 'shots' ? 2 * W : +W, h: mode === 'shots' ? 2 * H : +H, oldData: b64(oldRiv), newData: b64(newRiv) });
     await send('Runtime.enable', {});
     await ready();
     if (mode === 'sequence') return await evaluate(`(${inPage})(${data}, '${mode}')`);
