@@ -1,0 +1,2 @@
+hostcpu-attempt3-12818ec9a.csv: attempt 3 of the whole ohosTest (09:22:11 on, 2 s samples): 120 samples from 12/23/2026 09:22:11.868 to 12/23/2026 09:26:21.611 (host clock), host total CPU mean 54.6 %, min 11 %, max 100 %, samples >= 90 %: 22
+hostcpu-block2-12818ec9a.csv: block 2, 30 cold starts + fast loop (09:26 on, 5 s samples): 150 samples from 12/23/2026 09:26:17.858 to 12/23/2026 09:39:11.460 (host clock), host total CPU mean 60.8 %, min 8 %, max 100 %, samples >= 90 %: 61

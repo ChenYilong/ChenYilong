@@ -1,0 +1,309 @@
+> hvigor [33mWARN: Missing module info for local modules 'cyl-tab-bar-controller,cyl-collection-view-classify-menu,cyl-animated-item,cyl-animated-item-rive,cyl-animated-item-pag,cyl-animated-item-lottie,cyl-animated-item-rive-engine,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :entry:ohosTest(at)PreBuild... after 618 ms [39m
+> hvigor [32mUP-TO-DATE :cyltabbar:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylbadge:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylutils:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_lottie:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditemrive:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :classifymenu:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_rive:default(at)PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_pag:default(at)PreBuild...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)CreateModuleInfo... after 2 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)GenerateMetadata... after 8 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)GeneratePkgContextInfo... after 67 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessIntegratedHsp... after 2 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)CreateHarBuildProfile... after 5 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)MergeProfile... after 8 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)SyscapTransform... after 2 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessRouterMap... after 9 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessShareConfig... after 8 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessStartupConfig... after 37 ms [39m
+> hvigor [32mFinished :cylutils:default(at)CreateHarBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)MergeProfile... after 5 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)GenerateLoaderJson... after 55 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)CreateHarBuildProfile... after 4 ms [39m
+> hvigor [32mFinished :cylutils:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)MergeProfile... after 7 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)CreateHarBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cylutils:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)ProcessLibs...  [39m
+> hvigor [32mFinished :cylanimateditem:default(at)MergeProfile... after 8 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)CreateHarBuildProfile... after 6 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)CreateHarBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)CreateHarBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)CreateHarBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :classifymenu:default(at)MergeProfile... after 11 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)MergeProfile... after 6 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)MergeProfile... after 8 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)MergeProfile... after 6 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)CreateHarBuildProfile... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)CreateHarBuildProfile... after 4 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)MergeProfile... after 14 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)MergeProfile... after 7 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)CreateBuildProfile... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylutils:default(at)ProcessLibs...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)MergeProfile... after 49 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylutils:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)MakePackInfo... after 5 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessProfile... after 209 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessResource... after 8 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)BuildNativeWithCmake... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylbadge:default(at)ProcessLibs...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)CompileResource... after 935 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylbadge:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)OhosTestBuildJS... after 12 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem:default(at)ProcessLibs...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :classifymenu:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :classifymenu:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_lottie:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_pag:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditemrive:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :classifymenu:default(at)DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_lottie:default(at)DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_pag:default(at)DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditemrive:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :cyltabbar:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cyltabbar:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_rive:default(at)ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :cyltabbar:default(at)DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :cylanimateditem_rive:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :entry:ohosTest(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessLibs... after 35 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)DoNativeStrip... after 9 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)Cache-NativeLibs... after 11 ms [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:166:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:178:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:215:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:215:10
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:224:24
+ 'getStateByUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:226:12
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:229:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:229:12
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:244:26
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:245:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:246:25
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:249:9
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/entry/src/ohosTest/ets/test/CYLAnimatedItemFallback.test.ets:25:114
+ 'createModuleContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:6:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ets:13:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/entry/src/ohosTest/ets/testability/pages/Index.ets:58:91
+ 'createModuleContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81
+ 'getMediaContentSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1197:22
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9
+ The (at)Prop property 'tagWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9
+ The (at)Prop property 'tagHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33m[33m[39m [33mArkTS:WARN Property 'sourceMapsPath' not found in '(at)ohos/rive'.[39m [33m[39m[39m[39m
+[39m
+> hvigor [32mFinished :entry:ohosTest(at)OhosTestCompileArkTS... after 36 s 323 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)OhosTestCopyMockConfigJson... after 2 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)GeneratePkgModuleJson... after 6 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)ProcessCompiledResources... after 17 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)PackageHap... after 2 s 120 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)PackingCheck... after 16 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <OUT>\build-profile.json5.[39m
+> hvigor [32mFinished :entry:ohosTest(at)SignHap... after 2 ms [39m
+> hvigor [32mFinished :entry:ohosTest(at)CollectDebugSymbol... after 4 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 1 min 36 s 161 ms [39m

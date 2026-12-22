@@ -1,0 +1,74 @@
+# excerpt of the device hilog taken right after attempt 1 of the whole ohosTest (the full hilog is 62800 lines and stays raw, not published)
+# counts in the full hilog: onRecentKeyInput|onStartSceneFromRecent: 0; DispatchKeyEvent failed: 0
+12-23 04:14:49.328 11746 11951 I C01310/AppDfr: [appfreeze_inner189]start to sample freeze stack, eventName:THREAD_BLOCK_3S
+12-23 04:14:49.328 11746 11951 W C01310/AppDfr: [appfreeze_inner222]submit reportAppFreeze, name:THREAD_BLOCK_3S, startTime:2026-12-23 04:14:49.328
+12-23 04:14:49.396 11746 13633 W C01310/AppDfr: [appfreeze_inner258]get mainhandler dump, eventName:THREAD_BLOCK_3S, endTime:2026-12-23 04:14:49.396, interval:1 ms
+12-23 04:14:49.396 11746 13633 W C01310/AppDfr: [appfreeze_inner339]NotifyAppFault:THREAD_BLOCK_3S, pid:11746, bundleName:com.cyl.tabbar.harmony currentTime:2026-12-23 04:14:49.396, processExit:1 appfreezeInfo: enbleMainThreadSample:0.
+12-23 04:14:49.522   737  1071 W C01310/AppDfr: [AMSI7329]called, eventName:THREAD_BLOCK_3S, pid:11746, bundleName:com.cyl.tabbar.harmony, currentTime:2026-12-23 04:14:49.522
+12-23 04:14:49.523   737  1071 I C01310/AppDfr: [appfreeze_manager413]Insert cpuInfo ret:1, pid:11746, name:THREAD_BLOCK_3S, appfreezeInfo:, type:11746-20020057-com.cyl.tabbar.harmony
+12-23 04:14:49.523   737  1071 W C01310/AppDfr: [AMSI7299]submit NotifyAppFaultTask, eventName:THREAD_BLOCK_3S, bundleName:com.cyl.tabbar.harmony, endTime:2026-12-23 04:14:49.523, interval:1 ms, appfreezeInfo:, enbleMainThreadSample:0
+12-23 04:14:49.530   737 13639 W C01310/AppDfr: [appfreeze_manager200]NotifyAppFaultTask called, eventName:THREAD_BLOCK_3S, bundleName:com.cyl.tabbar.harmony, name_:AppfreezeManager12888, currentTime:2026-12-23 04:14:49.529
+12-23 04:14:50.537   737 13639 I C01310/AppDfr: [appfreeze_manager242]stackPath: /data/log/eventlog/freeze/THREAD_BLOCK_3S_20261223041449_11746_stack
+12-23 04:14:50.538   737 13639 I C01310/AppDfr: [appfreeze_manager242]stackPath: /data/log/eventlog/freeze/THREAD_BLOCK_3S_20261223041450_11746_binder
+12-23 04:14:50.576   737 13639 W C01310/AppDfr: [appfreeze_manager468]reportEvent:THREAD_BLOCK_3S, pid:11746, tid:11746, bundleName:com.cyl.tabbar.harmony, appRunningUniqueId:7429328, endTime:2026-12-23 04:14:50.576, interval:2 ms, eventId:-1 freezeInfoFile: f
+12-23 04:14:50.576   737 13639 W C01311/AppMS: [AMSI7224]name: THREAD_BLOCK_3S, faultType: 3, uid: 20020057, pid: 11746, bundleName: com.cyl.tabbar.harmony, processName: com.cyl.tabbar.harmony, faultData.forceExit:0, faultData.waitSaveState:0, isOccurException
+12-23 04:14:50.578   133  1120 I C02d01/EventLogger: CheckContinueReport: domain=AAFWK, eventName=THREAD_BLOCK_3S, pid=11746, happenTime=1797970490574
+12-23 04:14:50.579   133  1120 I C02d01/EventLogger: OnEvent: before submit event task to ffrt, eventName=THREAD_BLOCK_3S, pid=11746
+12-23 04:14:50.584   133 13499 I C02d01/EventLogger: operator(): time:1797970490583 jsonExtraInfo is {"domain_":"AAFWK","name_":"THREAD_BLOCK_3S","type_":1,"time_":1797970490574,"tz_":"+0800","pid_":737,"tid_":13639,"uid_":5523,"log_":0,"id_":"0514589196008055
+12-23 04:14:50.746   133 13499 I C02d01/EventLogger: GetAppFreezeStack: Current jsonStack is? jsonStack:/data/log/eventlog/freeze/THREAD_BLOCK_3S_20261223041449_11746_stack
+12-23 04:14:50.757   133 13499 I C02d01/EventLogger: WriteBinderInfo: Current binderInfo is? binderInfo:/data/log/eventlog/freeze/THREAD_BLOCK_3S_20261223041450_11746_binder,,
+12-23 04:14:51.237   133 13499 I C02d01/EventLogger: StartLogCollect: Collect on finish, name: THREAD_BLOCK_3S-11746-20261223041450.log
+12-23 04:14:52.277   133   531 I C02d01/FreezeDetector: MakeWatchPoint: watchpoint domain=AAFWK, stringid=THREAD_BLOCK_3S, pid=11746, uid=20020057, seq=0, packageName=com.cyl.tabbar.harmony, processName=com.cyl.tabbar.harmony, logFile=/data/log/eventlog/THREAD
+12-23 04:14:52.408 11746 11951 I C01310/AppDfr: [appfreeze_inner200]stop to sample freeze stack, eventName:THREAD_BLOCK_6S freezeFile: foreGround:1 enbleMainThreadSample:0.
+12-23 04:14:52.408 11746 11951 W C01310/AppDfr: [appfreeze_inner222]submit reportAppFreeze, name:THREAD_BLOCK_6S, startTime:2026-12-23 04:14:52.408
+12-23 04:14:52.417 11746 13633 W C01310/AppDfr: [appfreeze_inner258]get mainhandler dump, eventName:THREAD_BLOCK_6S, endTime:2026-12-23 04:14:52.417, interval:8 ms
+12-23 04:14:52.822   737  1071 I C01336/AMS: [app_exit_reason_data_manager131]set reason info: {"ability_list":["TestAbility"],"exit_msg":"Kill Reason:THREAD_BLOCK_6S","kill_msg":"","pid":11746,"process_name":"com.cyl.tabbar.harmony","process_state":2,"pss_val
+12-23 04:14:52.822 11746 13633 W C01310/AppDfr: [appfreeze_inner339]NotifyAppFault:THREAD_BLOCK_6S, pid:11746, bundleName:com.cyl.tabbar.harmony currentTime:2026-12-23 04:14:52.822, processExit:1 appfreezeInfo: enbleMainThreadSample:0.
+12-23 04:14:52.823   737  1071 W C01310/AppDfr: [AMSI7329]called, eventName:THREAD_BLOCK_6S, pid:11746, bundleName:com.cyl.tabbar.harmony, currentTime:2026-12-23 04:14:52.822
+12-23 04:14:52.823   737  1071 I C01310/AppDfr: [appfreeze_manager802]durationTime: 7616857, SetFreezeState: THREAD_BLOCK_6S
+12-23 04:14:52.824   737  1071 W C01310/AppDfr: [AMSI7299]submit NotifyAppFaultTask, eventName:THREAD_BLOCK_6S, bundleName:com.cyl.tabbar.harmony, endTime:2026-12-23 04:14:52.824, interval:1 ms, appfreezeInfo:, enbleMainThreadSample:0
+12-23 04:14:52.825   737 13639 W C01310/AppDfr: [appfreeze_manager200]NotifyAppFaultTask called, eventName:THREAD_BLOCK_6S, bundleName:com.cyl.tabbar.harmony, name_:AppfreezeManager12888, currentTime:2026-12-23 04:14:52.825
+12-23 04:14:53.274   737 13639 I C01310/AppDfr: [appfreeze_manager242]stackPath: /data/log/eventlog/freeze/THREAD_BLOCK_6S_20261223041452_11746_stack
+12-23 04:14:53.275   737 13639 I C01310/AppDfr: [appfreeze_manager428]name:THREAD_BLOCK_6S, cpuInfoFile:,/data/log/eventlog/cpu-info-2002005720261223041453, type:11746-20020057-com.cyl.tabbar.harmony
+12-23 04:14:53.275   737 13639 W C01310/AppDfr: [appfreeze_manager468]reportEvent:THREAD_BLOCK_6S, pid:11746, tid:-1, bundleName:com.cyl.tabbar.harmony, appRunningUniqueId:7429328, endTime:2026-12-23 04:14:53.275, interval:1 ms, eventId:-1 freezeInfoFile:,/dat
+12-23 04:14:53.275   737 13639 W C01311/AppMS: [AMSI7224]name: THREAD_BLOCK_6S, faultType: 3, uid: 20020057, pid: 11746, bundleName: com.cyl.tabbar.harmony, processName: com.cyl.tabbar.harmony, faultData.forceExit:1, faultData.waitSaveState:0, isOccurException
+12-23 04:14:53.329   133  1120 I C02d01/EventLogger: CheckContinueReport: domain=AAFWK, eventName=THREAD_BLOCK_6S, pid=11746, happenTime=1797970493275
+12-23 04:14:53.329   133  1120 I C02d01/EventLogger: OnEvent: before submit event task to ffrt, eventName=THREAD_BLOCK_6S, pid=11746
+12-23 04:14:53.329   133 13453 I C02d01/EventLogger: operator(): time:1797970493329 jsonExtraInfo is {"domain_":"AAFWK","name_":"THREAD_BLOCK_6S","type_":1,"time_":1797970493275,"tz_":"+0800","pid_":737,"tid_":13639,"uid_":5523,"log_":0,"id_":"0078876228792043
+12-23 04:14:53.451   133 13453 I C02d01/EventLogger: GetAppFreezeStack: Current jsonStack is? jsonStack:/data/log/eventlog/freeze/THREAD_BLOCK_6S_20261223041452_11746_stack
+12-23 04:14:56.231   133 13453 I C02d01/EventLogger: StartLogCollect: Collect on finish, name: THREAD_BLOCK_6S-11746-20261223041453.log
+12-23 04:14:56.422   737 13608 W C01311/AppMS: [AMSI7405]faultData: com.cyl.tabbar.harmony,pid: 11746 will exit because APP_FREEZE
+12-23 04:14:56.422   737 13608 I C01311/AppMS: [AMSI3041]kill reason=THREAD_BLOCK_6S, 11746
+12-23 04:14:56.423   737 13608 W C01311/AppMS: [AMSI3065]kill pid 11746, ret:0, Kill Reason:THREAD_BLOCK_6S,callingPid=737
+12-23 04:14:56.423   737 13608 W C01311/AppMS: [AMSI3090]hisysevent write result=0, send event [FRAMEWORK,PROCESS_KILL], pid=11746, processName=com.cyl.tabbar.harmony, msg=THREAD_BLOCK_6S, FOREGROUND=1, ret=0
+12-23 04:14:56.626   280  1706 I C05a01/ATM: [OnProcessDied:38]OnProcessDied pid 11746
+12-23 04:14:56.626   280  1706 I C05a01/ATM: [OnProcessDied:38]OnProcessDied pid 11746
+12-23 04:14:56.632   262 13668 E C01724/TASK_DETECTION: [a92abdda409a2cc] [OnProcessDied:463]Task detection feature is not ready
+12-23 04:14:56.632   380  1116 I C02220/SocketSessionManager: in OnProcessDied, 'com.cyl.tabbar.harmony' died, pid:11746
+12-23 04:14:56.645   226  1727 I C02699/MM: OnProcessDied uid=20020057, pid=11746, procName=com.cyl.tabbar.harmony, bundle=com.cyl.tabbar.harmony
+12-23 04:14:57.236   133   531 I C02d01/FreezeDetector: MakeWatchPoint: watchpoint domain=AAFWK, stringid=THREAD_BLOCK_6S, pid=11746, uid=20020057, seq=0, packageName=com.cyl.tabbar.harmony, processName=com.cyl.tabbar.harmony, logFile=/data/log/eventlog/THREAD
+12-23 04:15:06.278   133 13680 I C02d01/FreezeDetector: ProcessEvent: process event [AAFWK, THREAD_BLOCK_3S]
+12-23 04:15:07.243   133 13774 I C02d01/FreezeDetector: ProcessEvent: process event [AAFWK, THREAD_BLOCK_6S]
+12-23 04:15:07.973   133 13774 I C02d01/FreezeDetector: InitLogBody: merging list size 2
+12-23 04:15:07.973   133 13774 I C02d01/FreezeDetector: InitLogBody: merging file:/data/log/eventlog/THREAD_BLOCK_3S-11746-20261223041450.log.
+12-23 04:15:07.977   133 13774 I C02d01/FreezeDetector: InitLogBody: merging file:/data/log/eventlog/THREAD_BLOCK_6S-11746-20261223041453.log.
+12-23 04:15:07.983   133 13774 I C02d01/FreezeDetector: MergeFreezeExtFile: failed to get freeze sample stack file, eventName:THREAD_BLOCK_6S.
+12-23 04:15:07.986   133 13774 I C02d11/Faultlogger: VerifyModule: Start saving Faultlog of Process:11746, Name:com.cyl.tabbar.harmony, Reason:THREAD_BLOCK_6S.
+12-23 04:15:07.991   133 13774 I C02d10/ExtractRule: ParseRule: ParseFile eventId APP_FREEZE, FeatureId 63_APP_FREEZE_00.
+12-23 04:15:07.992   133 13774 I C02d10/FeatureAnalysis: AnalysisLog: <1797970507> begin analysis </data/log/faultlog/freeze/appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453-1797970493275.tmp>, eventType is <APP_FREEZE>.
+12-23 04:15:08.111   133 13774 I C02d11/Faultlogger: PrintFaultLogInfo: 
+12-23 04:15:08.111   133 13774 I C02d11/Faultlogger: Save Faultlog of Process:11746
+12-23 04:15:08.111   133 13774 I C02d11/Faultlogger: ModuleName:com.cyl.tabbar.harmony
+12-23 04:15:08.111   133 13774 I C02d11/Faultlogger: Reason:THREAD_BLOCK_6S
+12-23 04:15:08.112   133 13774 I C02d11/FaultLogDatabase: operator(): SaveFaultLogInfo for event: APP_FREEZE, and result = 0
+12-23 04:15:08.112   133 13774 I C02d11/Faultlogger: ReportAppFreezeToAppEvent: Start to report freezeJson !!!
+12-23 04:15:08.114   133 13774 I C02d11/Faultlogger: GetFreezeJsonCollector: load FreezeJsonFile.
+12-23 04:15:08.116   133 13774 I C02d11/Faultlogger: GetHilogByPid: read hilog start
+12-23 04:15:08.169   133 13774 I C02d11/Faultlogger: GetHilogByPid: get hilog waitpid 13830 success
+12-23 04:15:08.170   133 13774 I C02d11/Faultlogger: FillProcMemory: GET FreezeJson rss=371616, vss=2551684.
+12-23 04:15:08.170   133 13774 I C02d11/Faultlogger: FillSystemMemory: GET FreezeJson sysFreeMem=1969788, sysAvailMem=2654448,        sysTotalMem=4025352.
+12-23 04:15:08.216   133 13774 I C02d11/Faultlogger: ReportAppFreezeToAppEvent: Report FreezeJson Successfully!
+12-23 04:15:08.216   133   453 I C02d11/FaultloggerFilter: OnEvent: OnEvent handle APP_FREEZE
+12-23 04:15:08.219   133 13774 I C02d11/FaultloggerExt: GetExtName: bundleName: com.cyl.tabbar.harmony, find extName failed
+12-23 04:15:08.219   133 13774 I C02d11/FaultloggerExt: OnFault: com.cyl.tabbar.harmony Unsupported faultlog abily
+12-23 04:15:08.224   133   453 I C02d11/FaultloggerFilter: OnEvent: APP_FREEZE is not need filter

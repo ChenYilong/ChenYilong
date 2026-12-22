@@ -1,0 +1,452 @@
+[
+ {
+  "tab": "city",
+  "run": 1,
+  "pids": {
+   "pid_before": "22426",
+   "pid_after_stop": "",
+   "pid_after_start": "22558"
+  },
+  "first_page_s": 3.5,
+  "switch_ok": "yes",
+  "switch_s": 3.3,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 2,
+  "pids": {
+   "pid_before": "22558",
+   "pid_after_stop": "",
+   "pid_after_start": "22814"
+  },
+  "first_page_s": 3.5,
+  "switch_ok": "yes",
+  "switch_s": 2.5,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 3,
+  "pids": {
+   "pid_before": "22814",
+   "pid_after_stop": "",
+   "pid_after_start": "23144"
+  },
+  "first_page_s": 12.6,
+  "switch_ok": "yes",
+  "switch_s": 7.0,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 4,
+  "pids": {
+   "pid_before": "23144",
+   "pid_after_stop": "",
+   "pid_after_start": "23514"
+  },
+  "first_page_s": 15.0,
+  "switch_ok": "yes",
+  "switch_s": 4.7,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 5,
+  "pids": {
+   "pid_before": "23514",
+   "pid_after_stop": "",
+   "pid_after_start": "23911"
+  },
+  "first_page_s": 8.1,
+  "switch_ok": "yes",
+  "switch_s": 12.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 6,
+  "pids": {
+   "pid_before": "23911",
+   "pid_after_stop": "",
+   "pid_after_start": "24366"
+  },
+  "first_page_s": 13.8,
+  "switch_ok": "yes",
+  "switch_s": 9.5,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 7,
+  "pids": {
+   "pid_before": "24366",
+   "pid_after_stop": "",
+   "pid_after_start": "24727"
+  },
+  "first_page_s": 3.3,
+  "switch_ok": "yes",
+  "switch_s": 1.3,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 8,
+  "pids": {
+   "pid_before": "24727",
+   "pid_after_stop": "",
+   "pid_after_start": "25122"
+  },
+  "first_page_s": 2.7,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 9,
+  "pids": {
+   "pid_before": "25122",
+   "pid_after_stop": "",
+   "pid_after_start": "25488"
+  },
+  "first_page_s": 3.3,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "city",
+  "run": 10,
+  "pids": {
+   "pid_before": "25488",
+   "pid_after_stop": "",
+   "pid_after_start": "25835"
+  },
+  "first_page_s": 2.7,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 1,
+  "pids": {
+   "pid_before": "25835",
+   "pid_after_stop": "",
+   "pid_after_start": "26180"
+  },
+  "first_page_s": 2.7,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 2,
+  "pids": {
+   "pid_before": "26180",
+   "pid_after_stop": "",
+   "pid_after_start": "26548"
+  },
+  "first_page_s": 1.8,
+  "switch_ok": "yes",
+  "switch_s": 1.1,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 3,
+  "pids": {
+   "pid_before": "26548",
+   "pid_after_stop": "",
+   "pid_after_start": "26888"
+  },
+  "first_page_s": 3.3,
+  "switch_ok": "yes",
+  "switch_s": 1.5,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 4,
+  "pids": {
+   "pid_before": "26888",
+   "pid_after_stop": "",
+   "pid_after_start": "27215"
+  },
+  "first_page_s": 2.0,
+  "switch_ok": "yes",
+  "switch_s": 1.1,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 5,
+  "pids": {
+   "pid_before": "27215",
+   "pid_after_stop": "",
+   "pid_after_start": "27546"
+  },
+  "first_page_s": 2.6,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 6,
+  "pids": {
+   "pid_before": "27546",
+   "pid_after_stop": "",
+   "pid_after_start": "27866"
+  },
+  "first_page_s": 2.7,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 7,
+  "pids": {
+   "pid_before": "27866",
+   "pid_after_stop": "",
+   "pid_after_start": "28204"
+  },
+  "first_page_s": 1.9,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 8,
+  "pids": {
+   "pid_before": "28204",
+   "pid_after_stop": "",
+   "pid_after_start": "28562"
+  },
+  "first_page_s": 2.6,
+  "switch_ok": "yes",
+  "switch_s": 1.3,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 9,
+  "pids": {
+   "pid_before": "28562",
+   "pid_after_stop": "",
+   "pid_after_start": "28900"
+  },
+  "first_page_s": 20.6,
+  "switch_ok": "yes",
+  "switch_s": 6.4,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "message",
+  "run": 10,
+  "pids": {
+   "pid_before": "28900",
+   "pid_after_stop": "",
+   "pid_after_start": "29190"
+  },
+  "first_page_s": 11.0,
+  "switch_ok": "yes",
+  "switch_s": 7.0,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 1,
+  "pids": {
+   "pid_before": "29190",
+   "pid_after_stop": "",
+   "pid_after_start": "29592"
+  },
+  "first_page_s": 4.2,
+  "switch_ok": "yes",
+  "switch_s": 1.6,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 2,
+  "pids": {
+   "pid_before": "29592",
+   "pid_after_stop": "",
+   "pid_after_start": "29997"
+  },
+  "first_page_s": 5.0,
+  "switch_ok": "yes",
+  "switch_s": 2.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 3,
+  "pids": {
+   "pid_before": "29997",
+   "pid_after_stop": "",
+   "pid_after_start": "30350"
+  },
+  "first_page_s": 5.7,
+  "switch_ok": "yes",
+  "switch_s": 1.3,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 4,
+  "pids": {
+   "pid_before": "30350",
+   "pid_after_stop": "",
+   "pid_after_start": "30751"
+  },
+  "first_page_s": 5.7,
+  "switch_ok": "yes",
+  "switch_s": 1.1,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 5,
+  "pids": {
+   "pid_before": "30751",
+   "pid_after_stop": "",
+   "pid_after_start": "31119"
+  },
+  "first_page_s": 2.9,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 6,
+  "pids": {
+   "pid_before": "31119",
+   "pid_after_stop": "",
+   "pid_after_start": "31500"
+  },
+  "first_page_s": 2.5,
+  "switch_ok": "yes",
+  "switch_s": 1.3,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 7,
+  "pids": {
+   "pid_before": "31500",
+   "pid_after_stop": "",
+   "pid_after_start": "31842"
+  },
+  "first_page_s": 3.0,
+  "switch_ok": "yes",
+  "switch_s": 1.2,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 8,
+  "pids": {
+   "pid_before": "31842",
+   "pid_after_stop": "",
+   "pid_after_start": "32179"
+  },
+  "first_page_s": 2.6,
+  "switch_ok": "yes",
+  "switch_s": 1.1,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 9,
+  "pids": {
+   "pid_before": "32179",
+   "pid_after_stop": "",
+   "pid_after_start": "32535"
+  },
+  "first_page_s": 14.2,
+  "switch_ok": "yes",
+  "switch_s": 7.0,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ },
+ {
+  "tab": "me",
+  "run": 10,
+  "pids": {
+   "pid_before": "32535",
+   "pid_after_stop": "",
+   "pid_after_start": "377"
+  },
+  "first_page_s": 12.1,
+  "switch_ok": "yes",
+  "switch_s": 2.6,
+  "new": [],
+  "reasons": [],
+  "note": "probe visible before tap: False; "
+ }
+]

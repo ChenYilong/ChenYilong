@@ -1,0 +1,8 @@
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>b/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 46 s 7 ms 
+> hvigor BUILD SUCCESSFUL in 17 s 202 ms 
+> hvigor BUILD SUCCESSFUL in 12 s 258 ms 
+<OUT>b/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>b/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 30 s 587 ms 
+<OUT>b/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap

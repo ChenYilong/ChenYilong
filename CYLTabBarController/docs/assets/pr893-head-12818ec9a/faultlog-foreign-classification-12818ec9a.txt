@@ -1,0 +1,144 @@
+# faultlog-foreign-classification-12818ec9a.txt
+# Read-only. Every file below was copied with `hdc file recv` from /data/log/faultlog/faultlogger and parsed on the host (classify.py in the same folder).
+# Nothing was deleted or changed on the device by me.
+# Files that are foreign (made by other workers' runs or earlier rounds, not by my blocks of this round): every file except the one marked NEW.
+# NOT READ: appfreeze-com.cyl.tabbar.harmony-20020057-20261222190321558.log (device 2026-12-22 19:03:21, THREAD_BLOCK_6S, 367168 bytes, row in faultlogs-before-12818ec9a.txt).
+#   It was removed by the device itself (faultlogger rotation, 24 files kept) at 2026-12-23 04:15:08 device time, when the new file below was saved:
+#   see hilog-faultlog-rotation-12818ec9a.txt ("DoDeleteLogFiles: Remove file ... 20261222190321558.log"). I had listed it, but had not yet opened it.
+# Column meaning: bundle/process = Module name line; "libmeasure in the main-thread stack" = the longest stack block of the main thread (Tid = Pid) contains libmeasure.z.so.
+
+# classification of every file in the device faultlogger folder (read with `hdc file recv`, nothing deleted or changed on the device)
+# device clock = host minus 5 h
+
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222190805393.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 3400 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-19:08:05:393 | file mtime: 2026-12-22 19:08 | size 372300 bytes
+    main thread (Tid 3400) top frame in librosen_text.z.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 12
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222191734784.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 3488 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-19:17:34:784 | file mtime: 2026-12-22 19:17 | size 372668 bytes
+    main thread (Tid 3488) top frame in librosen_text.z.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 11
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222192349543.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 3372 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-19:23:49:543 | file mtime: 2026-12-22 19:24 | size 321686 bytes
+    main thread (Tid 3372) top frame in ?; libmeasure in the main-thread stack: no; MeasureTextSize: no; frames in the main-thread block: 0
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222193934248.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 9512 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-19:39:34:248 | file mtime: 2026-12-22 19:39 | size 361971 bytes
+    main thread (Tid 9512) top frame in librosen_text.z.so; libmeasure in the main-thread stack: yes; MeasureTextSize: no; frames in the main-thread block: 10
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222200853416.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 5115 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-20:08:53:416 | file mtime: 2026-12-22 20:09 | size 364775 bytes
+    main thread (Tid 5115) top frame in librosen_text.z.so; libmeasure in the main-thread stack: yes; MeasureTextSize: no; frames in the main-thread block: 8
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222204350009.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 11202 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-20:43:50:9 | file mtime: 2026-12-22 20:44 | size 365938 bytes
+    main thread (Tid 11202) top frame in ld-musl-x86_64.so; libmeasure in the main-thread stack: yes; MeasureTextSize: no; frames in the main-thread block: 12
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222223055547.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 5388 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-22:30:55:547 | file mtime: 2026-12-22 22:31 | size 367210 bytes
+    main thread (Tid 5388) top frame in ld-musl-x86_64.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 13
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222231453168.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 1434 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-23:14:53:168 | file mtime: 2026-12-22 23:15 | size 357932 bytes
+    main thread (Tid 1434) top frame in ld-musl-x86_64.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 13
+appfreeze-com.cyl.tabbar.harmony-20020057-20261222231945612.log
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 6091 | foreground: Yes
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/22-23:19:45:612 | file mtime: 2026-12-22 23:19 | size 361781 bytes
+    main thread (Tid 6091) top frame in ld-musl-x86_64.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 9
+appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log   <<< NEW in this round: made during attempt 1 of the whole ohosTest (see the report), not foreign
+    kind: appfreeze | bundle/process: com.cyl.tabbar.harmony | pid 11746 | foreground: No
+    reason line: THREAD_BLOCK_6S
+    device time in the file: 2026/12/23-04:14:53:275 | file mtime: 2026-12-23 04:15 | size 369346 bytes
+    main thread (Tid 11746) top frame in ld-musl-x86_64.so; libmeasure in the main-thread stack: yes; MeasureTextSize: yes; frames in the main-thread block: 17
+cppcrash-com.cyl.classifymenu.rn-20020061-20261220133655579.log
+    kind: cppcrash | bundle/process: com.cyl.classifymenu.rn | pid 25222 | foreground: Yes
+    reason line: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b67aa18
+    device time in the file: 2026-12-20 13:36:55.579 | file mtime: 2026-12-20 13:36 | size 533873 bytes
+    fault thread 25222, Name:classifymenu.rn; top frames in /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)(0e185c8c5e8f20cdf15b9b54ef39a4b9), /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,, /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,; process life time: 29s
+cppcrash-com.cyl.classifymenu.rn-20020061-20261220133700010.log
+    kind: cppcrash | bundle/process: com.cyl.classifymenu.rn | pid 25532 | foreground: Yes
+    reason line: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b66f6e8
+    device time in the file: 2026-12-20 13:37:00.010 | file mtime: 2026-12-20 13:37 | size 540357 bytes
+    fault thread 25532, Name:classifymenu.rn; top frames in /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)(0e185c8c5e8f20cdf15b9b54ef39a4b9), /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,, /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,; process life time: 8s
+cppcrash-com.cyl.classifymenu.rn-20020061-20261221123432344.log
+    kind: cppcrash | bundle/process: com.cyl.classifymenu.rn | pid 26467 | foreground: Yes
+    reason line: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f637fcbc398
+    device time in the file: 2026-12-21 12:34:32.344 | file mtime: 2026-12-21 12:34 | size 534919 bytes
+    fault thread 26467, Name:classifymenu.rn; top frames in /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)(0e185c8c5e8f20cdf15b9b54ef39a4b9), /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,, /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool,; process life time: 39s
+cppcrash-processdump-1202-20261220174701730.log
+    kind: cppcrash | bundle/process: processdump | pid 24457 | foreground: -
+    reason line: Signal:SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010
+    device time in the file: 2026-12-20 17:47:01.730 | file mtime: 2026-12-20 17:47 | size 81590 bytes
+    fault thread 24457, Name:processdump; top frames in /system/lib64/chipset-sdk-sp/libunwinder.z.so(85d4976df5f5e2a53ac420c45475f3d6), /system/lib64/chipset-sdk-sp/libunwinder.z.so(OHOS::HiviewDFX::DfxMap::GetElf(int)+137)(85d4976df5f5e2a53ac420c45475f3d6), /system/lib64/chipset-sdk-sp/libunwinder.z.so(85d4976df5f5e2a53ac420c45475f3d6); process life time: -
+cppcrash-processdump-1202-20261222192346643.log
+    kind: cppcrash | bundle/process: processdump | pid 3620 | foreground: -
+    reason line: Signal:SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010
+    device time in the file: 2026-12-22 19:23:46.643 | file mtime: 2026-12-22 19:23 | size 81697 bytes
+    fault thread 3620, Name:processdump; top frames in /system/lib64/chipset-sdk-sp/libunwinder.z.so(85d4976df5f5e2a53ac420c45475f3d6), /system/lib64/chipset-sdk-sp/libunwinder.z.so(OHOS::HiviewDFX::DfxMap::GetElf(int)+137)(85d4976df5f5e2a53ac420c45475f3d6), /system/lib64/chipset-sdk-sp/libunwinder.z.so(85d4976df5f5e2a53ac420c45475f3d6); process life time: -
+sysfreeze-com.cyl.tabbar.harmony-20020057-20261220195229546.log
+    kind: sysfreeze | bundle/process: com.cyl.tabbar.harmony | pid 5024 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/20-19:52:29:546 | file mtime: 2026-12-20 19:52 | size 440826 bytes
+    watchdog line: sysfreeze: com.cyl.tabbar.harmony LIFECYCLE_TIMEOUT at 20261220195229; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.cyl.tabbar.harmony-20020057-20261221002224223.log
+    kind: sysfreeze | bundle/process: com.cyl.tabbar.harmony | pid 4403 | foreground: Yes
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/21-00:22:24:223 | file mtime: 2026-12-21 00:22 | size 444217 bytes
+    watchdog line: sysfreeze: com.cyl.tabbar.harmony LIFECYCLE_TIMEOUT at 20261221002224; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.cyl.tabbar.harmony-20020057-20261222113040458.log
+    kind: sysfreeze | bundle/process: com.cyl.tabbar.harmony | pid 26743 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/22-11:30:40:458 | file mtime: 2026-12-22 11:30 | size 129459 bytes
+    watchdog line: sysfreeze: com.cyl.tabbar.harmony LIFECYCLE_TIMEOUT at 20261222113040; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.ohos.sceneboard-20020009-20261220184817671.log
+    kind: sysfreeze | bundle/process: com.ohos.sceneboard | pid 1524 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/20-18:48:17:671 | file mtime: 2026-12-20 18:49 | size 124583 bytes
+    watchdog line: sysfreeze: com.ohos.sceneboard LIFECYCLE_TIMEOUT at 20261220184817; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.ohos.sceneboard-20020009-20261220184836847.log
+    kind: sysfreeze | bundle/process: com.ohos.sceneboard | pid 2174 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/20-18:48:36:847 | file mtime: 2026-12-20 18:48 | size 167879 bytes
+    watchdog line: sysfreeze: com.ohos.sceneboard LIFECYCLE_TIMEOUT at 20261220184836; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.ohos.sceneboard-20020009-20261220194924452.log
+    kind: sysfreeze | bundle/process: com.ohos.sceneboard | pid 1553 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/20-19:49:24:452 | file mtime: 2026-12-20 19:49 | size 144717 bytes
+    watchdog line: sysfreeze: com.ohos.sceneboard LIFECYCLE_TIMEOUT at 20261220194924; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.ohos.sceneboard-20020009-20261222131752727.log
+    kind: sysfreeze | bundle/process: com.ohos.sceneboard | pid 1481 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/22-13:17:52:727 | file mtime: 2026-12-22 13:18 | size 117497 bytes
+    watchdog line: sysfreeze: com.ohos.sceneboard LIFECYCLE_TIMEOUT at 20261222131752; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-com.ohos.sceneboard-20020009-20261222192658905.log
+    kind: sysfreeze | bundle/process: com.ohos.sceneboard | pid 1357 | foreground: No
+    reason line: LIFECYCLE_TIMEOUT
+    device time in the file: 2026/12/22-19:26:58:905 | file mtime: 2026-12-22 19:27 | size 132063 bytes
+    watchdog line: sysfreeze: com.ohos.sceneboard LIFECYCLE_TIMEOUT at 20261222192658; events in the file: LIFECYCLE_HALF_TIMEOUT, LIFECYCLE_TIMEOUT
+sysfreeze-render_service-1003-20261222192055515.log
+    kind: sysfreeze | bundle/process: render_service | pid 678 | foreground: -
+    reason line: SERVICE_BLOCK
+    device time in the file: 2026-12-22 19:20:47.000 | file mtime: 2026-12-22 19:21 | size 174626 bytes
+    watchdog line: sysfreeze: render_service SERVICE_BLOCK at 20261222192055; events in the file: SERVICE_WARNING, SERVICE_BLOCK
+
+# groups (count | kind | bundle/process | reason line)
+10 | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S
+1 | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b66f6e8
+1 | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b67aa18
+1 | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f637fcbc398
+2 | cppcrash | processdump | Signal:SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010
+3 | sysfreeze | com.cyl.tabbar.harmony | LIFECYCLE_TIMEOUT
+5 | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT
+1 | sysfreeze | render_service | SERVICE_BLOCK
+
+# files read: 24

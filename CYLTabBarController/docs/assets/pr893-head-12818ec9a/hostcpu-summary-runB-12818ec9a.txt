@@ -1,0 +1,8 @@
+Host CPU per block, run B, head 12818ec9a (typeperf \Processor(_Total)\% Processor Time, 2 s samples; the idle check before each block used 5 s samples)
+
+hostcpu-block1-build-runB-12818ec9a.csv: block 1: both builds (four hvigor runs): samples 105, mean 14.4 %, max 75 %, samples >= 90 %: 0
+hostcpu-attempt1-runB-12818ec9a.csv: block 1: ohosTest attempt 1: samples 85, mean 9.8 %, max 89 %, samples >= 90 %: 0
+hostcpu-block2-coldstarts-runB-12818ec9a.csv: block 2: 30 cold starts: samples 222, mean 7.7 %, max 48 %, samples >= 90 %: 0
+hostcpu-block2-fastloop-runB-12818ec9a.csv: block 2: fast tab loop: samples 9, mean 5.4 %, max 9 %, samples >= 90 %: 0
+
+Run A for comparison (hostcpu-summary-12818ec9a.txt of run A): attempt 3 mean 54.6 %, block 2 mean 60.8 %.

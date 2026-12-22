@@ -1,0 +1,3 @@
+baseline = faultlogs-before-12818ec9a.txt (device 2026-12-23 03:58:14); final = faultlogs-after-12818ec9a.txt
+NEW (name not in the baseline): appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log
+GONE (removed by the device itself, see hilog-faultlog-rotation-12818ec9a.txt): appfreeze-com.cyl.tabbar.harmony-20020057-20261222190321558.log

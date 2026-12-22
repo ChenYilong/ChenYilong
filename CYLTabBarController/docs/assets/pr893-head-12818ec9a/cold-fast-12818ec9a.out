@@ -1,0 +1,8 @@
+flood 0
+cold start first page s 2.9 pids {'pid_before': '377', 'pid_after_stop': '', 'pid_after_start': '1105'}
+tab centres {'city': (393, 2636), 'message': (921, 2636), 'me': (1183, 2636)}
+{'round': 1, 'click_start_to_start_gaps_s': [0.33, 0.35, 0.35, 0.33], 'click_call_durations_s': [0.33, 0.35, 0.35, 0.33, 0.41], 'last_tab_city_probe_shown_s': 2.9, 'new': [], 'reasons': []}
+{'round': 2, 'click_start_to_start_gaps_s': [0.37, 0.36, 0.37, 0.44], 'click_call_durations_s': [0.37, 0.36, 0.37, 0.44, 0.42], 'last_tab_city_probe_shown_s': 1.4, 'new': [], 'reasons': []}
+{'round': 3, 'click_start_to_start_gaps_s': [0.34, 0.3, 0.38, 0.3], 'click_call_durations_s': [0.34, 0.3, 0.38, 0.3, 0.38], 'last_tab_city_probe_shown_s': 1.2, 'new': [], 'reasons': []}
+{'round': 4, 'click_start_to_start_gaps_s': [0.26, 0.31, 0.32, 0.31], 'click_call_durations_s': [0.26, 0.31, 0.32, 0.31, 0.32], 'last_tab_city_probe_shown_s': 1.2, 'new': [], 'reasons': []}
+{'round': 5, 'click_start_to_start_gaps_s': [0.32, 0.28, 0.28, 0.36], 'click_call_durations_s': [0.32, 0.28, 0.28, 0.36, 0.29], 'last_tab_city_probe_shown_s': 1.2, 'new': [], 'reasons': []}

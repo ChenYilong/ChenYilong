@@ -1,0 +1,10 @@
+City cyl-tab-city: runs 10, switch ok 10/10, switch s min 1.0 max 2.4, first page s min 1.5 max 2.7 avg 1.70, over 10 s: 0, pid changed with no pid after force-stop: 10/10, new faultlogs 0
+  first page s per run: 1.6, 1.7, 1.5, 1.7, 1.5, 2.7, 1.6, 1.5, 1.6, 1.6
+  pids (before -> after start): 5517->5719, 5719->5967, 5967->6337, 6337->6661, 6661->6986, 6986->7308, 7308->7623, 7623->7991, 7991->8321, 8321->8646
+Message cyl-tab-message: runs 10, switch ok 10/10, switch s min 0.9 max 1.2, first page s min 1.4 max 2.4 avg 1.76, over 10 s: 0, pid changed with no pid after force-stop: 10/10, new faultlogs 0
+  first page s per run: 1.5, 2.0, 2.4, 1.4, 1.5, 1.5, 1.7, 1.6, 1.6, 2.4
+  pids (before -> after start): 8646->8978, 8978->9319, 9319->9639, 9639->9961, 9961->10300, 10300->10622, 10622->10936, 10936->11254, 11254->11580, 11580->11914
+Me cyl-tab-CYLMineViewController: runs 10, switch ok 10/10, switch s min 0.9 max 1.1, first page s min 1.4 max 2.2 avg 1.70, over 10 s: 0, pid changed with no pid after force-stop: 10/10, new faultlogs 0
+  first page s per run: 1.7, 1.7, 1.7, 1.7, 1.8, 1.6, 2.2, 1.5, 1.7, 1.4
+  pids (before -> after start): 11914->12223, 12223->12571, 12571->12906, 12906->13224, 13224->13543, 13543->13871, 13871->14186, 14186->14508, 14508->14853, 14853->15169
+fast loop: rounds 5, gaps start-to-start s min 0.25 max 0.33 (20 gaps), last page (City probe) shown in every round: True, new faultlogs 0

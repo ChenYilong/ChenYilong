@@ -1,0 +1,10 @@
+ CrossPlatform/harmonyos-cyltabbar/cylanimateditem/README.md |  4 ++--
+ docs/Agent-Rules-Tasks.md                                   |  2 +-
+ docs/Animated-Item.md                                       | 10 +++++-----
+ docs/HarmonyOS-API-Map.md                                   |  6 +++---
+ docs/HarmonyOS-Issues.md                                    | 10 +++++-----
+ docs/HarmonyOS-Parity.md                                    |  6 +++---
+ scripts/harmonyos-api-map.json                              |  6 +++---
+ scripts/harmonyos-issues.json                               |  8 ++++----
+ scripts/harmonyos-issues.py                                 |  2 +-
+ 9 files changed, 27 insertions(+), 27 deletions(-)

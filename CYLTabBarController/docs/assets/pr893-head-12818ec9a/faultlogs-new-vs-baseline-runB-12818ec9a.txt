@@ -1,0 +1,7 @@
+run B baseline (device state at the start of run B, includes run A's appfreeze 20261223041453275) = faultlogs-before-runB-12818ec9a.txt (24 files)
+run A baseline = faultlogs-before-12818ec9a.txt of run A (24 files)
+final listing (after the last block) = faultlogs-after-block2-runB-12818ec9a.txt (24 files)
+NEW against the run B baseline: none
+GONE against the run B baseline: none
+NEW against the run A baseline: ['appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log']   (this is run A's own new file, present since run A)
+GONE against the run A baseline: ['appfreeze-com.cyl.tabbar.harmony-20020057-20261222190321558.log']   (removed by the device itself in run A)

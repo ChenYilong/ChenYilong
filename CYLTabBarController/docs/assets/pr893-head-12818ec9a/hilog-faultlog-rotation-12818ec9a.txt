@@ -1,0 +1,2 @@
+12-23 04:15:08.111   133 13774 I C02d10/HiView-LogStoreEx: DoDeleteLogFiles: Remove file:/data/log/faultlog/faultlogger/appfreeze-com.cyl.tabbar.harmony-20020057-20261222190321558.log.
+12-23 04:15:08.111   133 13774 I C02d10/HiView-LogStoreEx: DoDeleteLogFiles: Remove <private> Files.
