@@ -4,7 +4,7 @@
 const fs = require('fs'), os = require('os'), path = require('path'), { spawn } = require('child_process');
 const [riveJs, outDir, oldRiv, newRiv, W, H] = process.argv.slice(2);
 const b64 = p => fs.readFileSync(p).toString('base64');
-const poses = require('./rig.config.json')[/mascot_blue/.test(path.basename(oldRiv)) ? 'mascot_blue' : 'mascot'].poses;
+const poses = require('./rig.config.json')[(path.basename(oldRiv).match(/mascot_(blue|red)/) || ['mascot'])[0]].poses;
 const pool = Object.keys(poses).length - 1; // every gesture but Victory is in the random pool
 
 async function inPage(c, mode) {

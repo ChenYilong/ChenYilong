@@ -1,4 +1,5 @@
 > **`mascot_blue` (navy denim jacket, white trousers) is the standard character.** Current file: `openrive/mascot_blue-openrive.v14.riv`.
+> `mascot_red` is the same character in a red racing jacket: `openrive/mascot_red-openrive.v1.riv`.
 >
 > **DEPRECATED: the non-denim `mascot` (`openrive/mascot-openrive*.riv`) is no longer updated.** See `openrive/DEPRECATED.md`.
 

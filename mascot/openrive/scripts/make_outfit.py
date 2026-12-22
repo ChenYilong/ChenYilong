@@ -12,6 +12,8 @@ import cv2
 import numpy as np
 
 root = sys.argv[1]
+sys.path.insert(0, os.path.join(root, "scripts"))
+import racing
 cfg = json.load(open(os.path.join(root, "scripts/outfit.config.json")))
 S = 2  # supersampling
 
@@ -210,17 +212,19 @@ def paint(name, c):
         edge = cv2.GaussianBlur(np.roll(m, 5, 0), (0, 0), 6)
         blend(bgr(6, 12, 24), edge * (1 - m) * cover * 0.4)
         fabric(m, jacket, radius)
-    for p in c["jacket_creases"]:
+    if c.get("style") == "racing":
+        canvas = racing.details(canvas, cover, c, jacket, fabric, mask, root)
+    for p in [] if c.get("style") == "racing" else c["jacket_creases"]:
         crease(p)
-    for p in c["seams"]:
+    for p in [] if c.get("style") == "racing" else c["seams"]:
         seam(p)
-    for p in c["plackets"]:
+    for p in [] if c.get("style") == "racing" else c["plackets"]:
         seam(p, (9, 17))
-    for p in c["bands"] + c["cuffs"]:
+    for p in [] if c.get("style") == "racing" else c["bands"] + c["cuffs"]:
         panel(p, jacket * 0.95, 20)
-    for p in c["flaps"] + c["collar"]:
+    for p in [] if c.get("style") == "racing" else c["flaps"] + c["collar"]:
         panel(p, jacket * 1.08, 24)
-    for x, y in c["buttons"]:
+    for x, y in [] if c.get("style") == "racing" else c["buttons"]:
         button(x, y)
 
     # --- soft contact shadows under the chin and around the hands

@@ -449,5 +449,6 @@
    115,
    600
   ]
- }
+ },
+ "mascot_red": {"id_seed": "mascot1", "body": "layers-red/mascot_red/body.png", "outfit": "mascot_red", "denim": false, "rest_r": [1340, 60], "rest_l": [150, 690], "sh_l": [385, 215], "sh_r": [905, 210], "scale": 1.0, "torso_l": [[470, 30], [360, 75], [300, 160], [345, 300], [362, 440], [356, 590], [385, 700], [470, 700]], "torso_r": [[860, 25], [960, 80], [995, 160], [972, 300], [985, 500], [995, 590], [975, 665], [860, 675]], "cloth": [[800, 480], [500, 520]], "skin": [1340, 260], "poses": {"Wave": {"l": {"elbow": [120, 215], "wrist": [40, -15], "hand": "open", "angle": -12}}, "Present": {"r": {"elbow": [1140, 450], "wrist": [1325, 340], "hand": "palm", "angle": 74}}, "Shrug": {"l": {"elbow": [190, 440], "wrist": [75, 350], "hand": "palm", "angle": -74}, "r": {"elbow": [1120, 440], "wrist": [1230, 350], "hand": "palm", "angle": 74}}, "Point": {"r": {"elbow": [1125, 330], "wrist": [1250, 290], "hand": "point", "angle": 86}}, "Victory": {"l": {"elbow": [140, 430], "wrist": [125, 200], "hand": "victory", "angle": -8}}, "Index": {"r": {"elbow": [1170, 420], "wrist": [1250, 180], "hand": "point", "angle": 6}}}, "clip_y": [115, 600]}
 }

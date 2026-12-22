@@ -186,3 +186,15 @@ build.py 修正监听器后没有从空白项目完整重跑过；本次的监�
 - 测试 (runtime 2.61.0, 无头 Chrome): 眨眼 10/10，视线 9/9；讲话 150 s 63 次手势、13 种、无连续重复、无比 V；victory 触发正常；手势中途关闭后复原。无手势时与底版最大差 656 像素 (通道差 >24 的 188 像素)。
 - v12–v14 未做 OpenRive 导入/再导出核对。
 - 对比图: `screenshots/hands/after-v14.png`, `chin-shrug-v11-v14.png`。
+
+## mascot_red v1 (2026-12-22)
+
+- `mascot_red-openrive.v1.riv`: `mascot_blue-openrive.v14.riv` 只换外套图片，骨架、手、手势、动画和状态机逐字节不变。画板名仍是 `mascot`，接口与 mascot_blue 相同。
+- 造型 (参考 `assets/mascot_red_*`): 红色皮夹克、翻领、拉链、斜插袋、红白条纹下摆和袖口、胸前白色 PORSCHE 字样、画面右袖上臂的盾形徽章 (取自参考照片)。白内搭和白裤子不变。
+- 参考图里的小旗标 (缩小后像 É 的重音符)、另一袖的 911 字样、背面图案未做。
+- 注意: PORSCHE 字样和徽章是他人商标，本仓库是公开的。
+- 袖子: `swap_body.py` 只换 body 层，换不到袖子；`make_red.py` 同时替换 body、torso、rest、上臂、前臂和原手图层。
+- 重建: `make_outfit.py . mascot_red` -> `make_gestures.py . mascot_red` -> `make_rig.py . mascot_red` -> `make_red.py . mascot_blue-openrive.v14.riv <新.riv>` (需要 Pillow >= 11.3 读 webp/avif)。
+- 测试: `screenshots/mascot_red/` (test-result.json、all-gestures.png、blue-vs-red.png)。比对底版为只换了 body 的 v8。
+
+- 完整运行时测试 (2.61.0): 眨眼 10/10，视线 9/9，静默时无手势，说话 150 秒 63 次手势、13 种、V 手势 0 次、相邻重复 0。
