@@ -6,8 +6,8 @@ const [riveJs, outDir, ...only] = process.argv.slice(2);
 const b64 = p => fs.readFileSync(p).toString('base64');
 const CASES = {
   mascot: { old: 'mascot-openrive.riv', new: 'mascot-openrive.v6.riv', oldBody: 'layers/body.png', w: 588, h: 900 },
-  mascot1: { old: 'mascot1-openrive.v6.riv', new: 'mascot1-openrive.v7.riv', oldBody: 'layers-mascot1-v5/body.png', w: 467, h: 775 },
-  mascot1_navy: { old: 'mascot1-openrive.v7.riv', new: 'mascot1-openrive.v8.riv', oldBody: 'layers-denim/mascot1/body.png', newBody: 'layers-navy/mascot1/body.png', w: 467, h: 775 },
+  mascot_blue: { old: 'mascot_blue-openrive.v6.riv', new: 'mascot_blue-openrive.v7.riv', oldBody: 'layers-mascot_blue-v5/body.png', w: 467, h: 775 },
+  mascot_blue_navy: { old: 'mascot_blue-openrive.v7.riv', new: 'mascot_blue-openrive.v8.riv', oldBody: 'layers-denim/mascot_blue/body.png', newBody: 'layers-navy/mascot_blue/body.png', w: 467, h: 775 },
 };
 
 async function inPage(c, name) {

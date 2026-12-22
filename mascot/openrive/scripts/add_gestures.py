@@ -55,7 +55,7 @@ def add_image(layer, pivot=None, crop=True):
     w, h = int(x1 - x0), int(y1 - y0)
     png = cv2.imencode(".png", im[y0:y1, x0:x1], [cv2.IMWRITE_PNG_COMPRESSION, 9])[1].tobytes()
     index = len(assets) + len(new_assets)
-    asset = Obj("ImageAsset", name=layer, assetId=zlib.crc32((name + layer).encode()) & 0x3FFFFFFF,
+    asset = Obj("ImageAsset", name=layer, assetId=zlib.crc32((CFG.get("id_seed", name) + layer).encode()) & 0x3FFFFFFF,
                 width=float(w), height=float(h))
     new_assets.append((asset, Obj("FileAssetContents", bytes=png)))
     px, py = pivot if pivot else (x0 + w / 2, y0 + h / 2)

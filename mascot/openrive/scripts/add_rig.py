@@ -106,7 +106,7 @@ asset_cache = {}
 def asset(key, im):
     if key not in asset_cache:
         png = cv2.imencode(".png", im, [cv2.IMWRITE_PNG_COMPRESSION, 9])[1].tobytes()
-        a = Obj("ImageAsset", name=key, assetId=zlib.crc32((name + "rig" + key).encode()) & 0x3FFFFFFF,
+        a = Obj("ImageAsset", name=key, assetId=zlib.crc32((CFG.get("id_seed", name) + "rig" + key).encode()) & 0x3FFFFFFF,
                 width=float(im.shape[1]), height=float(im.shape[0]))
         asset_cache[key] = (len(assets) + len(new_assets), im)
         new_assets.append((a, Obj("FileAssetContents", bytes=png)))

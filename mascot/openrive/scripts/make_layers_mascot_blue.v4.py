@@ -1,18 +1,18 @@
-"""Retouch assets/mascot1.png and render the OpenRive layers.
+"""Retouch assets/mascot_blue.png and render the OpenRive layers.
 
-usage: imgvenv/bin/python -I make_layers_mascot1.py <mascot dir>
-Writes <mascot dir>/openrive/layers-mascot1/. Coordinates are measured on
-mascot1.png (934x1556) and live in mascot1.config.json.
+usage: imgvenv/bin/python -I make_layers_mascot_blue.py <mascot dir>
+Writes <mascot dir>/openrive/layers-mascot_blue/. Coordinates are measured on
+mascot_blue.png (934x1556) and live in mascot_blue.config.json.
 """
 import json, os, sys
 import cv2
 import numpy as np
 
 root = sys.argv[1]
-cfg = json.load(open(os.path.join(root, "openrive/scripts/mascot1.config.json")))
-out = os.path.join(root, "openrive/layers-mascot1")
+cfg = json.load(open(os.path.join(root, "openrive/scripts/mascot_blue.config.json")))
+out = os.path.join(root, "openrive/layers-mascot_blue")
 os.makedirs(out, exist_ok=True)
-src = cv2.imread(os.path.join(root, "assets/mascot1.png"), -1)
+src = cv2.imread(os.path.join(root, "assets/mascot_blue.png"), -1)
 H, W = src.shape[:2]
 img = src[..., :3].astype(np.float32)
 alpha = src[..., 3].astype(np.float32) / 255
@@ -223,36 +223,9 @@ m_c = np.where((((inner > 0) | (rim > 0)) & (matte < 0.999))[..., None], 0.0, or
 mouth = np.dstack([m_c * m_a[..., None], m_a])  # premultiplied
 px_, py_ = np.array(cfg["mouth_top"], np.float32).T  # lower edge of the upper lip
 top = np.interp(np.arange(W), px_, py_).astype(np.float32)[None, :]
-LINE = 8  # width of the black outline in the source art
-
-
-def squash(k, F=4, pad=24):
-    """Jaw raised: squash everything below the upper lip, redraw the line at full width (4x supersampled)."""
-    bx0, by0, bx1, by1 = x0 - pad, y0 - pad, x1 + pad, y1 + pad
-    size = ((bx1 - bx0) * F, (by1 - by0) * F)
-    m = cv2.resize(mouth[by0:by1, bx0:bx1].astype(np.float32), size, interpolation=cv2.INTER_CUBIC)
-    m[..., 3] = m[..., 3].clip(0, 1)
-    m[..., :3] = m[..., :3].clip(0, 255 * m[..., 3:])
-    X, Y = np.meshgrid(np.arange(size[0], dtype=np.float32), np.arange(size[1], dtype=np.float32))
-    xs = bx0 + (X[0] + 0.5) / F - 0.5
-    curve = np.interp(xs, px_, py_).astype(np.float32)[None, :]
-    curve = cv2.GaussianBlur(curve, (0, 0), 14 * F, borderType=cv2.BORDER_REPLICATE)  # no corners at the vertices
-    t = (curve - by0) * F
-    warped = cv2.remap(m, X, np.where(Y > t, t + (Y - t) / k, Y).astype(np.float32), cv2.INTER_LINEAR)
-    smooth = np.clip((gauss(warped[..., 3], 2.2 * F) - 0.5) * 3 * F + 0.5, 0, 1)
-    disc = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * LINE * F + 1,) * 2)
-    inside = gauss(cv2.erode((smooth > 0.5).astype(np.uint8), disc).astype(np.float32), 0.5 * F)[..., None]
-    colour = warped[..., :3] / np.maximum(warped[..., 3:], 1e-6)
-    lined = np.dstack([colour * inside * smooth[..., None], smooth]).astype(np.float32)
-    keep = np.clip((t + 2 * F - Y) / (4 * F) + 0.5, 0, 1)[..., None]  # upper lip and corner hook stay original
-    res = m * keep + lined * (1 - keep)
-    full = np.zeros((H, W, 4), np.float32)
-    full[by0:by1, bx0:bx1] = cv2.resize(res.astype(np.float32), (bx1 - bx0, by1 - by0), interpolation=cv2.INTER_AREA)
-    return full
-
-
-for name, k in (("rest", 0.22), ("half", 0.6), ("open", 1.0)):
-    f = mouth.copy() if k == 1 else squash(k)  # open is the source art, untouched
+for name, k in (("rest", 1.0), ("half", 0.55), ("open", 1.0)):
+    sy = np.where(yy > top, top + (yy - top) / k, yy).astype(np.float32)
+    f = cv2.remap(mouth.astype(np.float32), xx, sy, cv2.INTER_LINEAR) if k != 1 else mouth.copy()
     f = np.dstack([f[..., :3] / np.maximum(f[..., 3:], 1e-6), f[..., 3] * 255])
     save("mouth_%s.png" % name, f)
 ys_, xs_ = np.where(m_a > 0.5)

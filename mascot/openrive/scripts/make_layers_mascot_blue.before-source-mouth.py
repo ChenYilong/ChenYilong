@@ -1,18 +1,18 @@
-"""Retouch assets/mascot1.png and render the OpenRive layers.
+"""Retouch assets/mascot_blue.png and render the OpenRive layers.
 
-usage: imgvenv/bin/python -I make_layers_mascot1.py <mascot dir>
-Writes <mascot dir>/openrive/layers-mascot1/. Coordinates are measured on
-mascot1.png (934x1556) and live in mascot1.config.json.
+usage: imgvenv/bin/python -I make_layers_mascot_blue.py <mascot dir>
+Writes <mascot dir>/openrive/layers-mascot_blue/. Coordinates are measured on
+mascot_blue.png (934x1556) and live in mascot_blue.config.json.
 """
 import json, os, sys
 import cv2
 import numpy as np
 
 root = sys.argv[1]
-cfg = json.load(open(os.path.join(root, "openrive/scripts/mascot1.config.json")))
-out = os.path.join(root, "openrive/layers-mascot1")
+cfg = json.load(open(os.path.join(root, "openrive/scripts/mascot_blue.config.json")))
+out = os.path.join(root, "openrive/layers-mascot_blue")
 os.makedirs(out, exist_ok=True)
-src = cv2.imread(os.path.join(root, "assets/mascot1.png"), -1)
+src = cv2.imread(os.path.join(root, "assets/mascot_blue.png"), -1)
 H, W = src.shape[:2]
 img = src[..., :3].astype(np.float32)
 alpha = src[..., 3].astype(np.float32) / 255

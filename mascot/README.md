@@ -1,4 +1,8 @@
-![mascot1](assets/mascot1.png)
+> **`mascot_blue` (navy denim jacket, white trousers) is the standard character.** Current file: `openrive/mascot_blue-openrive.v14.riv`.
+>
+> **DEPRECATED: the non-denim `mascot` (`openrive/mascot-openrive*.riv`) is no longer updated.** See `openrive/DEPRECATED.md`.
+
+![mascot_blue](assets/mascot_blue.png)
 ![mascot2](assets/mascot2.png)
 
 Please try using the new tool, OpenRive.app, to see if you can export a version without a watermark: http://127.0.0.1:64390/api/mcp.  npx skills add https://skills.sh/upstandplatform/openrive?utm_source=github&utm_medium=readme&utm_campaign=ai_skills  following docs： https://github.com/UpstandPlatform/OpenRive

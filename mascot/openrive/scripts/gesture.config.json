@@ -243,9 +243,10 @@
    600
   ]
  },
- "mascot1": {
-  "body": "layers-navy/mascot1/body.png",
-  "outfit": "mascot1_navy",
+ "mascot_blue": {
+  "id_seed": "mascot1",
+  "body": "layers-navy/mascot_blue/body.png",
+  "outfit": "mascot_blue_navy",
   "denim": true,
   "rest_r": [
    1340,

@@ -235,7 +235,8 @@
   "gain": 1.07,
   "shade": 0.24
  },
- "mascot1": {
+ "mascot_blue": {
+  "id_seed": "mascot1",
   "r": 115,
   "tex": [
    [

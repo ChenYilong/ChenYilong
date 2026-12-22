@@ -14,7 +14,7 @@ W, H, K = 1176, 1800, 1.0  # artboard size and face scale (mascot2 defaults)
 
 
 def configure(cfg):
-    """Use another character, e.g. configure(json.load(open("mascot1.config.json")))."""
+    """Use another character, e.g. configure(json.load(open("mascot_blue.config.json")))."""
     global W, H, K, EYES
     W, H, K = cfg["W"], cfg["H"], cfg["K"]
     EYES = {s: (e["x"], e["y"], cfg["lid_r"]) for s, e in cfg["eyes"].items()}
