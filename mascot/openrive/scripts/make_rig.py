@@ -61,8 +61,8 @@ HANDS = {
     "flat": dict(fingers=[(-3, FLAT), (-1, FLAT), (1, FLAT), (4, (2, 3, 2))], thumb=THUMB_SIDE),
     # closed fist seen from the thumb side, for knocking into the other palm
     "fist": dict(fingers=[(-2, (76, 98, 50)), (0, CURL), (1, (80, 100, 52)), (3, (84, 100, 52))], thumb=THUMB_FIST, yaw=24, scale=1.16),
-    "chin": dict(fingers=[(-2, (0, 6, 4)), (0, (52, 108, 60)), (2, (62, 108, 60)), (4, (72, 108, 60))],
-                 thumb=THUMB_L, back=True),
+    "chin": dict(fingers=[(-2, (8, 35, 30)), (0, CURL), (1, (84, 104, 52)), (2, (90, 104, 54))],
+                 thumb=THUMB_L, yaw=40, back=True, scale=1.1),
     # pointing at the viewer: finger axis mostly toward +z, thumb on top
     "front": dict(fingers=[(0, (0, 10, 8)), (0, CURL), (1, (84, 100, 52)), (2, (90, 100, 54))], thumb=THUMB_REST,
                   aim=((-0.54, -0.16, 0.83), (-0.12, 0.99, 0.0)), scale=1.38, detail=True),
@@ -310,7 +310,7 @@ def build(name):
             lens["up"].append(np.linalg.norm(e - s) / 2)
             lens["fore"].append(np.linalg.norm(w - e) / 2)
         for part, radius, with_cuff in (("up", r, False), ("fore", int(r * 0.94), True)):
-            L0 = float(np.median(lens[part]))
+            L0 = c.get("seg_len", {}).get("%s_%s" % (part, side)) or float(np.median(lens[part]))
             im, pivot = segment(L0, radius, with_cuff, band, cuff)
             if side == "r":  # lit side is -y on arms pointing right
                 im, pivot = im[::-1], (pivot[0], im.shape[0] - pivot[1])

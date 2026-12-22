@@ -278,52 +278,35 @@
     ]
    }
   },
+  "seg_len": {"up_l": 150.31260665934306, "fore_l": 122.61707328205523, "up_r": 160.95418602819873, "fore_r": 99.05806378079474},
   "extra": ["Explain", "Stop", "Knock", "Hello"],
   "poses": {
-   "Explain": {"l": {"elbow": [205, 460], "wrist": [130, 420], "hand": "palm", "angle": -78}, "r": {"elbow": [1150, 420], "wrist": [1230, 235], "hand": "point", "angle": 28}},
+   "Explain": {"l": {"elbow": [205.0, 460.0], "wrist": [130.0, 420.0], "hand": "palm", "angle": -69}, "r": {"elbow": [1150, 420], "wrist": [1230, 235], "hand": "point", "angle": 28}},
    "Stop": {"l": {"elbow": [140, 450], "wrist": [215, 270], "hand": "flat", "angle": 0}},
-   "Knock": {"l": {"elbow": [190, 470], "wrist": [395, 335], "hand": "fist", "angle": 80}, "r": {"elbow": [1105, 480], "wrist": [915, 475], "hand": "palm", "angle": -84}},
-   "Hello": {"l": {"elbow": [120, 400], "wrist": [70, 215], "hand": "open", "angle": -20}},
+   "Knock": {"l": {"elbow": [190, 470], "wrist": [395, 335], "hand": "fist", "angle": 80}, "r": {"elbow": [1045, 488], "wrist": [848, 478], "hand": "palm", "angle": -84}},
+   "Hello": {"l": {"elbow": [120.0, 400.0], "wrist": [70.0, 215.0], "hand": "open", "angle": -2}},
    "Wave": {
     "l": {
-     "elbow": [
-      110,
-      215
-     ],
-     "wrist": [
-      40,
-      -25
-     ],
+     "elbow": [110.0, 215.0],
+     "wrist": [56.9, -29.3],
      "hand": "open",
-     "angle": -12
+     "angle": 12
     }
    },
    "Present": {
     "r": {
-     "elbow": [
-      1140,
-      450
-     ],
-     "wrist": [
-      1310,
-      345
-     ],
+     "elbow": [1140.0, 450.0],
+     "wrist": [1310.0, 345.0],
      "hand": "palm",
-     "angle": 74
+     "angle": 62
     }
    },
    "Shrug": {
     "l": {
-     "elbow": [
-      180,
-      440
-     ],
-     "wrist": [
-      75,
-      350
-     ],
+     "elbow": [205.5, 456.5],
+     "wrist": [91.7, 378.0],
      "hand": "palm",
-     "angle": -74
+     "angle": -50
     },
     "r": {
      "elbow": [
@@ -382,16 +365,10 @@
    },
    "Chin": {
     "l": {
-     "elbow": [
-      300,
-      430
-     ],
-     "wrist": [
-      448,
-      190
-     ],
+     "elbow": [479.9, 475.4],
+     "wrist": [590.0, 228.9],
      "hand": "chin",
-     "angle": 0
+     "angle": 48
     },
     "r": {
      "elbow": [

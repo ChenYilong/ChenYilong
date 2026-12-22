@@ -172,3 +172,14 @@ build.py 修正监听器后没有从空白项目完整重跑过；本次的监�
 - `make_rig.py` 由两个角色共用: 以后重建 mascot 会换成新手型。
 - 测试: `node scripts/rig_test.js` 已支持 Windows (可用环境变量 `CHROME`)。对比图在 `screenshots/hands/`。
 - OpenRive / Rive 编辑器里的项目未更新。
+
+## mascot1 v14 (当前版本)
+
+- `mascot1-openrive.v14.riv`，sha256 `fbb30984e8d006c4b0467eb872caac9dfb8f79ac3da287e13d5034a7301f36f0`。v12、v13 保留。
+- Chin: 改为食指弯钩轻抵下巴 (按参考视频 41 s)。
+- 出界修正: Wave、Shrug、Hello、Present、Explain 的静止帧手指超出或贴画板边缘，现最少留 13 px。手抬起/收回的过渡瞬间仍会短暂出界 (v11 已有此现象)。
+- Knock: 接拳的手向中间移。
+- `rig.config.json` 的 `seg_len` 固定袖子贴图长度，移动姿势不再改变袖子贴图 (逐字节不变)。
+- 测试 (runtime 2.61.0, 无头 Chrome): 眨眼 10/10，视线 9/9；讲话 150 s 63 次手势、13 种、无连续重复、无比 V；victory 触发正常；手势中途关闭后复原。无手势时与底版最大差 656 像素 (通道差 >24 的 188 像素)。
+- v12–v14 未做 OpenRive 导入/再导出核对。
+- 对比图: `screenshots/hands/after-v14.png`, `chin-shrug-v11-v14.png`。
