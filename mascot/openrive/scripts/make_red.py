@@ -26,7 +26,8 @@ save = lambda p, im: cv2.imwrite(os.path.join(final, os.path.basename(p)), im, [
 for side in "lr":
     path = os.path.join(rig, "fore_%s.png" % side)
     im = read(path).astype(np.float32)
-    x0 = int(round(META["pivot"]["fore_" + side][0] + META["length"]["fore_" + side])) - 34
+    # the thumbs-up hand (right) covers the wrist end, so its stripes sit further up the sleeve
+    x0 = int(round(META["pivot"]["fore_" + side][0] + META["length"]["fore_" + side])) - (56 if side == "r" else 34)
     xs = np.arange(x0, im.shape[1])
     t = np.clip((xs - x0) / 46.0, 0, 1)
     lum = im[:, x0 - 40:x0 - 6, 2].mean(1)  # how the tube is lit across its width
@@ -48,11 +49,22 @@ spot = (px + 0.45 * META["length"]["up_r"], cy - 18)
 im[..., :3] = racing.decal(im[..., :3], racing.crest(root, 52), spot, -angle)
 save(path, np.clip(im + 0.5, 0, 255).astype(np.uint8))
 
+# the cuff drawn with the thumbs-up hand lies over the forearm, so it gets its own stripes along the wrist
+path = os.path.join(rig, "hand_orig_r.png")
+im = read(path).astype(np.float32)
+b, g, r = (im[..., i] for i in range(3))
+cloth = (im[..., 3] > 0) & (g < 0.4 * r) & (b < 0.45 * r)
+dist = cv2.distanceTransform((~((im[..., 3] > 128) & ~cloth)).astype(np.uint8), cv2.DIST_L2, 5)
+white = cloth & (((dist >= 4) & (dist < 9)) | ((dist >= 13) & (dist < 18)))
+shade = np.clip(r / np.percentile(r[cloth], 90), 0.55, 1.05)[..., None]
+im[..., :3] = np.where(white[..., None], racing.WHITE * shade, im[..., :3])
+save(path, np.clip(im + 0.5, 0, 255).astype(np.uint8))
+
 # every jacket image: (asset name in the .riv) -> (blue file, red file)
 swaps = {"body": ("layers-navy/mascot_blue/body.png", "layers-red/mascot_red/body.png"),
          "torso": ("layers-gesture/mascot_blue/torso.png", "layers-gesture/mascot_red/torso.png")}
 for key in ("rest_l", "rest_r", "up_l", "up_r", "fore_l", "fore_r", "hand_orig_l", "hand_orig_r"):
-    folder = "layers-red/mascot_red" if key in ("up_r", "fore_l", "fore_r") else "layers-rig/mascot_red"
+    folder = "layers-red/mascot_red" if key in ("up_r", "fore_l", "fore_r", "hand_orig_r") else "layers-rig/mascot_red"
     swaps[key] = ("layers-rig/mascot_blue/%s.png" % key, "%s/%s.png" % (folder, key))
 
 header, objs = riv.load(open(src, "rb").read())

@@ -316,23 +316,23 @@
    "seconds": 150,
    "count": 63,
    "distinct": [
-    "Knock",
+    "Point",
+    "Explain",
     "Hello",
     "Wave",
-    "Explain",
-    "Stop",
-    "Index",
-    "Ear",
-    "Camera",
     "Tap",
+    "Knock",
     "Shrug",
-    "Point",
+    "Index",
+    "Camera",
+    "Ear",
     "Present",
+    "Stop",
     "Chin"
    ],
    "victoryCount": 0,
    "adjacentRepeats": 0,
-   "faceMoved": 6737
+   "faceMoved": 6723
   },
   "after-off-v": {
    "frames": 60,
@@ -344,37 +344,37 @@
   "offMidGesture": [
    {
     "offset": 5,
-    "changingFrames": 22,
-    "largestFrameShare": 0.26,
-    "largestFramePixels": 10610,
+    "changingFrames": 21,
+    "largestFrameShare": 0.53,
+    "largestFramePixels": 10940,
     "maxDiffAfter": 728
    },
    {
     "offset": 40,
     "changingFrames": 22,
-    "largestFrameShare": 0.33,
-    "largestFramePixels": 11254,
+    "largestFrameShare": 0.09,
+    "largestFramePixels": 14499,
     "maxDiffAfter": 728
    },
    {
     "offset": 77,
     "changingFrames": 22,
-    "largestFrameShare": 0.1,
-    "largestFramePixels": 11233,
+    "largestFrameShare": 0.11,
+    "largestFramePixels": 11565,
     "maxDiffAfter": 728
    },
    {
     "offset": 119,
     "changingFrames": 22,
-    "largestFrameShare": 0.09,
-    "largestFramePixels": 11007,
+    "largestFrameShare": 0.2,
+    "largestFramePixels": 11051,
     "maxDiffAfter": 728
    },
    {
     "offset": 150,
     "changingFrames": 22,
     "largestFrameShare": 0.11,
-    "largestFramePixels": 10830,
+    "largestFramePixels": 13998,
     "maxDiffAfter": 728
    }
   ],
@@ -524,12 +524,12 @@
    "into": {
     "changingFrames": 24,
     "largestFrameShare": 0.14,
-    "largestFramePixels": 15168
+    "largestFramePixels": 15508
    },
    "back": {
     "changingFrames": 22,
     "largestFrameShare": 0.11,
-    "largestFramePixels": 10940
+    "largestFramePixels": 11280
    }
   },
   {
@@ -544,12 +544,12 @@
    "into": {
     "changingFrames": 24,
     "largestFrameShare": 0.13,
-    "largestFramePixels": 15168
+    "largestFramePixels": 15508
    },
    "back": {
     "changingFrames": 22,
     "largestFrameShare": 0.1,
-    "largestFramePixels": 10940
+    "largestFramePixels": 11280
    }
   },
   {
@@ -564,124 +564,124 @@
    "into": {
     "changingFrames": 24,
     "largestFrameShare": 0.14,
-    "largestFramePixels": 15168
+    "largestFramePixels": 15508
    },
    "back": {
     "changingFrames": 23,
     "largestFrameShare": 0.1,
-    "largestFramePixels": 12539
+    "largestFramePixels": 12879
    }
   }
  ],
  "talkTrigger": [
-  "Point",
-  "Index",
-  "Point",
+  "Camera",
   "Chin",
-  "Ear",
-  "Ear",
+  "Chin",
+  "Chin",
+  "Tap",
   "Explain",
   "Ear",
-  "Wave",
+  "Shrug",
+  "Shrug",
   "Tap",
-  "Index",
-  "Camera"
+  "Shrug",
+  "Stop"
  ],
  "victoryTalking": [
   {
    "after": 3,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Tap",
+   "then": "Stop",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.25,
-    "largestFramePixels": 19000
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 15151
    },
    "back": {
     "changingFrames": 24,
     "largestFrameShare": 0.08,
-    "largestFramePixels": 15544
+    "largestFramePixels": 12633
    }
   },
   {
    "after": 10,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Ear",
+   "then": "Hello",
    "into": {
     "changingFrames": 24,
     "largestFrameShare": 0.12,
-    "largestFramePixels": 17511
+    "largestFramePixels": 22221
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.07,
-    "largestFramePixels": 5867
+    "largestFrameShare": 0.08,
+    "largestFramePixels": 4682
    }
   },
   {
    "after": 20,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Index",
+   "then": "Knock",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.09,
-    "largestFramePixels": 5477
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 10299
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.08,
-    "largestFramePixels": 12692
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 16952
    }
   },
   {
    "after": 45,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Point",
+   "then": "Tap",
    "into": {
     "changingFrames": 24,
     "largestFrameShare": 0.08,
-    "largestFramePixels": 16310
+    "largestFramePixels": 10919
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.08,
-    "largestFramePixels": 9873
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 13473
    }
   },
   {
    "after": 100,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Shrug",
+   "then": "Hello",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.09,
-    "largestFramePixels": 16803
+    "largestFrameShare": 0.08,
+    "largestFramePixels": 7644
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.07,
-    "largestFramePixels": 8238
+    "largestFrameShare": 0.08,
+    "largestFramePixels": 5500
    }
   },
   {
    "after": 143,
    "startedAtFrame": 0,
    "heldFrames": 144,
-   "then": "Wave",
+   "then": "Ear",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.08,
-    "largestFramePixels": 26207
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 11373
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.09,
-    "largestFramePixels": 6610
+    "largestFrameShare": 0.08,
+    "largestFramePixels": 7973
    }
   },
   {
@@ -691,29 +691,29 @@
    "then": "Point",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.11,
-    "largestFramePixels": 11662
+    "largestFrameShare": 0.07,
+    "largestFramePixels": 18169
    },
    "back": {
     "changingFrames": 24,
     "largestFrameShare": 0.07,
-    "largestFramePixels": 9873
+    "largestFramePixels": 9964
    }
   },
   {
    "after": 150,
    "startedAtFrame": 0,
    "heldFrames": 145,
-   "then": "Shrug",
+   "then": "Wave",
    "into": {
     "changingFrames": 24,
-    "largestFrameShare": 0.15,
-    "largestFramePixels": 13404
+    "largestFrameShare": 0.11,
+    "largestFramePixels": 14713
    },
    "back": {
     "changingFrames": 24,
-    "largestFrameShare": 0.11,
-    "largestFramePixels": 11217
+    "largestFrameShare": 0.09,
+    "largestFramePixels": 6206
    }
   }
  ],
@@ -725,9 +725,9 @@
   "returnAtFrame": 105
  },
  "sequencesAcrossReloads": [
-  "Index Wave Camera Wave Hello Wave Explain",
-  "Camera Chin Wave Camera Explain Chin Camera",
-  "Explain Knock Point Ear Shrug Chin Stop"
+  "Shrug Index Chin Point Present Camera Present",
+  "Chin Tap Point Explain Camera Index Stop",
+  "Index Wave Camera Knock Tap Shrug Camera"
  ],
  "summary": {
   "noGestureMaxDiff": 728,
@@ -736,40 +736,40 @@
   "blinks": 10,
   "look": 9,
   "talkTrigger": [
-   "Point",
-   "Index",
-   "Point",
+   "Camera",
    "Chin",
-   "Ear",
-   "Ear",
+   "Chin",
+   "Chin",
+   "Tap",
    "Explain",
    "Ear",
-   "Wave",
+   "Shrug",
+   "Shrug",
    "Tap",
-   "Index",
-   "Camera"
+   "Shrug",
+   "Stop"
   ],
   "talking": {
    "seconds": 150,
    "count": 63,
    "distinct": [
-    "Knock",
+    "Point",
+    "Explain",
     "Hello",
     "Wave",
-    "Explain",
-    "Stop",
-    "Index",
-    "Ear",
-    "Camera",
     "Tap",
+    "Knock",
     "Shrug",
-    "Point",
+    "Index",
+    "Camera",
+    "Ear",
     "Present",
+    "Stop",
     "Chin"
    ],
    "victoryCount": 0,
    "adjacentRepeats": 0,
-   "faceMoved": 6737
+   "faceMoved": 6723
   },
   "victoryIdle": [
    {
@@ -784,12 +784,12 @@
     "into": {
      "changingFrames": 24,
      "largestFrameShare": 0.14,
-     "largestFramePixels": 15168
+     "largestFramePixels": 15508
     },
     "back": {
      "changingFrames": 22,
      "largestFrameShare": 0.11,
-     "largestFramePixels": 10940
+     "largestFramePixels": 11280
     }
    },
    {
@@ -804,12 +804,12 @@
     "into": {
      "changingFrames": 24,
      "largestFrameShare": 0.13,
-     "largestFramePixels": 15168
+     "largestFramePixels": 15508
     },
     "back": {
      "changingFrames": 22,
      "largestFrameShare": 0.1,
-     "largestFramePixels": 10940
+     "largestFramePixels": 11280
     }
    },
    {
@@ -824,12 +824,12 @@
     "into": {
      "changingFrames": 24,
      "largestFrameShare": 0.14,
-     "largestFramePixels": 15168
+     "largestFramePixels": 15508
     },
     "back": {
      "changingFrames": 23,
      "largestFrameShare": 0.1,
-     "largestFramePixels": 12539
+     "largestFramePixels": 12879
     }
    }
   ],
@@ -838,96 +838,96 @@
     "after": 3,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Tap",
+    "then": "Stop",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.25,
-     "largestFramePixels": 19000
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 15151
     },
     "back": {
      "changingFrames": 24,
      "largestFrameShare": 0.08,
-     "largestFramePixels": 15544
+     "largestFramePixels": 12633
     }
    },
    {
     "after": 10,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Ear",
+    "then": "Hello",
     "into": {
      "changingFrames": 24,
      "largestFrameShare": 0.12,
-     "largestFramePixels": 17511
+     "largestFramePixels": 22221
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.07,
-     "largestFramePixels": 5867
+     "largestFrameShare": 0.08,
+     "largestFramePixels": 4682
     }
    },
    {
     "after": 20,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Index",
+    "then": "Knock",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.09,
-     "largestFramePixels": 5477
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 10299
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.08,
-     "largestFramePixels": 12692
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 16952
     }
    },
    {
     "after": 45,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Point",
+    "then": "Tap",
     "into": {
      "changingFrames": 24,
      "largestFrameShare": 0.08,
-     "largestFramePixels": 16310
+     "largestFramePixels": 10919
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.08,
-     "largestFramePixels": 9873
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 13473
     }
    },
    {
     "after": 100,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Shrug",
+    "then": "Hello",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.09,
-     "largestFramePixels": 16803
+     "largestFrameShare": 0.08,
+     "largestFramePixels": 7644
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.07,
-     "largestFramePixels": 8238
+     "largestFrameShare": 0.08,
+     "largestFramePixels": 5500
     }
    },
    {
     "after": 143,
     "startedAtFrame": 0,
     "heldFrames": 144,
-    "then": "Wave",
+    "then": "Ear",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.08,
-     "largestFramePixels": 26207
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 11373
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.09,
-     "largestFramePixels": 6610
+     "largestFrameShare": 0.08,
+     "largestFramePixels": 7973
     }
    },
    {
@@ -937,29 +937,29 @@
     "then": "Point",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.11,
-     "largestFramePixels": 11662
+     "largestFrameShare": 0.07,
+     "largestFramePixels": 18169
     },
     "back": {
      "changingFrames": 24,
      "largestFrameShare": 0.07,
-     "largestFramePixels": 9873
+     "largestFramePixels": 9964
     }
    },
    {
     "after": 150,
     "startedAtFrame": 0,
     "heldFrames": 145,
-    "then": "Shrug",
+    "then": "Wave",
     "into": {
      "changingFrames": 24,
-     "largestFrameShare": 0.15,
-     "largestFramePixels": 13404
+     "largestFrameShare": 0.11,
+     "largestFramePixels": 14713
     },
     "back": {
      "changingFrames": 24,
-     "largestFrameShare": 0.11,
-     "largestFramePixels": 11217
+     "largestFrameShare": 0.09,
+     "largestFramePixels": 6206
     }
    }
   ],
@@ -973,54 +973,54 @@
   "offMidGesture": [
    {
     "offset": 5,
-    "changingFrames": 22,
-    "largestFrameShare": 0.26,
-    "largestFramePixels": 10610,
+    "changingFrames": 21,
+    "largestFrameShare": 0.53,
+    "largestFramePixels": 10940,
     "maxDiffAfter": 728
    },
    {
     "offset": 40,
     "changingFrames": 22,
-    "largestFrameShare": 0.33,
-    "largestFramePixels": 11254,
+    "largestFrameShare": 0.09,
+    "largestFramePixels": 14499,
     "maxDiffAfter": 728
    },
    {
     "offset": 77,
     "changingFrames": 22,
-    "largestFrameShare": 0.1,
-    "largestFramePixels": 11233,
+    "largestFrameShare": 0.11,
+    "largestFramePixels": 11565,
     "maxDiffAfter": 728
    },
    {
     "offset": 119,
     "changingFrames": 22,
-    "largestFrameShare": 0.09,
-    "largestFramePixels": 11007,
+    "largestFrameShare": 0.2,
+    "largestFramePixels": 11051,
     "maxDiffAfter": 728
    },
    {
     "offset": 150,
     "changingFrames": 22,
     "largestFrameShare": 0.11,
-    "largestFramePixels": 10830,
+    "largestFramePixels": 13998,
     "maxDiffAfter": 728
    }
   ],
   "shots": [
-   "Ear",
-   "Present",
-   "Explain",
-   "Shrug",
-   "Camera",
-   "Chin",
-   "Knock",
    "Tap",
-   "Point",
-   "Wave",
-   "Index",
-   "Hello",
+   "Chin",
    "Stop",
+   "Ear",
+   "Camera",
+   "Present",
+   "Shrug",
+   "Index",
+   "Knock",
+   "Explain",
+   "Wave",
+   "Hello",
+   "Point",
    "Victory"
   ],
   "artboards": [
@@ -1032,9 +1032,9 @@
    0
   ],
   "sequences": [
-   "Index Wave Camera Wave Hello Wave Explain",
-   "Camera Chin Wave Camera Explain Chin Camera",
-   "Explain Knock Point Ear Shrug Chin Stop"
+   "Shrug Index Chin Point Present Camera Present",
+   "Chin Tap Point Explain Camera Index Stop",
+   "Index Wave Camera Knock Tap Shrug Camera"
   ]
  }
 }
