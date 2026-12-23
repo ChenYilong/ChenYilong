@@ -25,16 +25,21 @@ no ohosTest run, no cold start, no frame. Nothing here says how the head behaves
 - Against 2b0de7be6 (`hap-compare-2b0de7be6-5ebac411a.txt`): in both HAPs only `ets/modules.abc` and `ets/sourceMaps.map` differ; the
   other 295 (emulator) and 296 (ohosTest) entries are equal. In the source maps only the mappings of
   `CYLAnimatedItemControllerLink.ts` and `CYLAnimatedItemDragState.ts` differ, the two files whose comment lines changed.
-- Against cf3713ebc: NOT compared. Those HAPs were deleted with their build folder after the runs; only their sha256 and size are left.
-  The differences of 533 bytes (emulator) and 537 bytes (ohosTest) are therefore not explained entry by entry.
-- What was measured instead: the cf3713ebc archive was made without the line-ending flags, so its text files had CRLF.
-  The 44 text files that go into the HAP unchanged would grow by 576 bytes with CRLF (`crlf-test-*.txt`; every entry is stored, not
-  compressed, without padding). That is near 533 and 537, but not equal: 43 and 39 bytes remain open. So CRLF is a likely part of the
-  cause, not a proven one. A rebuild of cf3713ebc with the old command would show it if it gives the old sha256; it had not been done
-  when this file was written.
+- Against cf3713ebc (`rebuild-cf3713ebc.txt`): the HAPs of the full runs were deleted with their build folder, so cf3713ebc was built
+  again on 23 Dec 2026, 20:19 to 20:26 NZDT, with the old way of making the archive (CRLF in its text files), the same paths and the same
+  build script. All three rebuilt HAPs have exactly the old sizes (29010073, 33364325 and 39177998 bytes). Their sha256 values are
+  NOT the old ones: every zip entry stores the time of the build, so a later build gets another sha256.
+- The rebuilt HAPs were compared with 2b0de7be6, entry by entry. 46 entries differ: 44 text files are 576 bytes longer because of
+  CRLF, `ets/sourceMaps.map` is 43 bytes shorter, and `ets/modules.abc` has the same size (emulator) or is 4 bytes longer (ohosTest).
+  576 - 43 = 533 (emulator) and 576 - 43 + 4 = 537 (ohosTest): the two size differences are explained completely.
+- Between cf3713ebc and 2b0de7be6 only one file of the HarmonyOS folder changed, the test file `CYLTagListFirstMeasure.test.ets`.
+  The app HAPs were therefore built from the same sources with other line endings.
+- Limits: the rebuilt HAPs stand in for the deleted ones (same size, not proven equal byte for byte). In the source maps the mappings
+  of `CYLAnimatedItemView.ts` and `CYLTabBarController.ts` differ although both files are the same in the two commits; why the line
+  endings change only these two was not examined.
 
 ## Files
 `build-head-v2.sh` (two steps, `prepare` and `build`), `tree-from-tar.py`, `verify-extracted.py`, `staged-groups.py`, `hap-compare.py`,
-`sourcemap-diff.py`, `crlf-test.py`; the complete hvigor logs `build-hvigor-all-5ebac411a.log` (three runs) and
+`sourcemap-diff.py`, `crlf-test.py`, `rebuild-cf3713ebc.txt`; the complete hvigor logs `build-hvigor-all-5ebac411a.log` (three runs) and
 `build-hvigor-ohosTest-5ebac411a.log`; `SHA256SUMS-5ebac411a.txt`. Names and local paths are replaced by words in angle brackets,
 the at sign by (at), and one hvigor task name has a hyphen after "Cache".

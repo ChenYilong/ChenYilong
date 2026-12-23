@@ -1,0 +1,135 @@
+start 2026-12-23T20:19:35+13:00, lock r39-cf37
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g37/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 1 min 30 s 759 ms 
+> hvigor BUILD SUCCESSFUL in 28 s 633 ms 
+> hvigor BUILD SUCCESSFUL in 20 s 141 ms 
+<OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 59 s 378 ms 
+<OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+build exit=0 end 2026-12-23T20:26:31+13:00
+RELEASED
+8874a1d79202967a9573ea3f5a8e93938620ade0622c523a3572bee1ad7da0ca *<OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+d0d60fee22549923689091a6f8753bcc744e81a85182c53ae5ab7af18555d666 *<OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+d1c6697509aa273cdb9c4fbbf1ae15e241b96b850cfde61ac27141203eea4949 *<OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap
+29010073 <OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+33364325 <OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+39177998 <OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap
+expected: emulator 973d438e690e1b045808e0288351f8848db7b8345a0871eb64d05a60477f304c 29010073; ohosTest 20e3daaa0fc9c9af1af668af062a3f6912c2c924a13d83209c51ca22b016e439 33364325; default dfd9989692e32e78ad42d7d41de01382a5083cffd0e2faedc09bf1f518716930 39177998
+== emulator/entry-emulator: rebuilt cf3713ebc (old) against 2b0de7be6 (new)
+old 29010073 bytes, 297 entries; new 29009540 bytes, 297 entries; size difference -533
+only in old: []; only in new: []
+differs: ets/modules.abc  uncompressed 5630280 -> 5630280 (+0), in the zip 5630280 -> 5630280 (+0), sha256 76e6f688b27efa9a -> 3ca86bf785ed955a
+differs: ets/sourceMaps.map  uncompressed 1899693 -> 1899736 (+43), in the zip 1899693 -> 1899736 (+43), sha256 4f826efecf086073 -> 6847148ed48cffe5
+differs: resources/base/media/square_plus.svg  uncompressed 231 -> 230 (-1), in the zip 231 -> 230 (-1), sha256 d72e5ce13ea365af -> feee8dd5cdbe0532
+differs: resources/rawfile/RemoteConfigDemo/template.json  uncompressed 2589 -> 2564 (-25), in the zip 2589 -> 2564 (-25), sha256 2af19a7dbca06079 -> 6890beaeccd3f33d
+differs: resources/rawfile/Skins/cyl_theme_icons_LICENSE.txt  uncompressed 1337 -> 1314 (-23), in the zip 1337 -> 1314 (-23), sha256 62365832cc2c481e -> 0af657ceadab496a
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ar.lproj/ConfigurationDemo.strings  uncompressed 282 -> 276 (-6), in the zip 282 -> 276 (-6), sha256 62dbd8a6fd80c1b8 -> 322e93e9c1331899
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ca.lproj/ConfigurationDemo.strings  uncompressed 263 -> 257 (-6), in the zip 263 -> 257 (-6), sha256 7530a444e43a42d5 -> 0f3edc30329c505a
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/cs.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 286b6bcd0dda51c4 -> dce4bb2f782c1f43
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/da.lproj/ConfigurationDemo.strings  uncompressed 256 -> 250 (-6), in the zip 256 -> 250 (-6), sha256 8d223b04b36bb4e1 -> 9a492f59a963dde4
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/de.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 cf995efe44ec73d1 -> 14cd39b3121e7313
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/el.lproj/ConfigurationDemo.strings  uncompressed 302 -> 296 (-6), in the zip 302 -> 296 (-6), sha256 3922fa87162ef348 -> c5b7751257f81653
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/en.lproj/ConfigurationDemo.strings  uncompressed 256 -> 250 (-6), in the zip 256 -> 250 (-6), sha256 90e0cf562525c304 -> 91a5284b547269d8
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/es.lproj/ConfigurationDemo.strings  uncompressed 263 -> 257 (-6), in the zip 263 -> 257 (-6), sha256 ceff29948555c845 -> 673787b562a05490
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/fi.lproj/ConfigurationDemo.strings  uncompressed 261 -> 255 (-6), in the zip 261 -> 255 (-6), sha256 3302da4126f31dba -> fdbe8f17d5415634
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/fr.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 710b223abc5d41f2 -> af0a8e965858314d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/he.lproj/ConfigurationDemo.strings  uncompressed 274 -> 268 (-6), in the zip 274 -> 268 (-6), sha256 bfcdd0f54fa2e5fb -> 094c3d230cf55594
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hi.lproj/ConfigurationDemo.strings  uncompressed 293 -> 287 (-6), in the zip 293 -> 287 (-6), sha256 b1f8b6f53952fd76 -> c96269d340d1f575
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hr.lproj/ConfigurationDemo.strings  uncompressed 258 -> 252 (-6), in the zip 258 -> 252 (-6), sha256 4a24dcba17351e9c -> 10726982a06993d9
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hu.lproj/ConfigurationDemo.strings  uncompressed 275 -> 269 (-6), in the zip 275 -> 269 (-6), sha256 f564d441d685becd -> b27344830bbc5b7d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/id.lproj/ConfigurationDemo.strings  uncompressed 261 -> 255 (-6), in the zip 261 -> 255 (-6), sha256 e42ddeb48bfc58f4 -> 67e5e212a8e2094c
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/it.lproj/ConfigurationDemo.strings  uncompressed 258 -> 252 (-6), in the zip 258 -> 252 (-6), sha256 89cff4d1676c11a8 -> c3098aef5f0935af
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ja.lproj/ConfigurationDemo.strings  uncompressed 281 -> 275 (-6), in the zip 281 -> 275 (-6), sha256 7c9c829844716471 -> 6d65d9cab4933651
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ko.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 16b03787be573490 -> 49545c1ad7550529
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ms.lproj/ConfigurationDemo.strings  uncompressed 254 -> 248 (-6), in the zip 254 -> 248 (-6), sha256 4806e7e6d152e8b7 -> d33c6bc0f5b0b309
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/nb.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 59abf998f0ee8695 -> e9c9fe66a75cd6e8
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/nl.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 b2a28eccfeebcb45 -> 2c1c6cd0b5918440
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/pl.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 5cd86a3008891514 -> 4d54692fc192af56
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/pt-BR.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 278afe3127b3e104 -> 142689c697f24ab0
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ro.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 68ada88d05762bff -> 644de9c9f0492596
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ru.lproj/ConfigurationDemo.strings  uncompressed 298 -> 292 (-6), in the zip 298 -> 292 (-6), sha256 34df5e57d1ffdf6e -> dbe53fdeb572270c
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/sk.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 b189eb3038068092 -> b98dab7a5b993bb9
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/sv.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 6cf5ff221e3b0359 -> f2fa9b287b01ab93
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/th.lproj/ConfigurationDemo.strings  uncompressed 311 -> 305 (-6), in the zip 311 -> 305 (-6), sha256 be2c1c88e6b4043f -> e13dc02bc3893920
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/tr.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 461a8259fdec7757 -> 3209315626547f0b
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/uk.lproj/ConfigurationDemo.strings  uncompressed 304 -> 298 (-6), in the zip 304 -> 298 (-6), sha256 c3326476f8ea5ff5 -> 363f2ee9165bdfa0
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/vi.lproj/ConfigurationDemo.strings  uncompressed 271 -> 265 (-6), in the zip 271 -> 265 (-6), sha256 6bef25229417ec3f -> 82257877e1ae903b
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/zh-Hans.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 3ffdfa9077400186 -> cde42c4d2d44341d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/zh-Hant.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 491c884869827629 -> 0b8b41b71ea1c9a8
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.json  uncompressed 2344 -> 2293 (-51), in the zip 2344 -> 2293 (-51), sha256 d0a726a05aefb7f6 -> 4194269c2fa4bf14
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.json5  uncompressed 2452 -> 2398 (-54), in the zip 2452 -> 2398 (-54), sha256 211dfc83e11eca5c -> e7c6fc1e6752bbb8
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.jsonc  uncompressed 2642 -> 2606 (-36), in the zip 2642 -> 2606 (-36), sha256 e82b0265c7a91527 -> 55e4f83411875465
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_rive.json  uncompressed 2410 -> 2353 (-57), in the zip 2410 -> 2353 (-57), sha256 3fd91a4fc890183e -> d17bb7b1c647d7bb
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_rive_house.json  uncompressed 2411 -> 2354 (-57), in the zip 2411 -> 2354 (-57), sha256 2ac45b93366cbfe5 -> d0ffe6c6aedceabb
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_svga.json  uncompressed 1682 -> 1637 (-45), in the zip 1682 -> 1637 (-45), sha256 61d8350ef597a5ef -> effb69b7df5fc36e
+differs: resources/rawfile/rive/NOTICE.md  uncompressed 1289 -> 1275 (-14), in the zip 1289 -> 1275 (-14), sha256 b6f873a308f9c966 -> 9779d7fcf9c8ac12
+differs: resources/rawfile/svga/NOTICE.md  uncompressed 1027 -> 1012 (-15), in the zip 1027 -> 1012 (-15), sha256 f523a1e14770e448 -> df109cf568f4f0db
+equal entries: 251, different entries: 46; same entry order: True; equal content but other compressed size: 0
+size difference explained by the differing entries: -533 of -533; the rest (+0) is zip headers and padding
+source files in the map: old 360, new 360; only in old []; only in new []
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemView.ts  (mappings)
+  other mapping: entry|cyl-tab-bar-controller|1.101.2|src/main/ets/CYLTabBarController.ts  (mappings)
+== ohosTest/entry-ohosTest: rebuilt cf3713ebc (old) against 2b0de7be6 (new)
+old 33364325 bytes, 298 entries; new 33363788 bytes, 298 entries; size difference -537
+only in old: []; only in new: []
+differs: ets/modules.abc  uncompressed 5232116 -> 5232112 (-4), in the zip 5232116 -> 5232112 (-4), sha256 facd94fe44e74378 -> 97a6e0b86bf0feea
+differs: ets/sourceMaps.map  uncompressed 6651042 -> 6651085 (+43), in the zip 6651042 -> 6651085 (+43), sha256 6f5bb245e1a569cc -> 768543dd285e1766
+differs: resources/base/media/square_plus.svg  uncompressed 231 -> 230 (-1), in the zip 231 -> 230 (-1), sha256 d72e5ce13ea365af -> feee8dd5cdbe0532
+differs: resources/rawfile/RemoteConfigDemo/template.json  uncompressed 2589 -> 2564 (-25), in the zip 2589 -> 2564 (-25), sha256 2af19a7dbca06079 -> 6890beaeccd3f33d
+differs: resources/rawfile/Skins/cyl_theme_icons_LICENSE.txt  uncompressed 1337 -> 1314 (-23), in the zip 1337 -> 1314 (-23), sha256 62365832cc2c481e -> 0af657ceadab496a
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ar.lproj/ConfigurationDemo.strings  uncompressed 282 -> 276 (-6), in the zip 282 -> 276 (-6), sha256 62dbd8a6fd80c1b8 -> 322e93e9c1331899
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ca.lproj/ConfigurationDemo.strings  uncompressed 263 -> 257 (-6), in the zip 263 -> 257 (-6), sha256 7530a444e43a42d5 -> 0f3edc30329c505a
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/cs.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 286b6bcd0dda51c4 -> dce4bb2f782c1f43
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/da.lproj/ConfigurationDemo.strings  uncompressed 256 -> 250 (-6), in the zip 256 -> 250 (-6), sha256 8d223b04b36bb4e1 -> 9a492f59a963dde4
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/de.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 cf995efe44ec73d1 -> 14cd39b3121e7313
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/el.lproj/ConfigurationDemo.strings  uncompressed 302 -> 296 (-6), in the zip 302 -> 296 (-6), sha256 3922fa87162ef348 -> c5b7751257f81653
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/en.lproj/ConfigurationDemo.strings  uncompressed 256 -> 250 (-6), in the zip 256 -> 250 (-6), sha256 90e0cf562525c304 -> 91a5284b547269d8
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/es.lproj/ConfigurationDemo.strings  uncompressed 263 -> 257 (-6), in the zip 263 -> 257 (-6), sha256 ceff29948555c845 -> 673787b562a05490
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/fi.lproj/ConfigurationDemo.strings  uncompressed 261 -> 255 (-6), in the zip 261 -> 255 (-6), sha256 3302da4126f31dba -> fdbe8f17d5415634
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/fr.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 710b223abc5d41f2 -> af0a8e965858314d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/he.lproj/ConfigurationDemo.strings  uncompressed 274 -> 268 (-6), in the zip 274 -> 268 (-6), sha256 bfcdd0f54fa2e5fb -> 094c3d230cf55594
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hi.lproj/ConfigurationDemo.strings  uncompressed 293 -> 287 (-6), in the zip 293 -> 287 (-6), sha256 b1f8b6f53952fd76 -> c96269d340d1f575
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hr.lproj/ConfigurationDemo.strings  uncompressed 258 -> 252 (-6), in the zip 258 -> 252 (-6), sha256 4a24dcba17351e9c -> 10726982a06993d9
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/hu.lproj/ConfigurationDemo.strings  uncompressed 275 -> 269 (-6), in the zip 275 -> 269 (-6), sha256 f564d441d685becd -> b27344830bbc5b7d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/id.lproj/ConfigurationDemo.strings  uncompressed 261 -> 255 (-6), in the zip 261 -> 255 (-6), sha256 e42ddeb48bfc58f4 -> 67e5e212a8e2094c
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/it.lproj/ConfigurationDemo.strings  uncompressed 258 -> 252 (-6), in the zip 258 -> 252 (-6), sha256 89cff4d1676c11a8 -> c3098aef5f0935af
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ja.lproj/ConfigurationDemo.strings  uncompressed 281 -> 275 (-6), in the zip 281 -> 275 (-6), sha256 7c9c829844716471 -> 6d65d9cab4933651
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ko.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 16b03787be573490 -> 49545c1ad7550529
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ms.lproj/ConfigurationDemo.strings  uncompressed 254 -> 248 (-6), in the zip 254 -> 248 (-6), sha256 4806e7e6d152e8b7 -> d33c6bc0f5b0b309
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/nb.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 59abf998f0ee8695 -> e9c9fe66a75cd6e8
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/nl.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 b2a28eccfeebcb45 -> 2c1c6cd0b5918440
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/pl.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 5cd86a3008891514 -> 4d54692fc192af56
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/pt-BR.lproj/ConfigurationDemo.strings  uncompressed 265 -> 259 (-6), in the zip 265 -> 259 (-6), sha256 278afe3127b3e104 -> 142689c697f24ab0
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ro.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 68ada88d05762bff -> 644de9c9f0492596
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/ru.lproj/ConfigurationDemo.strings  uncompressed 298 -> 292 (-6), in the zip 298 -> 292 (-6), sha256 34df5e57d1ffdf6e -> dbe53fdeb572270c
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/sk.lproj/ConfigurationDemo.strings  uncompressed 262 -> 256 (-6), in the zip 262 -> 256 (-6), sha256 b189eb3038068092 -> b98dab7a5b993bb9
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/sv.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 6cf5ff221e3b0359 -> f2fa9b287b01ab93
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/th.lproj/ConfigurationDemo.strings  uncompressed 311 -> 305 (-6), in the zip 311 -> 305 (-6), sha256 be2c1c88e6b4043f -> e13dc02bc3893920
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/tr.lproj/ConfigurationDemo.strings  uncompressed 264 -> 258 (-6), in the zip 264 -> 258 (-6), sha256 461a8259fdec7757 -> 3209315626547f0b
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/uk.lproj/ConfigurationDemo.strings  uncompressed 304 -> 298 (-6), in the zip 304 -> 298 (-6), sha256 c3326476f8ea5ff5 -> 363f2ee9165bdfa0
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/vi.lproj/ConfigurationDemo.strings  uncompressed 271 -> 265 (-6), in the zip 271 -> 265 (-6), sha256 6bef25229417ec3f -> 82257877e1ae903b
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/zh-Hans.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 3ffdfa9077400186 -> cde42c4d2d44341d
+differs: resources/rawfile/configurations/CYLConfigurationDemo.bundle/zh-Hant.lproj/ConfigurationDemo.strings  uncompressed 260 -> 254 (-6), in the zip 260 -> 254 (-6), sha256 491c884869827629 -> 0b8b41b71ea1c9a8
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.json  uncompressed 2344 -> 2293 (-51), in the zip 2344 -> 2293 (-51), sha256 d0a726a05aefb7f6 -> 4194269c2fa4bf14
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.json5  uncompressed 2452 -> 2398 (-54), in the zip 2452 -> 2398 (-54), sha256 211dfc83e11eca5c -> e7c6fc1e6752bbb8
+differs: resources/rawfile/configurations/cyl_tabbar_configuration.jsonc  uncompressed 2642 -> 2606 (-36), in the zip 2642 -> 2606 (-36), sha256 e82b0265c7a91527 -> 55e4f83411875465
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_rive.json  uncompressed 2410 -> 2353 (-57), in the zip 2410 -> 2353 (-57), sha256 3fd91a4fc890183e -> d17bb7b1c647d7bb
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_rive_house.json  uncompressed 2411 -> 2354 (-57), in the zip 2411 -> 2354 (-57), sha256 2ac45b93366cbfe5 -> d0ffe6c6aedceabb
+differs: resources/rawfile/configurations/cyl_tabbar_configuration_svga.json  uncompressed 1682 -> 1637 (-45), in the zip 1682 -> 1637 (-45), sha256 61d8350ef597a5ef -> effb69b7df5fc36e
+differs: resources/rawfile/rive/NOTICE.md  uncompressed 1289 -> 1275 (-14), in the zip 1289 -> 1275 (-14), sha256 b6f873a308f9c966 -> 9779d7fcf9c8ac12
+differs: resources/rawfile/svga/NOTICE.md  uncompressed 1027 -> 1012 (-15), in the zip 1027 -> 1012 (-15), sha256 f523a1e14770e448 -> df109cf568f4f0db
+equal entries: 252, different entries: 46; same entry order: True; equal content but other compressed size: 0
+size difference explained by the differing entries: -537 of -537; the rest (+0) is zip headers and padding
+source files in the map: old 370, new 370; only in old []; only in new []
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemView.ts  (mappings)
+  other mapping: entry|cyl-tab-bar-controller|1.101.2|src/main/ets/CYLTabBarController.ts  (mappings)
+== entry times stored in the zips (zip-times.py)
+emulator/entry-emulator-unsigned.hap 297 entries; entry times: [('2026-12-23 20:24:30', 162), ('2026-12-23 20:24:28', 135)] distinct 2
+  content digest (names + contents, no times): 0d790f2622e33d0f41c01b860e649a52553922c124f304e5c1a98cde2dca3375
+   module.json 1413 ['compileSdk']
+   pack.info 552 []
+emulator/entry-emulator-unsigned.hap 297 entries; entry times: [('2026-12-23 18:23:56', 192), ('2026-12-23 18:23:58', 105)] distinct 2
+  content digest (names + contents, no times): 1c19dfc1cbfc4de6209877de5de3b9c09be96206e5ca279a032e05937f65475e
+   module.json 1413 ['compileSdk']
+   pack.info 552 []
