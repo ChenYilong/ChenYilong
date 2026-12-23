@@ -1,0 +1,520 @@
+> hvigor [33mWARN: Missing module info for local modules 'cyl-collection-view-classify-menu,cyl-tab-bar-controller,cyl-animated-item,cyl-animated-item-lottie,cyl-animated-item-pag,cyl-animated-item-rive,cyl-badge,cyl-utils,cyl-animated-item-rive-engine,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-collection-view-classify-menu' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-badge' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-utils' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-tab-bar-controller' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-animated-item-lottie,cyl-animated-item-rive-engine,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-lottie' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-rive-engine' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-pag' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-rive' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item-rive-engine,cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:35:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:35:38
+ To use this API, you need to apply for the permissions: ohos.permission.INTERNET
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81
+ 'getMediaContentSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/components/CYLTagListView.ets:1197:22
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/entry/src/main/ets/demos/CYLExampleLook.ets:53:88
+ 'ANIMATOR_DURATION_SCALE' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/cylanimateditem_lottie/src/main/ets/CYLAnimatedItemLottie.ets:160:36
+ To use this API, you need to apply for the permissions: ohos.permission.INTERNET
+[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9
+ The @Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9
+ The @Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9
+ The @Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9
+ The @Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9
+ The @Prop property 'tagWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <HOME>/cyl-cvcm-ut2/classifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9
+ The @Prop property 'tagHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33m[33m[39m [33mArkTS:WARN Property 'sourceMapsPath' not found in '@ohos/rive'.[39m [33m[39m[39m[39m
+[39m
+> hvigor [91mERROR: Error in measuresTheTagsOnceWhileTheWidthIsNotKnown, expect 10080 equals 1080[39m
+> hvigor [91mERROR:     at AssertException (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)[39m
+> hvigor [91mERROR:     at anonymous (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)[39m
+> hvigor [91mERROR:     at anonymous (entry/src/test/TagListMeasureCache.test.ets:70:24)[39m
+> hvigor [91mERROR:     at anonymous (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:87:19)[39m
+> hvigor [91mERROR:     at getFuncWithArgsZero (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:79:12)[39m
+> hvigor [91mERROR:     at processedFunc (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:158:24)[39m
+> hvigor [91mERROR:     at asyncRun (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)[39m
+> hvigor [91mERROR:     at asyncRunSpecs (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)[39m
+class=CYLTagList
+test=parsesTheSharedConfiguration
+test=theDefaultTagRadiusIsTheCapsuleInLiquidGlass
+test=singleSelectionTogglesOneItem
+test=exclusiveItemClearsItsSection
+test=readsAnimationsAndPlaysAll
+test=foldsToRows
+test=placesQueryBindsValues
+class=CYLExampleLocalization
+test=picksTheLanguageAsIOSDoes
+test=looksUpTheIOSStrings
+test=formatsTheIOSPlaceholders
+test=hasTheCoreStringsInThreeLanguages
+class=CYLTagListState
+test=editsTagsAsTheAndroidTagViewAPI
+test=selectsOnePerSectionInSingleMode
+test=selectsManyInMultipleMode
+test=selectsOnlyByToggleInNoneMode
+test=ignoresInvalidIndexPaths
+test=wrapsRowsAndGrowsWithTheContent
+test=keepsItemsInsideTheWidth
+test=neverLaysTagsOutWithNoWidth
+test=movesAnItem
+class=CYLClassifyMenu
+test=readsTheDataSourceAndReportsTaps
+test=foldsLongSectionsToTheDefaultRows
+test=anEstimatedTitleWidthIsNotKept
+test=aLayoutMadeBeforeTheUIContextDoesNotFixTheTagWidths
+test=measuresEachTitleOnceAndRebuildsOnlyChangedTags
+class=CYLMultipleFilter
+test=startsWithEachSectionsAllSelected
+test=replacesAllAndFallsBackToIt
+test=confirmsAndRestores
+test=rejectsConflictingSelections
+test=measuresEachTitleOnceAndRebuildsOnlyChangedTags
+test=theBackKeyClosesTheNewestFilterPanel
+class=CYLImageTagGeometry
+test=turnsThroughTheTenLineDirections
+test=givesNewTagsTheSamplesDirections
+test=keepsTheGroupInsideThePicture
+test=drawsPartOfALine
+test=separatesOverlappingGroups
+test=joinsTitlesInTheLanguage
+class=cylTagItemBuilderURL
+test=givesTheBuilderARawfilePathWithItsOptions
+class=CYLTagListConfiguration
+test=aConfigurationListMovesAnItemWithinItsSection
+test=buildsAListFromJSON
+class=CYLMenuStyle
+test=parsesColorsAsIOSDoes
+test=tintsBitmapIconsWithAnAlphaPreservingFilter
+test=keepsStatesApartAndCopiesDeeply
+test=shortensAndReversesTitles
+test=scalesFontsUpToTheLimit
+test=buildsTheNamedStyles
+class=CYLTagModels
+test=makesThemeColors
+test=copiesTags
+test=animatedIconFillsTheTagsInnerHeightBesideTheTitle
+class=CYLLaunchOptions
+test=readsTheScreenAndItsParameter
+test=ignoresABrokenParameter
+test=switchesTheExampleLanguage
+class=CYLReduceMotion
+test=readsTheAnimatorScaleAsReduceMotion
+class=ReviewFilterTap
+test=aTapOnGoodReplacesAll
+class=CYLTagButton
+test=stacksTheIconAboveOrBelowTheTitle
+test=cornerRadiusIsPointsLimitedToHalfTheHeight
+test=presetsKeepTheirShapes
+test=replaysABuilderDrawnIconOnceItHasLoaded
+test=tintsTheAnimatedIconsStaticImageThroughTheComponent
+test=imageFillsTheTagHeightAtTheLeadingEdge
+test=wrapsTitlesDrawsACrossImageAndAnElevation
+test=reservesNoSpacingForAMissingPart
+test=drawsItsBadgeWithCYLBadgeOnTheIconAndKeepsRoomForIt
+test=drawsSystemSymbolsAndTakesThemeColors
+test=growsToItsMinimumSizeAndCentersTheIcon
+test=tintsOnlyTheCoresTemplateImages
+test=isWiderForItsBadgeAndAnchorsItOnTheTitleWithoutAnIcon
+class=AndroidParity
+test=makesTheFilterParamsOnFirstUse
+test=exposesTheClassifyMenuSpacing
+test=buildsTheClassifyMenuFilterAndSectionTitleStyles
+test=resetsTheTagColors
+class=CYLTagListEditing
+test=showsDeleteIndicatorsAndTheAddControlOnlyWhileEditing
+test=tapReportsWithoutSelectingAndDeleteRemoves
+test=unfoldsAndAddsThroughTheAddControl
+test=aDragStartsOnlyOnAMovableItem
+test=aDropOnTheCreateItemLeavesItInPlace
+test=enablesReorderingOfEditableSections
+test=finishingEditingReportsTheEditedSectionsForUploading
+test=loadPoliciesOrderTheCacheAndTheServer
+test=savesEditsInEveryCachePolicy
+test=aRenamableTagIsAsTallAsItsWrappedTitle
+test=renamingShowsTwoIconsRenamesAndKeepsTheIdentifier
+test=loadItemsKeepsIdentifiersFromTheServer
+test=anExternalEditorRenamesAndAdds
+test=theHeaderClearButtonIsBuiltIn
+class=CYLTagListWordPicker
+test=cellsAndPickedText
+test=severalSmearsAddUp
+test=gestureStateCallbacksComeInPairs
+test=sharedGestureStateFollowsEveryList
+test=smearSelectsAndDeselectsARange
+class=CYLTagListTailFold
+test=hasNoFoldCellWhenTheTagsFitInFewerRowsThanDefaultVisibleRows
+test=hasNoFoldCellWhenTheTagsFitExactlyDefaultVisibleRows
+test=endsWithTheFoldCellWhenTheTagsNeedOneRowMoreThanDefaultVisibleRows
+test=showsNoHeaderFoldControlWhenTheTagsFitDefaultVisibleRowsAndNoWidthIsKnownYet
+test=showsTheHeaderFoldControlOnlyWhenTheRowsExceedDefaultVisibleRows
+class=CYLTagLongPressAction
+test=theDefaultReportsALongPressWhenTheListCannotReorder
+test=theDefaultReordersWhereTheListCanReorder
+test=noneAndHandlerReplaceTheBuiltInBehavior
+test=firstGivesThePressToTheFirstActionThatCanBeginAndItsEndAndCancel
+test=theCalloutShowsTheSubtitleOfTheDataSourceAndTapDismissesIt
+test=aConfigurationNamesTheLongPressActionAndTheSubtitle
+test=aCustomHandlerCanShowItsOwnCalloutText
+test=settingAnotherActionCancelsAPressInProgress
+test=theCalloutGoesAboveWhenItFitsAndNothingIsCovered
+test=theCalloutGoesBelowWhenItDoesNotFitAbove
+test=theCalloutGoesBelowWhenItWouldCoverTheHeaderAndFitsBelow
+test=anUnknownItemNeverAsksForBelow
+class=CYLTagTitleMaxLines
+test=theDefaultIsOneLineAndTitleWrapsIsItsShortForm
+test=aValueThatIsNotAWholeNumberOfOneOrMoreIsOneLine
+test=copyAndConfigurationKeepTheLimit
+test=theWrappedHeightStopsAtTheLimit
+class=CYLTagSectionStyle
+test=theDefaultStyleIsTheRoundedSectionCard
+test=theDefaultDividerBandAndCardBackgroundStyleStayOff
+test=theGroupedBackgroundRuleAppliesToADefaultList
+test=thePlainOptOutGivesTheFramesOfBeforeTheSectionStyle
+test=theCardContainsEveryTagFrameOfItsSection
+test=rowsAreCountedAtTheReducedWidthSoTagsWrapEarlierInsideAPaddedCard
+test=theCardPaddingAddsTopAndBottomToTheSectionHeightAndTheContentHeight
+test=theHeaderTitleXEqualsTheTagsLeadingXUnderInsetGrouped
+test=aPlainHeaderWithABandInsetsItsTitleFromTheBand
+test=theDividerSitsAtTheHeaderBottomAndAddsNoHeight
+test=theTagsFoldAtTheReducedWidth
+test=unsetColorsResolveToTheColorModeAwareDefaults
+test=insetGroupedUsesTheGroupedBackgroundOnlyWhenTheAppNeverSetOne
+test=theDefaultListBackgroundIsTheModeFollowingResourceAndASetColorWins
+test=copyKeepsTheSectionStyle
+test=theCardBackgroundStyleIsFlatByDefaultAndCopyKeepsIt
+test=theCardBackgroundStyleKeyParses
+test=glassFallsBackToFlatWhereNoGlassIsDrawnAndTheGeometryNeverChanges
+test=theGlassCardTintIsTheAppColorElseTheModeAwareDefault
+test=everyUnsetColorIsItsOwnModeAwareResourceAndASetColorWins
+test=theConfigurationKeysParse
+test=theDefaultTintFollowsTheLuminanceOfTheListBackground
+test=anUnsetTintOnATransparentListKeepsTheResourceDefaults
+test=aSetTintColorWinsAndIndividualColorsWinOverIt
+test=theBandColorIsTheBackgroundOfTheTintUnderABand
+test=theFoldChevronIsDrawnInTheResolvedTint
+test=theTintColorKeyParsesAndCopyKeepsIt
+test=withoutADividerTheHeaderIsTheTitleLinePlusEightAndTheBoardStartsFourBelow
+test=theHeaderUnderTheBoardIsNeverBelowTheFoldControl
+test=withTheDividerOnTheOldHeaderAndTheOldGapStay
+test=thePlainStyleKeepsTheFixedHeaderAndTheTopInset
+test=anExplicitHeaderHeightIsTheMinimumUnderTheBoardToo
+test=theHeaderHeightKnowsWhetherTheAppSetItAndCopyKeepsIt
+test=theHeaderHeightConfigurationKeyMarksItSet
+class=CYLTagSectionRtl
+test=theDirectionDefaultsToLeftToRightAndLeftToRightFramesAreUnchanged
+test=rowsStartAtTheTrailingEdgeAndEveryTagIsTheMirrorImage
+test=theRowAlignmentIsReadAsLeadingAndTrailingNotAsLeftAndRight
+test=theHeaderTitleIsMeasuredFromTheTrailingEdgeUnderAHeaderBand
+test=theFoldControlSitsAtTheMirroredSideOfTheHeader
+test=theDividerInsetsSwapSidesAndItKeepsTheColumn
+test=theCardKeepsTheColumnAndItsPaddingSwapsSides
+class=CYLTagHeaderMaxLines
+test=theDefaultLetsALongTitleWrapWithoutALimit
+test=oneLineKeepsTheHeaderHeight
+test=threeLinesGrowTheHeaderOfALongTitleOnly
+test=unlimitedShowsEveryLineAndAFoldControlTakesRoomFromTheTitle
+test=theHeightIsNotChangedWhenTheHeadersAreHidden
+test=theLimitIsCleanedParsedFromTheConfigurationAndKeptByCopy
+class=CYLFoldControlMaxFontScale
+test=theFoldControlAtAnAccessibilityFontScaleIsTheSizeAtTheCap
+test=theInlineFoldControlIsCappedToo
+test=theListsFoldSizeUsesTheCapWhileTagsKeepScaling
+class=CYLTagGlassBackground
+test=anAppearanceTellsAnExplicitBackgroundFromTheBuiltInDefault
+test=theStyleAndTheConfigurationNeverStoreTheDefaultAsAnExplicitColor
+test=glassWithAnUnsetNormalBackgroundHandsNoColor
+test=glassWithAnExplicitBackgroundHandsItAndTheAlphaRuleIsTheModifiers
+test=aClearedBackgroundMeansUnsetUnderGlass
+test=theSelectedTagKeepsItsExplicitTintAtFullAlpha
+test=thePressedColorIsExplicitUnderGlass
+test=flatTagsKeepTheEffectiveBackground
+test=glassWhereTheSystemDrawsNoneIsUnchanged
+test=theTailCellInAGlassListHasTheTagsGlassWithNoTintWhenUnset
+test=theTailCellInAGlassListHandsTheExplicitBackgroundBorderAndRadius
+test=theTailCellInAFlatListKeepsTheEffectiveBackgroundLikeATag
+test=theTailCellWhereTheSystemDrawsNoGlassIsFlatLikeATag
+test=theTailCellPressedColorRuleEqualsAPressedTagInGlassAndFlat
+test=theTailCellPressedColorsOnDarkGlassEqualAPressedTags
+test=theTailCellBackgroundImageAndShadowFollowATags
+test=theTailCellRippleEqualsATagCellsRipple
+test=anAppearanceTellsAnExplicitBorderFromTheBuiltInDefault
+test=theGlassBorderGettersFollowTheExplicitColourOnly
+test=theColourFlagsTellASetTextAndIconColourFromTheDefault
+test=theBoardSharesTheTagGlassTint
+test=theStyleAndTheConfigurationTellTheDefaultBorderFromAnExplicitOne
+test=glassWithAnUnsetBorderHandsNoBorderInEveryState
+test=glassWithAnExplicitBorderKeepsItsColorAndWidth
+test=flatTagsKeepTheDefaultBorder
+test=theTailCellEqualsAPlainTagForTheBorderInGlassAndFlat
+class=CYLTagFoldTitleAndIcon
+test=theRawValuesAreZeroToThree
+test=everyContentSaysWhatItShowsInBothStates
+test=theDefaultTitlesAreTheLocalizedMoreAndCollapse
+test=theConfigurationStringTitleAndIconAlwaysIsTheNewContent
+test=theOlderAliasesKeepMeaningIconAndTitle
+test=aRawValueAboveTheLastContentIsIgnored
+test=theTailControlHasTheSameSizeFoldedAndExpanded
+test=theHeaderAndFooterControlsHaveTheSameSizeFoldedAndExpanded
+test=theTitleAndIconControlIsAsWideAsItsLongerTitleNeeds
+test=anUnfoldableSectionHeaderReservesNothingForTheControl
+test=anUnfoldableSectionHeaderReservesNothingEvenWhenTheTitlesAreHidden
+test=theHeaderControlIsAtMostFortyPercentOfTheHeader
+test=theHeaderControlIsCappedAndAWideListLeavesItItsOwnWidth
+class=CYLTagHeaderTitleRoom
+test=withoutAFoldControlTheTitleRoomIsTheInnerWidth
+test=aFoldControlAloneTakesAtMostFortyPercentAndTheTitleKeepsTheRest
+test=foldMoreClearAndAccessoryTogetherFitTheInnerWidth
+test=theTitleRoomAndTheFoldWidthAreTheSameCollapsedAndExpanded
+test=maxLinesTwoAndUnlimitedGrowTheHeaderByTheLinesAtTheRoomTheRenderUses
+test=rightToLeftMirrorsTheFoldAloneAndTheCrowdedHeader
+test=aDefaultSingleLineHeaderWithAShortTitleKeepsItsGeometry
+test=theHeaderItemSpacingIsEightLikeIosAndAndroid
+class=CYLTagHeaderFontAndBoardAlign
+test=theDefaultHeaderFontIsSeventeenSemibold
+test=theHeaderGrowsForTheLargerFontAndKeepsItsMinimumHeight
+test=theTitleStartsAtTheFirstTagInPlainAndInsetGroupedLtrAndRtl
+test=theFoldControlEndsAtTheTagsTrailingEdgeUnderInsetGrouped
+test=theBoardExtendsBeyondTheContentByTheInsetOnEachSide
+test=anInsetOfZeroMakesTheBoardEqualTheTagColumnWhichStaysNarrow
+test=aWideInsetPushesTheBoardPastTheMarginWhileTheTagColumnStays
+test=anUnsetInsetIsTwelveAndGivesTheFirstVersionNumbers
+test=aSetInsetReplacesTheBoardExtensionButTheTagColumnKeepsTheContentInsetsAndTopAndBottomStay
+test=theInsetNeverChangesTheRowsOrTheHeightsOfTheTagColumn
+test=aNegativeInsetIsZeroAndCopyKeepsIt
+test=theConfigurationKeyParses
+test=thePlainStyleIgnoresTheBoardInset
+test=thePlainStyleKeepsTheColumnEdgesForTheTitleAndTheFoldControl
+class=CYLTagIconColor
+test=theTagHandsTheStylesIconColorThroughTheExplicitChannel
+test=darkGlassLiftsAnExplicitDarkTitleColor
+test=darkGlassLiftsAnExplicitDarkTitleColorOverAnExplicitTint
+test=anUnsetTitleColorGoesThroughTheBuiltInChannelAndStaysReadableInNight
+test=aSelectedTagWithoutAnExplicitColorDoesNotBorrowTheNormalOne
+test=anAppearanceTellsAnExplicitTitleColorFromTheBuiltInDefault
+test=flatLightAndNonGlassTitlesAreUnchanged
+test=aReadableTitleColorIsHandedBackAsItIs
+test=darkGlassLiftsAnExplicitIconColorToThree
+test=anIconThatFollowsAnExplicitTitleColorIsLiftedWithIt
+test=anUnsetIconColorGoesThroughTheBuiltInChannelAndTintsNothing
+test=flatAndLightIconsAreUnchanged
+test=theTailCellResolvesTheSameColorsAsAPlainTag
+test=theTailCellTakesTheTagsTitleColorAndItsExplicitFlag
+class=CYLTagGlassIconCoverage
+test=darkGlassLiftsTheAnimatedIconsExplicitColorHandedToTheItem
+test=anAnimatedIconWithoutAnExplicitColorHandsNothingAndItsBuiltInChannelStaysDynamic
+test=theAnimatedIconsStaticBuiltInColorIsLiftedOnDarkGlass
+test=flatLightAndDisabledAnimatedIconColorsAreUnchanged
+test=darkGlassLiftsAnExplicitDeleteCrossLabelAndSymbolColor
+test=theDeleteIndicatorFollowingAnExplicitTitleColorIsLiftedWithIt
+test=theEditingIconsGetTheLiftedStaticColor
+test=flatLightAndBuiltInIndicatorColorsAreUnchanged
+test=aDarkFlatFillLiftsTheIndicatorColorsAndALightOneKeepsThem
+test=aDarkFlatFillLiftsTheTitleAndIconColorsAndALightOneKeepsThem
+test=theInlineFoldCellRuleLiftsOnDrawnDarkGlassOnly
+test=aSymbolUnderAnAnimationIsHandedToTheItem
+class=CYLTagListRowHeight
+test=everyTagOfARowIsAsTallAsTheRowsTallest
+test=maxItemHeightLimitsEveryTag
+test=theTailFoldCellIsAsTallAsItsRowAndLimitedByMaxItemHeight
+test=tagsPushedOutByTheTailFoldCellDoNotSetTheRowHeight
+class=CYLTagListBadge
+test=takesBadgeTextAsAShorthandForTheBadgeAndDrawsNoImage
+test=readsBadgeKeysOfAConfigurationAndConvertsItsColors
+test=makesRoomForAnItemBadgeBesideAnIconAndAfterATitle
+test=showsTheItemBadgeOnTheCellReadsItAndClearsItOnReuse
+test=putsTheWholeBadgeAfterATitleWithoutAnIcon
+test=showsItemBadgesInTheClassifyMenuWithRoomForThem
+class=CYLTagListBottomOverlayInset
+test=isZeroByDefault
+test=leavesTheContentHeightAlone
+test=letsTheLastRowScrollAboveTheOverlay
+test=addsNothingWhileTheListDoesNotScroll
+test=ignoresANegativeValue
+class=CYLTagListMeasureCache
+test=measuresTheTagsOnceWhileTheWidthIsNotKnown
+result=Failure
+test=measuresAgainWhenTheWidthBecomesKnownAndWhenInvalidated
+class=CYLTagAnimationContentMode
+test=theDefaultIsAspectFitEverywhere
+test=theTagsStyleComesBeforeItsHost
+test=aWrappersModeComesAfterTheListsStyle
+test=theConfigurationKeyTakesTheThreeNamesOnly
+class=TagPlainCell
+test=aTitleOnlyFlatTagDrawsTitleOnly
+test=aBadgeKeepsThePlainCellAnImageOrAnAnimationNeedsTheFullCell
+test=aDeferredAnimationKeepsItsIconSlotAndRedraws
+test=twoTagsNeverShareAnAnimatedIconViewKey
+class=CYLTagFoldSizeCap
+test=theHeaderControlsAndTitleAndIconAreSizeCapped
+test=theCapsAre1Point3AndTheHeaderWidthFractionIsFortyPercent
+test=aSizeCappedControlStopsAtTheLowerCapAnUncappedOneAtTheHigher
+test=anUncappedControlGrowsPastTheCapOfASizeCappedOne
+test=fontForGivesAnOwnFontUnchangedElseTheScaledFootnoteWithTheCap
+class=CYLTagListParityRows
+test=theDefaultGlassTintForwardsToTheSharedComponent
+test=aHeaderSizedToItsTextHasTheBoardTitlePaddingAndTheBoardSpacing
+test=theConfigurationKeysSetTheHeaderLinesTheBoardInsetAndTheMaxItemHeight
+test=twoAppearancesAreEqualWhenEveryPropertyIsEqualAndAnUnsetColorIsNotASetOne
+test=theBoardColumnIsTheTagColumnWidenedByTheBoardInsetAndThePlainColumnOtherwise
+test=reportLongPressTellsTheDelegateAndTheTagHandler
+test=playsAnimationsOnDisplayStartsAnItemsIconOnceAndTurningItOnPlaysAllShownIcons
+test=playAllAnimationsIsRememberedSoATagLoadedLaterPlaysToo
+test=anIconThatLoadsAfterPlayAllAndTheLoopSwitchGetsBothWhenItLoads
+test=headerHeightIsSetOnceAssignedEvenToTheDefaultAndACopyKeepsIt
+test=theHeaderFontSizeIs17AndIsTheDefaultHeaderFontsSize
+test=theCellNamesTheBadgeAnchorAndDescribesItsBadge
+class=CYLTagInlineBadge
+test=theDefaultIsTopTrailingAndACopyKeepsTheValue
+test=anInlineBadgeMakesTheTagWiderByTheSpacingPlusItsOwnWidthAndNoTaller
+test=theBadgeSitsAfterTheTitleCentredOnItAndTheTitleIsNotCut
+test=aTagWithoutATitleKeepsTheCornerPlacement
+test=anIconNeedsNoRoomForAnInlineBadge
+test=theListMeasuresAnInlineBadgedTagLikeTheTagDoes
+class=CYLTagKeepsImageSize
+test=keepsImageSizeDefaultsToFalseAndSurvivesACopy
+test=theTagDataSourceAnswersPerItem
+test=theConfigurationDataSourceReadsTheItemKey
+test=anItemThatKeepsItsImageSizeGetsTheImagesOwnSizeAndOthersTheStyles
+test=anAnimatedIconKeepsItsSize
+test=theMeasuredWidthUsesTheImagesOwnSize
+test=theSizeIsReadOncePerImage
+test=anImageThatCannotBeReadIsReadOnce
+test=aTallImageOfItsOwnSizeMakesTheTagTallEnoughForIt
+class=TagListDelegateEvents
+test=reportsALongPressWithItsPath
+test=reportsAFoldChangeOncePerChange
+test=reportsADeleteOfADeletableItemOnly
+test=anUnknownSectionReportsNothing
+class=TagScrollDefer
+test=theListSwitchIsOnTheStateAndOnByDefault
+test=defersOnlyWhenBothSwitchesAreOn
+test=doesNotDeferWithoutAnimationOrWithoutScrolling
+test=keepsWaitingUntilTheScrollStopsAndKeepsPlayingTagsPlaying
+test=theSwitchTurnedOffMidScrollStopsDeferringLaterTags
+class=CYLClassifyMenuWindow
+test=theWindowAtTheTopReachesHalfAScreenBelowTheScreen
+test=theWindowInTheMiddleReachesHalfAScreenOnBothSides
+test=theWindowAtTheBottomStopsAtTheContentsEnd
+test=aSpringPastTheTopOrBottomStaysInsideTheContent
+test=anEmptyMenuAndAShortMenuHaveTheWholeContentInTheWindow
+test=withoutAViewportEverythingIsInTheWindow
+test=framesThatTouchTheWindowAreChosenWithTheInset
+test=theMenuBuildsOnlyTheCellsNearTheScreenAndKeepsTheHeight
+test=anEmptyMenuHasNoWindowedCells
+class=CYLTagTitleBoardGap
+test=theTitleIsAsCloseToTheBoardAsASectionHeader
+test=theGlassStyleAndFlatTagsGetTheSameDistance
+test=aTallerTitleBoxLetsTheListStartInsideItsEmptyLowerPart
+test=theContentHeightShrinksByExactlyTheRemovedSpace
+test=aHeaderDividerKeepsTheOldTitleArea
+test=thePlainStyleKeepsTheOldTitleArea
+test=aFirstSectionWithItsOwnHeaderKeepsTheOldTitleArea
+test=aHeaderFoldControlOnAFoldableSectionKeepsTheOldTitleArea
+test=aTitleThatIsOnlyAnImageKeepsTheOldTitleArea
+test=aStackedTitleStyleKeepsTheOldTitleArea
+test=aListWithoutSectionsKeepsTheOldTitleArea
+test=onlyTheFirstSectionFollowsTheTitle
+test=theTitlePositionAndRightToLeftOnlyMoveTheTitleSideways
+test=settingAndClearingTheTitleAfterLayoutMovesTheBoard
+class=CYLTagDefaultGlass
+test=aListOfTagsShowsNoSectionHeaderWithoutAnySetting
+test=aListOfTagsEqualsADataSourceListWithTheHeadersOff
+test=aDataSourceSectionWithAnEmptyTitleKeepsItsHeaderAsOnAndroid
+test=theDefaultListBackgroundIsNotSampledByTheGlass
+test=aBackgroundTheAppSetIsSampledAsBefore
+test=theBackdropEffectIsDrawnOnlyForASampledDrawnGlass
+test=theModifierKeepsTheGlassParametersOfTheItem
+test=aTagOnItsOwnSamplesAndAChangeRedrawsIt
+class=CYLTagEmptySectionBoard
+test=aSectionWithoutItemsHasNoCardAndKeepsItsHeight
+test=onlyTheEmptySectionLosesItsCardAndTheNextSectionStaysWhereItWas
+test=aGlassListOfNoTagsHasNoBoard
+test=theBoardFollowsTheTagsWhenTheyArriveAndLeave
+class=CYLTagTitleColorMode
+test=theDefaultTitleColorsFollowTheColorMode
+test=aListKeepsThemAndACopyDoesToo
+test=theTitleIsDrawnInThatColorInLightAndInDarkMode
+test=aBitmapTitleIconIsFilteredInTheLabelColorOfTheMode
+test=aColorTheAppSetsIsKeptInBothModes
+Tests run: 354, Failure: 1, Error: 0, Pass: 353, Ignore: 0

@@ -1,0 +1,54 @@
+[2026-12-21T02:20:39.722] [INFO] [32084] - hpauditor scanning start
+
+[2026-12-21T02:20:39.753] [INFO] [32084] - parsed code linter config: {"files":["**/*.ets"],"ignore":["**/oh_modules/**/*","**/build/**/*"],"ruleSet":["plugin:@performance/recommended","plugin:@typescript-eslint/recommended"],"rules":{}}
+
+[2026-12-21T02:20:39.754] [INFO] [32084] - exec=> start Execute one by one
+
+[2026-12-21T02:20:39.758] [INFO] [32084] - 文件后缀: ets
+
+[2026-12-21T02:20:39.761] [INFO] [32084] - 文件后缀: ets
+
+[2026-12-21T02:20:39.764] [INFO] [32084] - new create 1797772839638_updated_tsauditrules.json ets rules: {"processor":"HPAudit","severity":0,"rules":{"hp-arkui-suggest-use-get-anonymousid-async":false,"hp-arkui-reduce-pangesture-distance":false,"hp-arkui-delay-camera-release-resource":false,"hp-arkui-suggest-use-effectkit-blur":true,"hp-arkui-suggest-cache-avplayer":true,"hp-arkts-no-use-any-export-other":true,"hp-arkts-no-use-any-export-current":true,"hp-arkui-remove-unchanged-state-var":false,"hp-arkui-wrap-waterflow-if-else-footer":false,"hp-arkui-use-taskpool-for-web-request":false,"hp-arkui-avoid-empty-callback":false,"hp-arkui-avoid-update-auto-state-var-in-aboutToReuse":true,"hp-arkui-combine-same-arg-animateto":true,"hp-arkui-component-async-load":false,"hp-arkui-control-state-var-associated-components":false,"hp-arkui-file-type":true,"hp-arkui-image-async-load":false,"hp-arkui-limit-refresh-scope":false,"hp-arkui-load-on-demand":true,"hp-arkui-no-debug-in-release":false,"hp-arkui-no-func-as-arg-for-reusable-component":true,"hp-arkui-no-high-freq-log":false,"hp-arkui-no-state-var-access-in-loop":true,"hp-arkui-no-stringify-in-lazyforeach-key-generator":true,"hp-arkui-optimize-nest-levels":false,"hp-arkui-reduce-attributes-experiments":false,"hp-arkui-remove-container-without-property":false,"hp-arkui-remove-redundant-nest-container":false,"hp-arkui-remove-redundant-state-var":false,"hp-arkui-replace-nested-reusable-component-by-builder":true,"hp-arkui-set-cache-count-for-lazyforeach-grid":true,"hp-arkui-set-list-size-in-scroll":false,"hp-arkui-suggest-reuseid-for-if-else-reusable-component":true,"hp-arkui-use-attributeUpdater-control-refresh-scope":false,"hp-arkui-use-grid-layout-options":true,"hp-arkui-use-id-in-get-resource-sync-api":false,"hp-arkui-use-local-var-to-replace-state-var":true,"hp-arkui-use-object-link-to-replace-prop":true,"hp-arkui-use-onAnimationStart-for-swiper-preload":true,"hp-arkui-use-reusable-component":true,"hp-arkui-use-row-column-to-replace-flex":false,"hp-arkui-use-scale-to-replace-attr-animateto":true,"hp-arkui-use-transition-to-replace-animateto":true,"hp-arkui-use-word-break-to-replace-zero-width-space":false,"hp-performance-args-match-params":false,"hp-performance-initialize-obj-props":false,"hp-performance-no-closures":false,"hp-performance-no-const-prop-in-heavy-loop":false,"hp-performance-no-deep-nested-components":false,"hp-performance-no-delete-objs-props":false,"hp-performance-no-dynamic-cls-func":false,"hp-performance-no-float-number":false,"hp-performance-no-obj-props-dynamic":false,"hp-performance-no-type-annotation":false,"hp-performance-objs-using-literals":false,"hp-performance-proper-data-structures":false,"hp-performance-unchanged-const-vars":false,"hp-specs-dec-num":false,"hp-specs-dot-notation-for-obj-props":false,"hp-specs-enum-ucase-uscore":false,"hp-specs-explicit-return-types":false,"hp-specs-lcamelcase-vars-funcs-params":false,"hp-specs-no-any":false,"hp-specs-no-await-non-thenables":false,"hp-specs-no-dynamic-funcs":false,"hp-specs-no-equality-ops-floating":false,"hp-specs-no-eval":false,"hp-specs-no-finally-end-abnormally":false,"hp-specs-no-modify-prototypes":false,"hp-specs-no-multi-vars-single-line":false,"hp-specs-no-negative-bool-vars-funcs":false,"hp-specs-no-non-numeric-props-arrays":false,"hp-specs-no-return-await":false,"hp-specs-no-return-undefined":false,"hp-specs-no-this-to-vars":false,"hp-specs-no-vars-control-condition-expns":false,"hp-specs-no-with":false,"hp-specs-null-undefined-independent-types":false,"hp-specs-strict-equality-ops":false,"hp-specs-ucamelcase-cls-enums-ns":false,"hp-specs-use-braces-stmts-loops":false,"hp-specs-use-const-or-let-for-vars":false,"hp-specs-use-rest-params":false,"hp-specs-use-strict-mode":false,"hp-specs-use-type-exports":false,"hp-specs-use-type-imports":false,"hp-specs-wrap-long-lines":false}}
+
+[2026-12-21T02:20:39.778] [INFO] [32084] - Hpaudit tmp files before 12 hours ago have been deleted.
+
+[2026-12-21T02:20:44.175] [INFO] [32084] - 执行完毕
+
+[2026-12-21T02:20:44.178] [ERROR] [32084] - 文件不存在
+
+[2026-12-21T02:20:44.184] [INFO] [32084] - exec=> end
+
+[2026-12-21T02:20:44.188] [INFO] [32084] - -Defects:0;Errors:0 Warns:0;Infos:0;
+
+
+[2026-12-21T02:20:44.191] [INFO] [32084] - hpauditor completed, exitCode:0
+
+[2026-12-21T02:20:44.198] [INFO] [32084] - hpauditor took: 4.56 s
+
+[2026-12-21T02:20:46.640] [INFO] [32188] - hpauditor scanning start
+
+[2026-12-21T02:20:46.674] [INFO] [32188] - parsed code linter config: {"files":["**/*.ets"],"ignore":["**/oh_modules/**/*","**/build/**/*"],"ruleSet":["plugin:@performance/recommended","plugin:@typescript-eslint/recommended"],"rules":{}}
+
+[2026-12-21T02:20:46.676] [INFO] [32188] - exec=> start Execute one by one
+
+[2026-12-21T02:20:46.680] [INFO] [32188] - 文件后缀: ets
+
+[2026-12-21T02:20:46.685] [INFO] [32188] - 文件后缀: ets
+
+[2026-12-21T02:20:46.688] [INFO] [32188] - new create 1797772846628_updated_tsauditrules.json ets rules: {"processor":"HPAudit","severity":0,"rules":{"hp-arkui-suggest-use-get-anonymousid-async":false,"hp-arkui-reduce-pangesture-distance":false,"hp-arkui-delay-camera-release-resource":false,"hp-arkui-suggest-use-effectkit-blur":true,"hp-arkui-suggest-cache-avplayer":true,"hp-arkts-no-use-any-export-other":true,"hp-arkts-no-use-any-export-current":true,"hp-arkui-remove-unchanged-state-var":false,"hp-arkui-wrap-waterflow-if-else-footer":false,"hp-arkui-use-taskpool-for-web-request":false,"hp-arkui-avoid-empty-callback":false,"hp-arkui-avoid-update-auto-state-var-in-aboutToReuse":true,"hp-arkui-combine-same-arg-animateto":true,"hp-arkui-component-async-load":false,"hp-arkui-control-state-var-associated-components":false,"hp-arkui-file-type":true,"hp-arkui-image-async-load":false,"hp-arkui-limit-refresh-scope":false,"hp-arkui-load-on-demand":true,"hp-arkui-no-debug-in-release":false,"hp-arkui-no-func-as-arg-for-reusable-component":true,"hp-arkui-no-high-freq-log":false,"hp-arkui-no-state-var-access-in-loop":true,"hp-arkui-no-stringify-in-lazyforeach-key-generator":true,"hp-arkui-optimize-nest-levels":false,"hp-arkui-reduce-attributes-experiments":false,"hp-arkui-remove-container-without-property":false,"hp-arkui-remove-redundant-nest-container":false,"hp-arkui-remove-redundant-state-var":false,"hp-arkui-replace-nested-reusable-component-by-builder":true,"hp-arkui-set-cache-count-for-lazyforeach-grid":true,"hp-arkui-set-list-size-in-scroll":false,"hp-arkui-suggest-reuseid-for-if-else-reusable-component":true,"hp-arkui-use-attributeUpdater-control-refresh-scope":false,"hp-arkui-use-grid-layout-options":true,"hp-arkui-use-id-in-get-resource-sync-api":false,"hp-arkui-use-local-var-to-replace-state-var":true,"hp-arkui-use-object-link-to-replace-prop":true,"hp-arkui-use-onAnimationStart-for-swiper-preload":true,"hp-arkui-use-reusable-component":true,"hp-arkui-use-row-column-to-replace-flex":false,"hp-arkui-use-scale-to-replace-attr-animateto":true,"hp-arkui-use-transition-to-replace-animateto":true,"hp-arkui-use-word-break-to-replace-zero-width-space":false,"hp-performance-args-match-params":false,"hp-performance-initialize-obj-props":false,"hp-performance-no-closures":false,"hp-performance-no-const-prop-in-heavy-loop":false,"hp-performance-no-deep-nested-components":false,"hp-performance-no-delete-objs-props":false,"hp-performance-no-dynamic-cls-func":false,"hp-performance-no-float-number":false,"hp-performance-no-obj-props-dynamic":false,"hp-performance-no-type-annotation":false,"hp-performance-objs-using-literals":false,"hp-performance-proper-data-structures":false,"hp-performance-unchanged-const-vars":false,"hp-specs-dec-num":false,"hp-specs-dot-notation-for-obj-props":false,"hp-specs-enum-ucase-uscore":false,"hp-specs-explicit-return-types":false,"hp-specs-lcamelcase-vars-funcs-params":false,"hp-specs-no-any":false,"hp-specs-no-await-non-thenables":false,"hp-specs-no-dynamic-funcs":false,"hp-specs-no-equality-ops-floating":false,"hp-specs-no-eval":false,"hp-specs-no-finally-end-abnormally":false,"hp-specs-no-modify-prototypes":false,"hp-specs-no-multi-vars-single-line":false,"hp-specs-no-negative-bool-vars-funcs":false,"hp-specs-no-non-numeric-props-arrays":false,"hp-specs-no-return-await":false,"hp-specs-no-return-undefined":false,"hp-specs-no-this-to-vars":false,"hp-specs-no-vars-control-condition-expns":false,"hp-specs-no-with":false,"hp-specs-null-undefined-independent-types":false,"hp-specs-strict-equality-ops":false,"hp-specs-ucamelcase-cls-enums-ns":false,"hp-specs-use-braces-stmts-loops":false,"hp-specs-use-const-or-let-for-vars":false,"hp-specs-use-rest-params":false,"hp-specs-use-strict-mode":false,"hp-specs-use-type-exports":false,"hp-specs-use-type-imports":false,"hp-specs-wrap-long-lines":false}}
+
+[2026-12-21T02:20:46.715] [INFO] [32188] - Hpaudit tmp files before 12 hours ago have been deleted.
+
+[2026-12-21T02:20:52.706] [INFO] [32188] - 执行完毕
+
+[2026-12-21T02:20:52.712] [ERROR] [32188] - 文件不存在
+
+[2026-12-21T02:20:52.723] [INFO] [32188] - exec=> end
+
+[2026-12-21T02:20:52.736] [INFO] [32188] - -Defects:1;Errors:0 Warns:1;Infos:0;
+
+
+[2026-12-21T02:20:52.741] [INFO] [32188] - hpauditor completed, exitCode:0
+
+[2026-12-21T02:20:52.751] [INFO] [32188] - hpauditor took: 6.124 s
+

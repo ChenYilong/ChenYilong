@@ -1,0 +1,748 @@
+> hvigor UP-TO-DATE :entry:default@PreBuild...  
+> hvigor UP-TO-DATE :cyltabbar:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem:default@PreBuild...  
+> hvigor UP-TO-DATE :cylbadge:default@PreBuild...  
+> hvigor UP-TO-DATE :cylutils:default@PreBuild...  
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@PreBuild...  
+> hvigor UP-TO-DATE :classifymenu:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@PreBuild...  
+> hvigor UP-TO-DATE :entry:emulator@PreBuild...  
+> hvigor Finished :entry:default@CreateModuleInfo... after 2 ms 
+> hvigor UP-TO-DATE :entry:default@GenerateMetadata...  
+> hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+> hvigor Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@MergeProfile... after 5 ms 
+> hvigor Finished :entry:emulator@CreateModuleInfo... after 1 ms 
+> hvigor UP-TO-DATE :entry:emulator@GenerateMetadata...  
+> hvigor Finished :entry:emulator@PreCheckSyscap... after 1 ms 
+> hvigor UP-TO-DATE :entry:emulator@GeneratePkgContextInfo...  
+> hvigor Finished :entry:emulator@ProcessIntegratedHsp... after 1 ms 
+> hvigor Finished :entry:default@SyscapTransform... after 11 ms 
+> hvigor UP-TO-DATE :entry:default@ProcessRouterMap...  
+> hvigor UP-TO-DATE :entry:default@ProcessShareConfig...  
+> hvigor Finished :entry:default@ProcessStartupConfig... after 2 ms 
+> hvigor Finished :cylutils:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylutils:default@MergeProfile... after 2 ms 
+> hvigor Finished :entry:emulator@SyscapTransform... after 3 ms 
+> hvigor UP-TO-DATE :entry:emulator@ProcessRouterMap...  
+> hvigor UP-TO-DATE :entry:emulator@ProcessShareConfig...  
+> hvigor Finished :entry:emulator@ProcessStartupConfig... after 2 ms 
+> hvigor UP-TO-DATE :entry:default@GenerateLoaderJson...  
+> hvigor Finished :cylbadge:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylutils:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylbadge:default@MergeProfile... after 4 ms 
+> hvigor UP-TO-DATE :entry:emulator@GenerateLoaderJson...  
+> hvigor Finished :cylanimateditem:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylutils:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@ProcessLibs...  
+> hvigor Finished :cylanimateditem:default@MergeProfile... after 6 ms 
+> hvigor Finished :classifymenu:default@CreateHarBuildProfile... after 3 ms 
+> hvigor Finished :cylanimateditem_lottie:default@CreateHarBuildProfile... after 3 ms 
+> hvigor Finished :cylanimateditem_pag:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylbadge:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@DoNativeStrip...  
+> hvigor Finished :classifymenu:default@MergeProfile... after 2 ms 
+> hvigor Finished :cylanimateditem_lottie:default@MergeProfile... after 5 ms 
+> hvigor Finished :cylanimateditem_pag:default@MergeProfile... after 2 ms 
+> hvigor Finished :cylanimateditemrive:default@MergeProfile... after 2 ms 
+> hvigor Finished :cyltabbar:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@CreateHarBuildProfile... after 1 ms 
+> hvigor Finished :cylbadge:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylutils:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cyltabbar:default@MergeProfile... after 2 ms 
+> hvigor Finished :cylanimateditem_rive:default@MergeProfile... after 2 ms 
+> hvigor UP-TO-DATE :entry:default@CreateBuildProfile...  
+> hvigor UP-TO-DATE :entry:emulator@CreateBuildProfile...  
+> hvigor Finished :cylanimateditem:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylutils:default@ProcessLibs...  
+> hvigor Finished :entry:default@MergeProfile... after 11 ms 
+> hvigor Finished :entry:emulator@MergeProfile... after 6 ms 
+> hvigor Finished :cylanimateditem:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylutils:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :entry:default@MakePackInfo...  
+> hvigor Finished :entry:default@ProcessProfile... after 177 ms 
+> hvigor UP-TO-DATE :entry:emulator@MakePackInfo...  
+> hvigor Finished :entry:emulator@ProcessProfile... after 1 ms 
+> hvigor Finished :classifymenu:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylbadge:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@ProcessResource...  
+> hvigor UP-TO-DATE :entry:emulator@ProcessResource...  
+> hvigor Finished :classifymenu:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylbadge:default@ProcessLibs...  
+> hvigor Finished :entry:default@CompileResource... after 901 ms 
+> hvigor Finished :entry:emulator@CompileResource... after 683 ms 
+> hvigor Finished :cyltabbar:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylbadge:default@DoNativeStrip...  
+> hvigor Finished :entry:default@BuildJS... after 4 ms 
+> hvigor Finished :entry:emulator@BuildJS... after 1 ms 
+> hvigor Finished :cyltabbar:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem:default@BuildNativeWithNinja... after 2 ms 
+> hvigor Finished :entry:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :entry:emulator@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylanimateditem:default@ProcessLibs...  
+> hvigor Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :entry:emulator@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylanimateditem:default@DoNativeStrip...  
+> hvigor Finished :classifymenu:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :classifymenu:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@ProcessLibs...  
+> hvigor UP-TO-DATE :classifymenu:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@DoNativeStrip...  
+> hvigor Finished :cyltabbar:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :cyltabbar:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cyltabbar:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@DoNativeStrip...  
+> hvigor Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :entry:emulator@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@ProcessLibs...  
+> hvigor UP-TO-DATE :entry:emulator@ProcessLibs...  
+> hvigor UP-TO-DATE :entry:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :entry:emulator@DoNativeStrip...  
+> hvigor UP-TO-DATE :entry:default@CacheNativeLibs...  
+> hvigor UP-TO-DATE :entry:emulator@CacheNativeLibs...  
+> hvigor WARN: WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+
+WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylanimateditem/src/main/ets/CYLAnimatedItemView.ets:1382:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:166:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:178:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:215:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:215:10
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:224:24
+ 'getStateByUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:226:12
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:229:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:229:12
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:244:26
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:245:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:246:25
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:249:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/entryability/EntryAbility.ets:27:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/entryability/EntryAbility.ets:98:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1077:20
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/DemoTagList.ets:136:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:318:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:322:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:370:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:810:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:827:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:58:27
+ 'getParams' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:64:77
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:126:63
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:169:65
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:144:28
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:173:27
+ 'getParams' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:188:23
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:37:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:41:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:46:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:51:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:65:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:70:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:71:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:77:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:78:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:80:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:132:31
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:136:31
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:154:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:155:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:160:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:161:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:162:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:189:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:190:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:139:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:231:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:269:75
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:275:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:319:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:20:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:22:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:24:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/LiquidGlassDock.ets:73:35
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/ParityBatch3Content.ets:138:12
+ Function may throw exceptions. Special handling is required.
+
+WARN:  ArkTS:WARN Property 'sourceMapsPath' not found in '@ohos/rive'. 
+
+> hvigor Finished :entry:default@CompileArkTS... after 9 s 601 ms 
+> hvigor Finished :entry:default@GeneratePkgModuleJson... after 2 ms 
+> hvigor Finished :entry:default@ProcessCompiledResources... after 1 ms 
+> hvigor WARN: WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+
+WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylanimateditem/src/main/ets/CYLAnimatedItemView.ets:1382:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:166:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:178:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:215:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:215:10
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:224:24
+ 'getStateByUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:226:12
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:229:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:229:12
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:244:26
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:245:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:246:25
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:249:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/entryability/EntryAbility.ets:27:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/entryability/EntryAbility.ets:98:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1077:20
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/DemoTagList.ets:136:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:318:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:322:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:370:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:810:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Index.ets:827:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:58:27
+ 'getParams' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:64:77
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:126:63
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/ConfigurationDemo.ets:169:65
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:144:28
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:173:27
+ 'getParams' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigDemo.ets:188:23
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:37:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:41:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:46:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:51:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:65:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:70:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:71:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:77:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:78:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:80:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:132:31
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:136:31
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:154:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:155:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:160:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:161:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:162:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:189:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:190:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:139:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:231:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:269:75
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:275:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:319:21
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:20:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:22:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/Gallery.ets:24:7
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/pages/LiquidGlassDock.ets:73:35
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-base/entry/src/main/ets/demo/ParityBatch3Content.ets:138:12
+ Function may throw exceptions. Special handling is required.
+
+WARN:  ArkTS:WARN Property 'sourceMapsPath' not found in '@ohos/rive'. 
+
+> hvigor Finished :entry:emulator@CompileArkTS... after 9 s 642 ms 
+> hvigor Finished :entry:emulator@GeneratePkgModuleJson... after 2 ms 
+> hvigor Finished :entry:emulator@ProcessCompiledResources... after 1 ms 
+> hvigor Finished :entry:emulator@PackageHap... after 4 s 401 ms 
+> hvigor Finished :entry:emulator@PackingCheck... after 21 ms 
+> hvigor WARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <HOME>/cyl-hm-base/build-profile.json5.
+> hvigor Finished :entry:emulator@SignHap... after 2 ms 
+> hvigor Finished :entry:emulator@CollectDebugSymbol... after 1 ms 
+> hvigor Finished :entry:default@PackageHap... after 4 s 543 ms 
+> hvigor Finished :entry:default@PackingCheck... after 15 ms 
+> hvigor WARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <HOME>/cyl-hm-base/build-profile.json5.
+> hvigor Finished :entry:default@SignHap... after 1 ms 
+> hvigor Finished :entry:default@CollectDebugSymbol... after 1 ms 
+> hvigor Finished :entry:assembleHap... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 19 s 588 ms 

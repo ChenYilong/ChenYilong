@@ -1,0 +1,32 @@
+--- evidence/diffs/CYLTagListState.ets.orig	2026-12-20 21:55:31
++++ CrossPlatform/harmonyos-cyltabbar/cylclassifymenu/src/main/ets/components/CYLTagListState.ets	2026-12-20 22:02:58
+@@ -715,6 +715,7 @@
+   private expandedSections: Set<number> = new Set<number>();
+   private layoutWidth: number = 0;
+   private measuredWidth: number = -1;
++  private measuredWithoutWidth: boolean = false;
+   private viewportHeight: number = 0;
+   private tagDataSourceStorage?: CYLTagDataSource;
+   private configurationDataSourceStorage?: CYLMenuDataSource;
+@@ -3365,11 +3366,12 @@
+ 
+   private measureIfNeeded(): void {
+     const width = this.layoutWidth;
+-    if (width === this.measuredWidth) {
++    if (width === this.measuredWidth || (width <= 0 && this.measuredWithoutWidth)) {
+       return;
+     }
+     // A pass without a known width is not kept: the real width always measures again.
+     this.measuredWidth = width > 0 ? width : -1;
++    this.measuredWithoutWidth = width <= 0;
+     const available = this.contentWidth(width);
+     this.itemWidths = this.widths(available);
+     this.ownHeights = this.ownItemHeights(this.itemWidths);
+@@ -3383,6 +3385,7 @@
+    */
+   invalidateMeasurements(): void {
+     this.measuredWidth = -1;
++    this.measuredWithoutWidth = false;
+     this.reloadLayout();
+   }
+ 

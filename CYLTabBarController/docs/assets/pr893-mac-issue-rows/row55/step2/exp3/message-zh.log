@@ -1,0 +1,3 @@
+run=1 dur=29s keyEvents=0 rate=0/s freezeLines=0 newFaultlogs=0 uiResponsive=yes
+run=2 dur=29s keyEvents=0 rate=0/s freezeLines=0 newFaultlogs=0 uiResponsive=yes
+run=3 dur=28s keyEvents=0 rate=0/s freezeLines=0 newFaultlogs=0 uiResponsive=yes

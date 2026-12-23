@@ -1,0 +1,18 @@
+forward 7 taps, mismatches 0
+reverse 7 taps, mismatches 0
+shuffled 8 taps, mismatches 0
+forward2 8 taps, mismatches 0
+reverse2 8 taps, mismatches 0
+retap 3 taps, mismatches 0
+after rapid taps (['home'], True)
+drag home->photo (['home'], True)
+new faults []
+swipe home->photo (8 tabs LG) (['photo'], ['[351,2521][525,2706]'])
+swipe photo->shop (['shop'], ['[935,2521][1109,2706]'])
+liquid-8 dark [('video', True), ('shop', True), ('me', True), ('home', True), ('reading', True), ('message', True)] alive True
+liquid-8 arabic [('video', False), ('shop', False), ('me', False), ('home', False), ('reading', False), ('message', False)] alive True
+RTL tapped message tab center x 731 lens ['[497,2521][671,2706]']
+RTL tapped reading tab center x 147 lens ['[1081,2521][1256,2706]']
+RTL tapped video tab center x 1023 lens ['[205,2521][379,2706]']
+RTL tapped home tab center x 1169 lens ['[59,2521][233,2706]']
+RTL tapped me tab center x 585 lens ['[643,2521][817,2706]']

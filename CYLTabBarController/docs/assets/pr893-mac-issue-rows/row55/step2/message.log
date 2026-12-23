@@ -1,0 +1,10 @@
+run=1 dur=34s keyEvents=0 rate=0/s freezeLines=80 newFaultlogs=0 uiResponsive=no
+run=2 dur=37s keyEvents=0 rate=0/s freezeLines=23 newFaultlogs=0 uiResponsive=no
+run=3 dur=36s keyEvents=0 rate=0/s freezeLines=61 newFaultlogs=0 uiResponsive=no
+run=4 dur=36s keyEvents=0 rate=0/s freezeLines=0 newFaultlogs=0 uiResponsive=no
+run=5 dur=90s keyEvents=0 rate=0/s freezeLines=0 newFaultlogs=1 uiResponsive=no
+run=6 dur=46s keyEvents=0 rate=0/s freezeLines=103 newFaultlogs=0 uiResponsive=no
+run=7 dur=36s keyEvents=0 rate=0/s freezeLines=1 newFaultlogs=0 uiResponsive=yes
+run=8 dur=37s keyEvents=0 rate=0/s freezeLines=23 newFaultlogs=0 uiResponsive=no
+run=9 dur=43s keyEvents=0 rate=0/s freezeLines=62 newFaultlogs=0 uiResponsive=no
+run=10 dur=37s keyEvents=0 rate=0/s freezeLines=38 newFaultlogs=0 uiResponsive=no

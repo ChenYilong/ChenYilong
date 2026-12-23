@@ -1,0 +1,118 @@
+
+OHOS_REPORT_SUM: 5
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3818
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=13977
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping each tab puts the lens on that tab and on no other slot
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping each tab puts the lens on that tab and on no other slot
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3354
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: a drag ends with the lens on the tab under the finger
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stack=    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:101:24)
+OHOS_REPORT_STATUS: stream=Error in right to left: a drag ends with the lens on the tab under the finger, execute timeout 15000ms
+OHOS_REPORT_STATUS: test=right to left: a drag ends with the lens on the tab under the finger
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=15003
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping the selected tab again keeps the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:167:29)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in right to left: tapping the selected tab again keeps the lens on it, uitest-api dose not allow calling concurrently, current processing:Driver.swipe, incoming: Driver.create
+OHOS_REPORT_STATUS: test=right to left: tapping the selected tab again keeps the lens on it
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=8
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: suiteconsuming=36160
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 5, Failure: 0, Error: 2, Pass: 3, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=36160
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

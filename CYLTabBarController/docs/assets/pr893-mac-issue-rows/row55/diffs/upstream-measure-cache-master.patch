@@ -1,0 +1,179 @@
+From 74e84909badaabb962c85ba8c11dd6e61edab870 Mon Sep 17 00:00:00 2001
+From: <USER> <<EMAIL>>
+Date: Mon, 21 Dec 2026 03:44:18 +1300
+Subject: [PATCH] =?UTF-8?q?fix:=20=F0=9F=90=9B=20cache=20text=20measuring?=
+ =?UTF-8?q?=20when=20the=20width=20is=20not=20known=20yet?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+CYLTagListState.measureIfNeeded kept no result for a pass at layout width 0
+(measuredWidth was set to -1, which never equals the width 0), so each call of
+numberOfVisibleItems / canFoldSection / layoutSections measured every tag again
+before the view reported its width. The width cache of issue 9 answers each text
+from memory, but the loop itself (every item, every call) stays. One flag keeps
+the pass without a width until the next invalidate or until a width arrives.
+
+Test: harmony/entry/src/test/TagListMeasureCache.test.ets fails on dea86cbd
+(10080 measured widths against 1080) and passes with the fix; unit suite 354 run,
+0 failures.
+
+By  @<USER> <<EMAIL>>
+---
+ .../main/ets/components/CYLTagListState.ets   |  7 +-
+ harmony/entry/src/test/List.test.ets          |  2 +
+ .../src/test/TagListMeasureCache.test.ets     | 87 +++++++++++++++++++
+ 3 files changed, 94 insertions(+), 2 deletions(-)
+ create mode 100644 harmony/entry/src/test/TagListMeasureCache.test.ets
+
+diff --git a/harmony/classifymenu/src/main/ets/components/CYLTagListState.ets b/harmony/classifymenu/src/main/ets/components/CYLTagListState.ets
+index 171407f3..31c4bbf9 100644
+--- a/harmony/classifymenu/src/main/ets/components/CYLTagListState.ets
++++ b/harmony/classifymenu/src/main/ets/components/CYLTagListState.ets
+@@ -792,6 +792,7 @@ export class CYLTagListState implements CYLTagLongPressHost, CYLTagAnimationCont
+   private expandedSections: Set<number> = new Set<number>();
+   private layoutWidth: number = 0;
+   private measuredWidth: number = -1;
++  private measuredWithoutWidth: boolean = false;
+   private viewportHeight: number = 0;
+   private tagDataSourceStorage?: CYLTagDataSource;
+   private configurationDataSourceStorage?: CYLMenuDataSource;
+@@ -3657,11 +3658,12 @@ export class CYLTagListState implements CYLTagLongPressHost, CYLTagAnimationCont
+ 
+   private measureIfNeeded(): void {
+     const width = this.layoutWidth;
+-    if (width === this.measuredWidth) {
++    if (width === this.measuredWidth || (width <= 0 && this.measuredWithoutWidth)) {
+       return;
+     }
+-    // A pass without a known width is not kept: the real width always measures again.
++    // A pass without a known width is kept for that state only: the real width always measures again.
+     this.measuredWidth = width > 0 ? width : -1;
++    this.measuredWithoutWidth = width <= 0;
+     const available = this.contentWidth(width);
+     this.itemWidths = this.widths(available);
+     this.ownHeights = this.ownItemHeights(this.itemWidths);
+@@ -3676,6 +3678,7 @@ export class CYLTagListState implements CYLTagLongPressHost, CYLTagAnimationCont
+   invalidateMeasurements(): void {
+     CYLClearMeasuredTextWidths();
+     this.measuredWidth = -1;
++    this.measuredWithoutWidth = false;
+     this.reloadLayout();
+   }
+ 
+diff --git a/harmony/entry/src/test/List.test.ets b/harmony/entry/src/test/List.test.ets
+index c1730ba0..1634ccbf 100644
+--- a/harmony/entry/src/test/List.test.ets
++++ b/harmony/entry/src/test/List.test.ets
+@@ -25,6 +25,7 @@ import tagGlassIconCoverageTest from './TagGlassIconCoverage.test';
+ import tagListRowHeightTest from './TagListRowHeight.test';
+ import tagListBadgeTest from './TagListBadge.test';
+ import tagListBottomOverlayInsetTest from './TagListBottomOverlayInset.test';
++import tagListMeasureCacheTest from './TagListMeasureCache.test';
+ import tagAnimationContentModeTest from './TagAnimationContentMode.test';
+ import tagPlainCellTest from './TagPlainCell.test';
+ import tagFoldSizeCapTest from './TagFoldSizeCap.test';
+@@ -67,6 +68,7 @@ export default function testsuite() {
+   tagListRowHeightTest();
+   tagListBadgeTest();
+   tagListBottomOverlayInsetTest();
++  tagListMeasureCacheTest();
+   tagAnimationContentModeTest();
+   tagPlainCellTest();
+   tagFoldSizeCapTest();
+diff --git a/harmony/entry/src/test/TagListMeasureCache.test.ets b/harmony/entry/src/test/TagListMeasureCache.test.ets
+new file mode 100644
+index 00000000..34e51b8d
+--- /dev/null
++++ b/harmony/entry/src/test/TagListMeasureCache.test.ets
+@@ -0,0 +1,87 @@
++import { describe, it, expect, beforeEach, afterEach } from '@ohos/hypium';
++import { CYLConfiguration, CYLFont, CYLTagButtonMetrics, CYLTagListState, CYLTextMeasurer } from 'cyl-collection-view-classify-menu';
++
++/** Counts every measured text; one character is 10 vp wide. */
++let measured: number = 0;
++/** Counts every measured text size (wrapped text height). */
++let measuredHeights: number = 0;
++const COUNTING: CYLTextMeasurer = (text: string): number => {
++  measured++;
++  return Array.from(text).length * 10;
++};
++const COUNTING_HEIGHT = (text: string, font: CYLFont, width: number, maxLines?: number): number => {
++  measuredHeights++;
++  return 20;
++};
++
++function listWithTags(sections: number, itemsPerSection: number): CYLTagListState {
++  const sectionConfigurations: Object[] = [];
++  for (let s = 0; s < sections; s++) {
++    const items: Object[] = [];
++    for (let i = 0; i < itemsPerSection; i++) {
++      items.push(`Tag ${s}-${i}`);
++    }
++    const section: CYLConfiguration = {};
++    section['title'] = `Section ${s}`;
++    section['items'] = items;
++    sectionConfigurations.push(section);
++  }
++  const configuration: CYLConfiguration = {};
++  configuration['sections'] = sectionConfigurations;
++  const list = new CYLTagListState();
++  list.applyConfiguration(configuration);
++  return list;
++}
++
++/** Text measuring is cached also while the list's width is not known yet (before the view's first `onAreaChange`). */
++export default function tagListMeasureCacheTest() {
++  let saved: CYLTextMeasurer = COUNTING;
++  let savedHeight = CYLTagButtonMetrics.wrappedTextHeight;
++
++  describe('CYLTagListMeasureCache', () => {
++    beforeEach(() => {
++      saved = CYLTagButtonMetrics.textMeasurer;
++      CYLTagButtonMetrics.textMeasurer = COUNTING;
++      savedHeight = CYLTagButtonMetrics.wrappedTextHeight;
++      CYLTagButtonMetrics.wrappedTextHeight = COUNTING_HEIGHT;
++      measured = 0;
++      measuredHeights = 0;
++    });
++
++    afterEach(() => {
++      CYLTagButtonMetrics.textMeasurer = saved;
++      CYLTagButtonMetrics.wrappedTextHeight = savedHeight;
++    });
++
++    it('measuresTheTagsOnceWhileTheWidthIsNotKnown', 0, () => {
++      const list = listWithTags(4, 6);
++      list.layoutSections();
++      const afterFirstLayout = measured;
++      const heightsAfterFirstLayout = measuredHeights;
++      expect(afterFirstLayout > 0).assertTrue();
++      for (let pass = 0; pass < 5; pass++) {
++        list.layoutSections();
++        for (let section = 0; section < 4; section++) {
++          list.numberOfVisibleItems(section);
++          list.numberOfRows(section);
++        }
++      }
++      console.info(`CYLMEASURE widths ${measured} (first layout ${afterFirstLayout}), heights ${measuredHeights} (first layout ${heightsAfterFirstLayout})`);
++      expect(measured).assertEqual(afterFirstLayout);
++      expect(measuredHeights).assertEqual(heightsAfterFirstLayout);
++    });
++
++    it('measuresAgainWhenTheWidthBecomesKnownAndWhenInvalidated', 0, () => {
++      const list = listWithTags(2, 4);
++      list.layoutSections();
++      const unknownWidth = measured;
++      list.setLayoutWidth(320);
++      list.layoutSections();
++      expect(measured > unknownWidth).assertTrue();
++      const known = measured;
++      list.invalidateMeasurements();
++      list.layoutSections();
++      expect(measured > known).assertTrue();
++    });
++  });
++}
+-- 
+2.56.1
+

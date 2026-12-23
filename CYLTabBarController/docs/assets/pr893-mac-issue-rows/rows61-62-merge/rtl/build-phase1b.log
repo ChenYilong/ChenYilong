@@ -1,0 +1,9 @@
+> hvigor BUILD SUCCESSFUL in 21 s 667 ms 
+> hvigor BUILD SUCCESSFUL in 9 s 789 ms 
+> hvigor BUILD SUCCESSFUL in 6 s 292 ms 
+<HOME>/cyl-hm-rtl/entry/build/default/outputs/default/entry-default-unsigned.hap
+<HOME>/cyl-hm-rtl/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+<HOME>/cyl-hm-rtl/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 15 s 819 ms 
+<HOME>/cyl-hm-rtl/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+bash scripts/harmonyos-build.sh <HOME>/cyl-hm-rtl --ohos-test  66.83s user 16.64s system 113% cpu 1:13.56 total

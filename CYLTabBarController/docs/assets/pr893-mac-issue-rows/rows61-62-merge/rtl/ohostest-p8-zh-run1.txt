@@ -1,0 +1,2714 @@
+Warning! Command execution timed out! cmd : uitest start-daemon com.cyl.tabbar.harmony@14883@20020064@1, timeoutSec : 3
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads the device ABIs from deviceInfo
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads the device ABIs from deviceInfo
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=150
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=PAG and Rive need arm64-v8a, Lottie SVGA and GIF need no native library
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=PAG and Rive need arm64-v8a, Lottie SVGA and GIF need no native library
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=96
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=this device: PAG and Rive are supported on arm64-v8a, and on x86_64 with the debug engine kit
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=this device: PAG and Rive are supported on arm64-v8a, and on x86_64 with the debug engine kit
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the x86_64 debug engine kit only ever adds x86_64, and only to the engines it ships
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the x86_64 debug engine kit only ever adds x86_64, and only to the engines it ships
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=50
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a simulated x86_64 device: Rive does not play and says why; arm64 plays it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a simulated x86_64 device: Rive does not play and says why; arm64 plays it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=131
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an app engine with a native library follows the same rule
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an app engine with a native library follows the same rule
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=269
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLAnimatedItemFallback.test.ets:111:22)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: suiteconsuming=705
+
+
+OHOS_REPORT_SUM: 4
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=re-exports what moved out of cyltabbar
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=re-exports what moved out of cyltabbar
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default policy is the tab one: loops only while selected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default policy is the tab one: loops only while selected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=loop while playing schedules the next pass without a selection
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=loop while playing schedules the next pass without a selection
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=cylRegisterRiveEngine registers Rive and keeps its ABIs (the x86_64 debug kit included)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=cylRegisterRiveEngine registers Rive and keeps its ABIs (the x86_64 debug kit included)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: suiteconsuming=2
+
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "?"
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "?"
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "#", percent-decoded
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "#", percent-decoded
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads both when "?" and "#" are present
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads both when "?" and "#" are present
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=keeps an unencoded color value whole
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=keeps an unencoded color value whole
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a path without options is the file
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a path without options is the file
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=writes the options into the fragment, sorted and percent-encoded
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=writes the options into the fragment, sorted and percent-encoded
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=replaces a fragment the URL had; no options gives the file
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=replaces a fragment the URL had; no options gives the file
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: suiteconsuming=9
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=CYLTabBarDefaultHeight is 56 vp
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=CYLTabBarDefaultHeight is 56 vp
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the system tab bar on this device is CYLTabBarDefaultHeight tall
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLTabBarHeight.test.ets:22:20)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in the system tab bar on this device is CYLTabBarDefaultHeight tall, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=the system tab bar on this device is CYLTabBarDefaultHeight tall
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: suiteconsuming=0
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=DemoTeardown
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=counts the callbacks that ran and listeners hear them
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=counts the callbacks that ran and listeners hear them
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the status line follows the countdown
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the status line follows the countdown
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=16
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: suiteconsuming=16
+
+
+OHOS_REPORT_SUM: 8
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rim is the Android bright hairline, the same on every edge, in light and dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rim is the Android bright hairline, the same on every edge, in light and dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the sheen is bright at the top and clear in the middle, in both modes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the sheen is bright at the top and clear in the middle, in both modes
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the tab bar capsule reads the same rim and sheen as a tag, in light and dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the tab bar capsule reads the same rim and sheen as a tag, in light and dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint alphas are 0.10 light and 0.04 dark, the colours carry them
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint alphas are 0.10 light and 0.04 dark, the colours carry them
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=27
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint follows the mode: frosted 10 percent light, white 4 percent in dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=27
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint follows the mode: frosted 10 percent light, white 4 percent in dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=28
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the mode comes from AppStorage cyl_colorMode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=28
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the mode comes from AppStorage cyl_colorMode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=29
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with cyl_colorMode unset the system dark / light mode decides; an explicit key wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=29
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with cyl_colorMode unset the system dark / light mode decides; an explicit key wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=30
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the background effect is the Android/web glass values and only a drawn Liquid Glass gets it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=30
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the background effect is the Android/web glass values and only a drawn Liquid Glass gets it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: suiteconsuming=19
+
+
+OHOS_REPORT_SUM: 14
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=31
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the constants are the ClassifyMenu rule
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=31
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the constants are the ClassifyMenu rule
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=32
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dark text on the default dark glass becomes lighter and passes 4.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=32
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dark text on the default dark glass becomes lighter and passes 4.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=33
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark icon reaches 3:1 with its hue kept and alpha kept
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=33
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark icon reaches 3:1 with its hue kept and alpha kept
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=14
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=34
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=black is lifted to a gray and never above white
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=34
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=black is lifted to a gray and never above white
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=35
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light colour, white and a passing colour are returned unchanged
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=35
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light colour, white and a passing colour are returned unchanged
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=36
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit glass tint raises the reference and the colour still passes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=36
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit glass tint raises the reference and the colour still passes
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=37
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=unset, a resource and a Color constant style input are returned as they are
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=37
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=unset, a resource and a Color constant style input are returned as they are
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=38
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a number colour stays a number and is lightened
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=38
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a number colour stays a number and is lightened
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=39
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the pure function gives the same output for the same input
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=39
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the pure function gives the same output for the same input
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=40
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass lifts dark text and an icon on the drawn dark glass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=40
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass lifts dark text and an icon on the drawn dark glass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=41
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone in light mode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=41
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone in light mode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=42
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone on the flat style even in dark mode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=42
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone on the flat style even in dark mode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=43
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass picks 3 for an icon and 4.5 for a text
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=43
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass picks 3 for an icon and 4.5 for a text
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=44
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass returns a resource, an unset and a Color constant colour as they are
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=44
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass returns a resource, an unset and a Color constant colour as they are
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: suiteconsuming=34
+
+
+OHOS_REPORT_SUM: 14
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=45
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rendered reference is max(model, floor) and the model is unchanged
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=45
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rendered reference is max(model, floor) and the model is unchanged
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=46
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit #3C3C43 title on drawn dark glass reaches 4.5 against the rendered glass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=46
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit #3C3C43 title on drawn dark glass reaches 4.5 against the rendered glass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=47
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlassState follows the drawn glass and the mode only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=47
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlassState follows the drawn glass and the mode only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=48
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=own beats subclass-explicit beats stack beats subclass built-in beats the component built-in (flat: nothing adapted)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=48
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=own beats subclass-explicit beats stack beats subclass built-in beats the component built-in (flat: nothing adapted)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=49
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=every level is adapted on drawn dark glass: title 4.5, icon 3
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=49
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=every level is adapted on drawn dark glass: title 4.5, icon 3
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=18
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=50
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a missing selected subclass value falls back to the normal one, the disabled one does not
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=50
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a missing selected subclass value falls back to the normal one, the disabled one does not
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=218
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=51
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass built-in level has a selected value that falls back to the normal one, and is not used while disabled
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=51
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass built-in level has a selected value that falls back to the normal one, and is not used while disabled
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=52
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look is not adapted on drawn dark glass, an explicit disabled colour is
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=52
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look is not adapted on drawn dark glass, an explicit disabled colour is
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=53
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=component built-in colours: normal white keeps its resource, selected blue is adapted on drawn dark glass only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=53
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=component built-in colours: normal white keeps its resource, selected blue is adapted on drawn dark glass only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=54
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dynamic colour (a resource) is never adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=54
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dynamic colour (a resource) is never adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=55
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isSet treats undefined and blank text as not set
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=55
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isSet treats undefined and blank text as not set
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=56
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resolvedContentHorizontalInset and isAnimationEngineAvailable forward to what exists
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=56
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resolvedContentHorizontalInset and isAnimationEngineAvailable forward to what exists
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=57
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a selected item rests on the last frame with showsLastFrameWhenSelected, and a restart still plays
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=57
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a selected item rests on the last frame with showsLastFrameWhenSelected, and a restart still plays
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=58
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=without the option a selected item plays, and turning the option on or off while selected follows
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=58
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=without the option a selected item plays, and turning the option on or off while selected follows
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: suiteconsuming=241
+
+
+OHOS_REPORT_SUM: 8
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=59
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normalizes the mode: case-insensitive, unknown is automatic
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=59
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normalizes the mode: case-insensitive, unknown is automatic
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=60
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template without icon colors: the selected icon is the selected tint, the unselected one the unselected tint
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=60
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template without icon colors: the selected icon is the selected tint, the unselected one the unselected tint
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=61
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template with an explicit icon color: the explicit color wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=61
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template with an explicit icon color: the explicit color wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=62
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=original: never tinted, even with an explicit icon color
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=62
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=original: never tinted, even with an explicit icon color
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=63
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=automatic (and unset): tinted only by an explicit icon color
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=63
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=automatic (and unset): tinted only by an explicit icon color
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=64
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=FlatDesign unselected (D2): an unset mode without an icon color takes the unselected tint; original and an explicit color still win
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=64
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=FlatDesign unselected (D2): an unset mode without an icon color takes the unselected tint; original and an explicit color still win
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=65
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=classic bar background (D3): unset follows the color mode, a set color is kept
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=65
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=classic bar background (D3): unset follows the color mode, a set color is kept
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=66
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=fill color: the tint for a tinted icon (SVG fill art), none for an untinted one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=66
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=fill color: the tint for a tinted icon (SVG fill art), none for an untinted one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=27
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: suiteconsuming=33
+
+
+OHOS_REPORT_SUM: 11
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=67
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the flat reference is the fill over black; clear and resource fills have none
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=67
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the flat reference is the fill over black; clear and resource fills have none
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=68
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark title on the dark flat fill reaches 4.5 in dark mode only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=68
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark title on the dark flat fill reaches 4.5 in dark mode only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=69
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=flat without a fill is not adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=69
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=flat without a fill is not adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=70
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a half-alpha white fill caps at white; a half-alpha dark fill reaches 4.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=70
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a half-alpha white fill caps at white; a half-alpha dark fill reaches 4.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=71
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light fill never turns a mid-grey title white
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=71
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light fill never turns a mid-grey title white
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=72
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an icon is lifted to 3
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=72
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an icon is lifted to 3
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=73
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look of a built-in is not adapted on a flat fill
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=73
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look of a built-in is not adapted on a flat fill
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=74
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a host role: explicit > subclass built-in > component built-in, adapted by its kind; the disabled built-in is not adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=74
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a host role: explicit > subclass built-in > component built-in, adapted by its kind; the disabled built-in is not adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=75
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass disabled built-in replaces the component disabled colour of the item title
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=75
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass disabled built-in replaces the component disabled colour of the item title
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=76
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a lifted colour meets the floor after rounding to bytes (no slack)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=76
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a lifted colour meets the floor after rounding to bytes (no slack)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=17
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=77
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=glass keeps the glass reference (the flat fill is ignored)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=77
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=glass keeps the glass reference (the flat fill is ignored)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: suiteconsuming=32
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=78
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge sits on the title top right corner
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=78
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLAnimatedItemBadgeAnchor.test.ets:45:29)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in with no icon the badge sits on the title top right corner, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=with no icon the badge sits on the title top right corner
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=79
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge is drawn on the trailing half of the title
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=79
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLAnimatedItemBadgeAnchor.test.ets:68:29)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in with no icon the badge is drawn on the trailing half of the title, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=with no icon the badge is drawn on the trailing half of the title
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: suiteconsuming=1
+
+
+OHOS_REPORT_SUM: 1
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: current=80
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the badge moves when the anchor width changes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: current=80
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLBadgeAnchorWidth.test.ets:35:20)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in the badge moves when the anchor width changes, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=the badge moves when the anchor width changes
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: suiteconsuming=0
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=81
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a title-only plus button draws its badge on the title top right corner
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=81
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLPlusButtonTitleBadgeAnchor.test.ets:43:29)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a title-only plus button draws its badge on the title top right corner, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=a title-only plus button draws its badge on the title top right corner
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=82
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tab title too long for its slot stays on one line
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=82
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLPlusButtonTitleBadgeAnchor.test.ets:81:29)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a tab title too long for its slot stays on one line, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=a tab title too long for its slot stays on one line
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: suiteconsuming=0
+
+
+OHOS_REPORT_SUM: 3
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=83
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the skin value wins, in any case of letters
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=83
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the skin value wins, in any case of letters
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=84
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a separate dark theme skin without a value is dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=84
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a separate dark theme skin without a value is dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=85
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=one skin for both modes is not dark by that alone
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=85
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=one skin for both modes is not dark by that alone
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: suiteconsuming=4
+
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=86
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=86
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:152:20)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in slots stay equal for short titles and follow a long one, with the lens on it, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=87
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=87
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at anonymous entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:177:20)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in taps and a drag land on the widened slots, and the app keeps answering, Cannot read property delayMs of null
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=88
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping each tab puts the lens on that tab and on no other slot
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=88
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at AssertException @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)
+    at cylRtlStart entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:67:95)
+OHOS_REPORT_STATUS: stream=Error in right to left: tapping each tab puts the lens on that tab and on no other slot, expect true, actualValue is false
+OHOS_REPORT_STATUS: test=right to left: tapping each tab puts the lens on that tab and on no other slot
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=218
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=89
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: a drag from tab 0 ends with the lens on tab 2 under the finger
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=89
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at AssertException @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)
+    at cylRtlStart entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:67:95)
+OHOS_REPORT_STATUS: stream=Error in right to left: a drag from tab 0 ends with the lens on tab 2 under the finger, expect true, actualValue is false
+OHOS_REPORT_STATUS: test=right to left: a drag from tab 0 ends with the lens on tab 2 under the finger
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=70
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=90
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: a drag from tab 3 ends with the lens on tab 1 under the finger
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=90
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at AssertException @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)
+    at cylRtlStart entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:67:95)
+OHOS_REPORT_STATUS: stream=Error in right to left: a drag from tab 3 ends with the lens on tab 1 under the finger, expect true, actualValue is false
+OHOS_REPORT_STATUS: test=right to left: a drag from tab 3 ends with the lens on tab 1 under the finger
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=82
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=91
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping the selected tab again keeps the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=91
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at AssertException @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)
+    at cylRtlStart entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:67:95)
+OHOS_REPORT_STATUS: stream=Error in right to left: tapping the selected tab again keeps the lens on it, expect true, actualValue is false
+OHOS_REPORT_STATUS: test=right to left: tapping the selected tab again keeps the lens on it
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=92
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: afterwards the language and the layout are left to right, and a Leading item sits at the left edge
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=92
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at AssertException @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:72:9)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:1107:37)
+    at anonymous entry (entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:269:55)
+OHOS_REPORT_STATUS: stream=Error in right to left: afterwards the language and the layout are left to right, and a Leading item sits at the left edge, expect zh-Hans-CN equals zh-Hans
+OHOS_REPORT_STATUS: test=right to left: afterwards the language and the layout are left to right, and a Leading item sits at the left edge
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: suiteconsuming=381
+
+
+OHOS_REPORT_SUM: 6
+OHOS_REPORT_STATUS: class=ParityBatch2
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=93
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a controller that is not attached reads idle, not ready, not failed
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=93
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a controller that is not attached reads idle, not ready, not failed
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=94
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationReady is true once the Lottie file is loaded, and that item is not failed
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=94
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch2.test.ets:26:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in animationReady is true once the Lottie file is loaded, and that item is not failed, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=animationReady is true once the Lottie file is loaded, and that item is not failed
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=95
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationFailed is true for a file that does not exist, and that item is not ready
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=95
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch2.test.ets:35:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in animationFailed is true for a file that does not exist, and that item is not ready, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=animationFailed is true for a file that does not exist, and that item is not ready
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=96
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() raises animationRestartCount by exactly one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=96
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch2.test.ets:44:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in restartAnimation() raises animationRestartCount by exactly one, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=restartAnimation() raises animationRestartCount by exactly one
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=97
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=97
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch2.test.ets:56:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=98
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resetCountdown() reads idle again after a countdown was running
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=98
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch2.test.ets:79:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in resetCountdown() reads idle again after a countdown was running, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=resetCountdown() reads idle again after a countdown was running
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: suiteconsuming=1
+
+
+OHOS_REPORT_SUM: 10
+OHOS_REPORT_STATUS: class=ParityBatch3
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=99
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=99
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:89:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in alignment Leading puts the title against the leading edge, Center does not, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=100
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=100
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:107:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=101
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=101
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:123:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in the four insets together: the gaps to the left and right, top and bottom differ by the inset difference, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=102
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=102
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:139:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=103
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=103
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:177:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=104
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=104
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:207:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=105
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=105
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:242:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in iconHidden keeps the size of the item and hides the icon, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=106
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=106
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylMeasured entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:55:24)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:262:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=107
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=107
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:279:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=108
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=108
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:304:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in dragMovesView false (control): the drag is reported but the title does not move, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: suiteconsuming=1
+
+
+OHOS_REPORT_SUM: 5
+OHOS_REPORT_STATUS: class=ParityBatch4
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=109
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=109
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:64:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a drag with no veto begins, moves and ends with cancelled false, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=110
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=110
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:77:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=111
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=111
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:90:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=112
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=112
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:100:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=62
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=113
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the item is back where it was afterwards, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=113
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:118:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the item is back where it was afterwards, while a swipe of an enabled item without a veto on the same page does start one, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the item is back where it was afterwards, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: suiteconsuming=62
+
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=ParityBatch5
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=114
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=114
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:101:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in both items play and their engine players report a progress between 0 and 1, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=115
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=115
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:126:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in stopAnimation() stops the item on the resting progress 0.5, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=116
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=116
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:140:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in stopAnimation() stops an item without a resting progress on 0, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=117
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=117
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:154:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in showAnimationLastFrame() shows progress 1 without playing, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=118
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=118
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:166:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in restartAnimation() plays again after a hold of its own: the progress moves between two reads, Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=119
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=119
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:187:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden), Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=120
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=120
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=120
+OHOS_REPORT_STATUS: stack=    at cylOpenScreen entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:30)
+    at cylOpenBatch5 entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:7:16)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:198:28)
+    at anonymous @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:111:19)
+    at getFuncWithArgsOne @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:97:12)
+    at processedFunc @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:164:24)
+    at asyncRun @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:989:24)
+    at asyncRunSpecs @ohos/hypium (oh_modules/.ohpm/@ohos+hypium@1.0.21/oh_modules/@ohos/hypium/src/main/service.js:697:32)
+OHOS_REPORT_STATUS: stream=Error in stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden), Cannot read property findComponent of null
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: -1
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: suiteconsuming=1
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 120, Failure: 5, Error: 36, Pass: 79, Ignore: 0
+OHOS_REPORT_CODE: -1
+OHOS_REPORT_STATUS: taskconsuming=1542
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

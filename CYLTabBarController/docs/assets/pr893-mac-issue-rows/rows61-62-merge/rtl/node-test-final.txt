@@ -1,0 +1,9 @@
+✔ CYLAnimatedItemView.ets: icons are not tinted with Image.fillColor (11.616042ms)
+ℹ tests 84
+ℹ suites 0
+ℹ pass 84
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 380.41275

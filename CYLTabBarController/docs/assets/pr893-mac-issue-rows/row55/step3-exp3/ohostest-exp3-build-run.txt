@@ -1,0 +1,13 @@
+> hvigor BUILD SUCCESSFUL in 1 min 12 s 13 ms 
+> hvigor BUILD SUCCESSFUL in 29 s 251 ms 
+> hvigor BUILD SUCCESSFUL in 27 s 584 ms 
+<HOME>/cyl-hm/entry/build/default/outputs/default/entry-default-unsigned.hap
+<HOME>/cyl-hm/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+<HOME>/cyl-hm/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 2 min 6 s 515 ms 
+<HOME>/cyl-hm/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+[Info]App install path:<HOME>/cyl-hm/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+[Info]App install path:<HOME>/cyl-hm/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+FINISHED

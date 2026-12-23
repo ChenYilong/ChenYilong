@@ -1,0 +1,64 @@
+(node:31682) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ 3 slots, plus in the middle: left to right keeps the slots where they were (5.990166ms)
+✔ 3 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.227625ms)
+✔ 3 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.074666ms)
+✔ 3 slots, plus in the middle: mirroring twice gives the start back (0.070834ms)
+✔ 3 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.177833ms)
+✔ 3 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.376583ms)
+✔ 5 slots, plus in the middle: left to right keeps the slots where they were (0.063625ms)
+✔ 5 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.169083ms)
+✔ 5 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.112333ms)
+✔ 5 slots, plus in the middle: mirroring twice gives the start back (0.109709ms)
+✔ 5 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.083041ms)
+✔ 5 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.534958ms)
+✔ 8 slots, uneven, plus in the middle: left to right keeps the slots where they were (0.076083ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.067167ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.04725ms)
+✔ 8 slots, uneven, plus in the middle: mirroring twice gives the start back (0.038333ms)
+✔ 8 slots, uneven, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.099542ms)
+✔ 8 slots, uneven, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.615ms)
+✔ 3 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.181875ms)
+✔ 3 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.085792ms)
+✔ 5 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.054625ms)
+✔ 5 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.04475ms)
+✔ 8 slots, uneven, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.066833ms)
+✔ 8 slots, uneven, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.073042ms)
+✖ the Liquid Glass container pads its leading edge, not the physical left (2.564417ms)
+(node:31682) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLGlassLensGeometry.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <REPO>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1834.993667
+
+✖ failing tests:
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:126:1
+✖ the Liquid Glass container pads its leading edge, not the physical left (2.564417ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /start: LengthMetrics\.vp\(/. Input:
+  
+  'p（含手势条）；缩小后球距起始边 22 vp。\n' +
+    '        .padding(this.tabBarStyleType === CYLTabBarStyleType.LiquidGlass ? {\n' +
+    '          left: this.glassCollapsed ? CYLLiquidGlassTokens.COLLAPSED_EDGE_MARGIN : CYLLiquidGlassTokens.BAR_SIDE_MARGIN'
+  
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:131:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'p（含手势条）；缩小后球距起始边 22 vp。\n        .padding(this.tabBarStyleType === CYLTabBarStyleType.LiquidGlass ? {\n          left: this.glassCollapsed ? CYLLiquidGlassTokens.COLLAPSED_EDGE_MARGIN : CYLLiquidGlassTokens.BAR_SIDE_MARGIN',
+    expected: /start: LengthMetrics\.vp\(/,
+    operator: 'match',
+    diff: 'simple'
+  }

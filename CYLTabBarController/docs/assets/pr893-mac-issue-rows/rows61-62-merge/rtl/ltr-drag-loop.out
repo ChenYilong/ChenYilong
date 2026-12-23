@@ -1,0 +1,23 @@
+SUMMARY ltr-drag-base-1: OK
+SUMMARY ltr-drag-fix-1: OK
+SUMMARY ltr-drag-base-2: OK
+SUMMARY ltr-drag-fix-2: OK
+SUMMARY ltr-drag-base-3: OK
+SUMMARY ltr-drag-fix-3: OK
+SUMMARY ltr-drag-base-4: OK
+SUMMARY ltr-drag-fix-4: OK
+SUMMARY ltr-drag-base-5: OK
+SUMMARY ltr-drag-fix-5: OK
+SUMMARY ltr-drag-base-6: OK
+SUMMARY ltr-drag-fix-6: OK
+SUMMARY ltr-drag-base-7: OK
+SUMMARY ltr-drag-fix-7: OK
+Traceback (most recent call last):
+IndexError: list index out of range
+Traceback (most recent call last):
+IndexError: list index out of range
+SUMMARY ltr-drag-base-9: OK
+SUMMARY ltr-drag-fix-9: OK
+SUMMARY ltr-drag-base-10: OK
+SUMMARY ltr-drag-fix-10: OK
+ALLDONE

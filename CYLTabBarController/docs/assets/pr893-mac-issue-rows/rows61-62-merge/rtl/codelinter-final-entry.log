@@ -1,0 +1,69 @@
+[2026-12-21T02:20:45.681] [INFO] [32167] - targets: undefined
+
+[2026-12-21T02:20:45.688] [INFO] [32167] - The configuration file <HOME>/cyl-hm-rtl/code-linter.json5 in the project is in use.
+
+[2026-12-21T02:20:45.694] [INFO] [32167] - start parse
+
+[2026-12-21T02:20:45.699] [INFO] [32167] - Hvigor output path not exists
+
+[2026-12-21T02:20:45.703] [INFO] [32167] - entry - <HOME>/cyl-hm-rtl/entry/src/main/resources,<HOME>/cyl-hm-rtl/entry/src/shared/resources
+
+[2026-12-21T02:20:45.705] [INFO] [32167] - cyltabbar - <HOME>/cyl-hm-rtl/cyltabbar/src/main/resources
+
+[2026-12-21T02:20:45.709] [INFO] [32167] - classifymenu - <HOME>/cyl-hm-rtl/cylclassifymenu/src/main/resources
+
+[2026-12-21T02:20:45.712] [INFO] [32167] - cylutils - <HOME>/cyl-hm-rtl/cylutils/src/main/resources
+
+[2026-12-21T02:20:45.714] [INFO] [32167] - cylbadge - <HOME>/cyl-hm-rtl/cylbadge/src/main/resources
+
+[2026-12-21T02:20:45.716] [INFO] [32167] - cylanimateditem - <HOME>/cyl-hm-rtl/cylanimateditem/src/main/resources
+
+[2026-12-21T02:20:45.719] [INFO] [32167] - cylanimateditem_lottie - <HOME>/cyl-hm-rtl/cylanimateditem_lottie/src/main/resources
+
+[2026-12-21T02:20:45.721] [INFO] [32167] - cylanimateditem_pag - <HOME>/cyl-hm-rtl/cylanimateditem_pag/src/main/resources
+
+[2026-12-21T02:20:45.724] [INFO] [32167] - cylanimateditem_rive - <HOME>/cyl-hm-rtl/cylanimateditem_rive/src/main/resources
+
+[2026-12-21T02:20:45.730] [INFO] [32167] - cylanimateditemrive - <HOME>/cyl-hm-rtl/cylanimateditemrive/src/main/resources
+
+[2026-12-21T02:20:45.734] [INFO] [32167] - cyldeallocblockexecutor - <HOME>/cyl-hm-rtl/cyldeallocblockexecutor/src/main/resources
+
+[2026-12-21T02:20:46.050] [INFO] [32167] - specified product name is: undefined.
+
+[2026-12-21T02:20:46.052] [INFO] [32167] - Get the default product.
+
+[2026-12-21T02:20:46.054] [INFO] [32167] - Currently active product: default
+
+[2026-12-21T02:20:46.057] [INFO] [32167] - currentTarget of entry is default,emulator
+
+[2026-12-21T02:20:46.059] [INFO] [32167] - product projectType HarmonyOS
+
+[2026-12-21T02:20:46.061] [INFO] [32167] - projectType HarmonyOS
+
+[2026-12-21T02:20:46.066] [INFO] [32167] - current compileSdkVersion is: {"numberVersion":{"major":21,"minor":0,"patch":0,"value":"21"}}
+
+[2026-12-21T02:20:46.075] [ERROR] [32167] - The HarmonyOS SDK is not found
+
+[2026-12-21T02:20:46.082] [WARN] [32167] - Project validate failed: Sdk path parse error
+
+[2026-12-21T02:20:46.084] [ERROR] [32167] - Some error occurred during linting. This may cause incomplete report results.
+
+[2026-12-21T02:20:46.092] [INFO] [32167] - eslintAgent no check file.
+
+[2026-12-21T02:20:46.105] [INFO] [32167] - eslintAgent uncheck!
+
+[2026-12-21T02:20:46.107] [INFO] [32167] - arkPerfCheck no check file.
+
+[2026-12-21T02:20:46.110] [INFO] [32167] - arkPerfCheck uncheck!
+
+[2026-12-21T02:20:46.114] [INFO] [32167] - execute performanceAgent
+
+[2026-12-21T02:20:52.806] [INFO] [32167] - collect finish, agent detail count:
+        eslintAgent detailCount is 0
+        performanceAgent detailCount is 1
+        arkPerfCheck detailCount is 0
+
+[2026-12-21T02:20:52.808] [INFO] [32167] - start to report
+
+[2026-12-21T02:20:52.843] [INFO] [32167] - report finish
+

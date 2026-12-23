@@ -1,0 +1,54 @@
+{"content":"The configuration file <HOME>/cyl-hm-rtl/code-linter.json5 in the project is in use.","messageType":-3}
+{"content":"init checkFile","messageType":1,"indicator":0.025}
+{"content":"init finish","messageType":1,"indicator":0.05}
+{"content":"Currently active product: default","messageType":-3}
+{"content":"The HarmonyOS SDK is not found","messageType":-1}
+{"content":"Some error occurred during linting. This may cause incomplete report results.","messageType":0}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLBadgeSamples.ets","messageType":1,"indicator":0.08913043478260871}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLColor.ets","messageType":1,"indicator":0.1282608695652174}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLConstants.ets","messageType":1,"indicator":0.1673913043478261}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLFlatDesignTabBar.ets","messageType":1,"indicator":0.2065217391304348}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLiquidGlass.ets","messageType":1,"indicator":0.2456521739130435}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets","messageType":1,"indicator":0.2847826086956522}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalizationTable.ets","messageType":1,"indicator":0.3239130434782609}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLottieIcon.ets","messageType":1,"indicator":0.3630434782608696}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLPlusButton.ets","messageType":1,"indicator":0.40217391304347827}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLRiveTabBarItemAnimator.ets","messageType":1,"indicator":0.44130434782608696}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarConfiguration.ets","messageType":1,"indicator":0.48043478260869565}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarConfigurationParser.ets","messageType":1,"indicator":0.5195652173913043}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets","messageType":1,"indicator":0.558695652173913}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarItem.ets","messageType":1,"indicator":0.5978260869565218}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets","messageType":1,"indicator":0.6369565217391305}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarPageRegistry.ets","messageType":1,"indicator":0.6760869565217392}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabButtonAnimation.ets","messageType":1,"indicator":0.7152173913043478}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabSlotWidths.ets","messageType":1,"indicator":0.7543478260869566}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeColor.ets","messageType":1,"indicator":0.7934782608695653}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeManager.ets","messageType":1,"indicator":0.832608695652174}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGAMovie.ets","messageType":1,"indicator":0.8717391304347826}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGARenderer.ets","messageType":1,"indicator":0.9108695652173914}
+{"content":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGAView.ets","messageType":1,"indicator":0.9500000000000001}
+{"content":"start to report results","messageType":1,"indicator":0.9750000000000001}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLBadgeSamples.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLColor.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLConstants.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLFlatDesignTabBar.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLiquidGlass.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalizationTable.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLottieIcon.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLPlusButton.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLRiveTabBarItemAnimator.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGAMovie.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGARenderer.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/svga/CYLSVGAView.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarConfiguration.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarConfigurationParser.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarItem.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarPageRegistry.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabButtonAnimation.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabSlotWidths.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeColor.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeManager.ets"}
+{"content":"report finish","messageType":1,"indicator":1}

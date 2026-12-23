@@ -1,0 +1,17 @@
+tap8-reading: OK lens [1081, 2521, 1256, 2706] centerx 1168 inside ['cyl-tab-reading'] selected ['cyl-tab-reading'] want cyl-tab-reading
+drag-A-to-C: OK lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-photo'] selected ['cyl-tab-photo'] want cyl-tab-photo
+drag-B-to-F: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+retap-F: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+retap-F-again: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+SUMMARY base-zh: 12/12 checks on the right tab
+, 2706] centerx 438 inside ['cyl-tab-photo'] selected ['cyl-tab-photo'] want cyl-tab-photo
+tap4-message: OK lens [497, 2521, 671, 2706] centerx 584 inside ['cyl-tab-message'] selected ['cyl-tab-message'] want cyl-tab-message
+tap5-me: OK lens [643, 2521, 817, 2706] centerx 730 inside ['cyl-tab-me'] selected ['cyl-tab-me'] want cyl-tab-me
+tap6-favor: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+tap7-shop: OK lens [935, 2521, 1109, 2706] centerx 1022 inside ['cyl-tab-shop'] selected ['cyl-tab-shop'] want cyl-tab-shop
+tap8-reading: OK lens [1081, 2521, 1256, 2706] centerx 1168 inside ['cyl-tab-reading'] selected ['cyl-tab-reading'] want cyl-tab-reading
+drag-A-to-C: OK lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-photo'] selected ['cyl-tab-photo'] want cyl-tab-photo
+drag-B-to-F: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+retap-F: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+retap-F-again: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+SUMMARY base-zh: 12/12 checks on the right tab

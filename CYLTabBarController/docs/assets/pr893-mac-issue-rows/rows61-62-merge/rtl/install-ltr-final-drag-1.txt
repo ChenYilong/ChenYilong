@@ -1,0 +1,2 @@
+c372ec1421b778d438404fdf1e94d04619fcc4c25ca2ed95b36bacb9500837e4  <HOME>/cyl-hm-rtl/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+[Info]App install path:<HOME>/cyl-hm-rtl/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap msg:install bundle successfully. 

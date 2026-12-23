@@ -1,0 +1,332 @@
+> hvigor UP-TO-DATE :entry:ohosTest@PreBuild...  
+> hvigor UP-TO-DATE :cyltabbar:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem:default@PreBuild...  
+> hvigor UP-TO-DATE :cylbadge:default@PreBuild...  
+> hvigor UP-TO-DATE :cylutils:default@PreBuild...  
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@PreBuild...  
+> hvigor UP-TO-DATE :classifymenu:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@PreBuild...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@PreBuild...  
+> hvigor Finished :entry:ohosTest@CreateModuleInfo... after 1 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@GenerateMetadata...  
+> hvigor Finished :entry:ohosTest@PreCheckSyscap... after 1 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@GeneratePkgContextInfo...  
+> hvigor Finished :entry:ohosTest@ProcessIntegratedHsp... after 1 ms 
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@CreateHarBuildProfile...  
+> hvigor Finished :cyldeallocblockexecutor:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@MergeProfile... after 10 ms 
+> hvigor Finished :entry:ohosTest@SyscapTransform... after 12 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@ProcessRouterMap...  
+> hvigor UP-TO-DATE :entry:ohosTest@ProcessShareConfig...  
+> hvigor Finished :entry:ohosTest@ProcessStartupConfig... after 5 ms 
+> hvigor UP-TO-DATE :cylutils:default@CreateHarBuildProfile...  
+> hvigor Finished :cyldeallocblockexecutor:default@BuildNativeWithCmake... after 2 ms 
+> hvigor Finished :cylutils:default@MergeProfile... after 3 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@GenerateLoaderJson...  
+> hvigor UP-TO-DATE :cylbadge:default@CreateHarBuildProfile...  
+> hvigor Finished :cylutils:default@ConfigureCmake... after 2 ms 
+> hvigor Finished :cyldeallocblockexecutor:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylbadge:default@MergeProfile... after 8 ms 
+> hvigor UP-TO-DATE :cylanimateditem:default@CreateHarBuildProfile...  
+> hvigor Finished :cylutils:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@ProcessLibs...  
+> hvigor Finished :cylanimateditem:default@MergeProfile... after 5 ms 
+> hvigor UP-TO-DATE :classifymenu:default@CreateHarBuildProfile...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@CreateHarBuildProfile...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@CreateHarBuildProfile...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@CreateHarBuildProfile...  
+> hvigor Finished :cylbadge:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cyldeallocblockexecutor:default@DoNativeStrip...  
+> hvigor Finished :classifymenu:default@MergeProfile... after 10 ms 
+> hvigor Finished :cylanimateditem_lottie:default@MergeProfile... after 2 ms 
+> hvigor Finished :cylanimateditem_pag:default@MergeProfile... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@MergeProfile... after 9 ms 
+> hvigor UP-TO-DATE :cyltabbar:default@CreateHarBuildProfile...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@CreateHarBuildProfile...  
+> hvigor Finished :cylbadge:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylutils:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cyltabbar:default@MergeProfile... after 9 ms 
+> hvigor Finished :cylanimateditem_rive:default@MergeProfile... after 9 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@CreateBuildProfile...  
+> hvigor Finished :cylanimateditem:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylutils:default@ProcessLibs...  
+> hvigor Finished :entry:ohosTest@MergeProfile... after 12 ms 
+> hvigor Finished :cylanimateditem:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylutils:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :entry:ohosTest@MakePackInfo...  
+> hvigor Finished :entry:ohosTest@ProcessProfile... after 451 ms 
+> hvigor Finished :classifymenu:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylbadge:default@BuildNativeWithNinja... after 2 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@ProcessResource...  
+> hvigor Finished :classifymenu:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylbadge:default@ProcessLibs...  
+> hvigor Finished :entry:ohosTest@CompileResource... after 1 s 733 ms 
+> hvigor Finished :cyltabbar:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylbadge:default@DoNativeStrip...  
+> hvigor Finished :entry:ohosTest@OhosTestBuildJS... after 1 ms 
+> hvigor Finished :cyltabbar:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :cylanimateditem:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :entry:ohosTest@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylanimateditem:default@ProcessLibs...  
+> hvigor Finished :entry:ohosTest@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :cylanimateditem:default@DoNativeStrip...  
+> hvigor Finished :classifymenu:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_lottie:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_pag:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditemrive:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :classifymenu:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@ProcessLibs...  
+> hvigor UP-TO-DATE :classifymenu:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_lottie:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_pag:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditemrive:default@DoNativeStrip...  
+> hvigor Finished :cyltabbar:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :cylanimateditem_rive:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :cyltabbar:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@ProcessLibs...  
+> hvigor UP-TO-DATE :cyltabbar:default@DoNativeStrip...  
+> hvigor UP-TO-DATE :cylanimateditem_rive:default@DoNativeStrip...  
+> hvigor Finished :entry:ohosTest@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@ProcessLibs...  
+> hvigor UP-TO-DATE :entry:ohosTest@DoNativeStrip...  
+> hvigor UP-TO-DATE :entry:ohosTest@CacheNativeLibs...  
+> hvigor WARN: WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+
+WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylanimateditem/src/main/ets/CYLAnimatedItemView.ets:1382:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:168:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:180:10
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:217:3
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:217:10
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:226:24
+ 'getStateByUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:228:12
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:231:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:231:12
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:246:26
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:247:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:248:25
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:251:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1153:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1157:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1161:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1165:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1169:9
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1359:7
+ 'animateTo' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:1443:45
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:2591:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarController.ets:2602:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/CYLAnimatedItemFallback.test.ets:25:114
+ 'createModuleContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:7:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:31:25
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:35:22
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:44:13
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:46:13
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:48:23
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:75:18
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:77:23
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:82:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:98:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:108:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:123:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:136:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:143:16
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityTestSupport.ets:164:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityBatch3.test.ets:57:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityBatch4.test.ets:37:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityBatch4.test.ets:38:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityBatch4.test.ets:46:19
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/test/ParityBatch5.test.ets:80:9
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ets:13:11
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/ohosTest/ets/testability/pages/Index.ets:68:91
+ 'createModuleContext' has been deprecated.
+
+WARN: ArkTS:WARN File: <HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch3Content.ets:138:12
+ Function may throw exceptions. Special handling is required.
+
+WARN:  ArkTS:WARN Property 'sourceMapsPath' not found in '@ohos/rive'. 
+
+> hvigor Finished :entry:ohosTest@OhosTestCompileArkTS... after 15 s 44 ms 
+> hvigor Finished :entry:ohosTest@OhosTestCopyMockConfigJson... after 1 ms 
+> hvigor Finished :entry:ohosTest@GeneratePkgModuleJson... after 3 ms 
+> hvigor Finished :entry:ohosTest@ProcessCompiledResources... after 1 ms 
+> hvigor Finished :entry:ohosTest@PackageHap... after 7 s 446 ms 
+> hvigor Finished :entry:ohosTest@PackingCheck... after 12 ms 
+> hvigor WARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <HOME>/cyl-hm-rtl/build-profile.json5.
+> hvigor Finished :entry:ohosTest@SignHap... after 1 ms 
+> hvigor UP-TO-DATE :entry:ohosTest@CollectDebugSymbol...  
+> hvigor Finished :entry:assembleHap... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 31 s 572 ms 

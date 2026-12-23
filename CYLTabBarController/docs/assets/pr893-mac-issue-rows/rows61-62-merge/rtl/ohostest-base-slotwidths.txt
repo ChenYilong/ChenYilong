@@ -1,0 +1,55 @@
+
+OHOS_REPORT_SUM: 5
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3768
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10677
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=5
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: tapping each tab puts the lens on that tab and on no other slot
+OHOS_REPORT_STATUS_CODE: 1
+
+TestFinished-ResultCode: -1
+TestFinished-ResultMsg: App died
+user test finished.
+$H shell   0.01s user 0.01s system 0% cpu 17.224 total

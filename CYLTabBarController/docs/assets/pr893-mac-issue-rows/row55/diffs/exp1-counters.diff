@@ -1,0 +1,27 @@
+--- evidence/diffs/CYLUIContext.ets.orig	2026-12-20 21:55:31
++++ CrossPlatform/harmonyos-cyltabbar/cylclassifymenu/src/main/ets/core/CYLUIContext.ets	2026-12-20 21:55:31
+@@ -80,9 +80,13 @@
+   /**
+    * The width of one line of `options.textContent`, in vp.
+    */
++  static dbgN: number = 0; static dbgMs: number = 0; static dbgS: number = 0; static dbgSMs: number = 0;
+   static measureTextWidth(options: MeasureOptions, fontSize: number, fontWeight: number | FontWeight | string = 400): number {
+     if (CYLUIContext.context !== undefined) {
++      const t0 = Date.now();
+       const width = CYLUIContext.context.px2vp(Number(CYLUIContext.context.getMeasureUtils().measureText(options)));
++      CYLUIContext.dbgN++; CYLUIContext.dbgMs += Date.now() - t0;
++      if (CYLUIContext.dbgN % 100 === 0) { console.info(`CYLDBG measureText n=${CYLUIContext.dbgN} totalMs=${CYLUIContext.dbgMs} text=${String(options.textContent).length}`); }
+       if (Number.isFinite(width) && width > 0) {
+         return width;
+       }
+@@ -96,7 +100,10 @@
+   static measureTextSize(options: MeasureOptions, fontSize: number, fontWeight: number | FontWeight | string = 400,
+     constraintWidth: number = 0): Size {
+     if (CYLUIContext.context !== undefined) {
++      const t0 = Date.now();
+       const size: SizeOptions = CYLUIContext.context.getMeasureUtils().measureTextSize(options);
++      CYLUIContext.dbgS++; CYLUIContext.dbgSMs += Date.now() - t0;
++      if (CYLUIContext.dbgS % 100 === 0) { console.info(`CYLDBG measureTextSize n=${CYLUIContext.dbgS} totalMs=${CYLUIContext.dbgSMs}`); }
+       return {
+         width: CYLUIContext.context.px2vp(Number(size.width ?? 0)),
+         height: CYLUIContext.context.px2vp(Number(size.height ?? 0))

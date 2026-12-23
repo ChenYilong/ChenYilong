@@ -1,0 +1,92 @@
+{"content":"The configuration file <HOME>/cyl-hm-rtl/code-linter.json5 in the project is in use.","messageType":-3}
+{"content":"init checkFile","messageType":1,"indicator":0.025}
+{"content":"init finish","messageType":1,"indicator":0.05}
+{"content":"Currently active product: default","messageType":-3}
+{"content":"The HarmonyOS SDK is not found","messageType":-1}
+{"content":"Some error occurred during linting. This may cause incomplete report results.","messageType":0}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/CYLGlassDock.ets","messageType":1,"indicator":0.07142857142857142}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoFlatDesign.ets","messageType":1,"indicator":0.09285714285714286}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoGalleryScenes.ets","messageType":1,"indicator":0.11428571428571428}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoLiquidGlass.ets","messageType":1,"indicator":0.13571428571428573}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoPages.ets","messageType":1,"indicator":0.15714285714285714}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoRows.ets","messageType":1,"indicator":0.17857142857142855}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoScrollHide.ets","messageType":1,"indicator":0.2}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoTagList.ets","messageType":1,"indicator":0.22142857142857142}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoTeardown.ets","messageType":1,"indicator":0.24285714285714283}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoThemes.ets","messageType":1,"indicator":0.2642857142857143}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch2Content.ets","messageType":1,"indicator":0.28571428571428575}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch3Content.ets","messageType":1,"indicator":0.3071428571428571}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch4Content.ets","messageType":1,"indicator":0.32857142857142857}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch5Content.ets","messageType":1,"indicator":0.35}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets","messageType":1,"indicator":0.37142857142857144}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/entryability/EntryAbility.ets","messageType":1,"indicator":0.39285714285714285}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/AnimatedItemEnd.ets","messageType":1,"indicator":0.4142857142857143}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/AnotherTabBar.ets","messageType":1,"indicator":0.43571428571428567}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/BadgeTags.ets","messageType":1,"indicator":0.45714285714285713}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationDemo.ets","messageType":1,"indicator":0.47857142857142854}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationFailures.ets","messageType":1,"indicator":0.5}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ContentInset.ets","messageType":1,"indicator":0.5214285714285715}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/DefaultTint.ets","messageType":1,"indicator":0.5428571428571429}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Gallery.ets","messageType":1,"indicator":0.5642857142857143}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/GalleryScene.ets","messageType":1,"indicator":0.5857142857142857}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Index.ets","messageType":1,"indicator":0.6071428571428572}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/LiquidGlassDock.ets","messageType":1,"indicator":0.6285714285714287}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch1.ets","messageType":1,"indicator":0.65}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch2.ets","messageType":1,"indicator":0.6714285714285715}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch2to5.ets","messageType":1,"indicator":0.692857142857143}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch3.ets","messageType":1,"indicator":0.7142857142857144}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch4.ets","messageType":1,"indicator":0.7357142857142858}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch5.ets","messageType":1,"indicator":0.7571428571428572}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/PopPushDemo.ets","messageType":1,"indicator":0.7785714285714287}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Released.ets","messageType":1,"indicator":0.8}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RemoteConfigDemo.ets","messageType":1,"indicator":0.8214285714285714}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets","messageType":1,"indicator":0.8428571428571429}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ResourceMissing.ets","messageType":1,"indicator":0.8642857142857143}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RiveAndPag.ets","messageType":1,"indicator":0.8857142857142858}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RiveColors.ets","messageType":1,"indicator":0.9071428571428571}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/SystemTabs.ets","messageType":1,"indicator":0.9285714285714286}
+{"content":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/TextPage.ets","messageType":1,"indicator":0.9500000000000001}
+{"content":"start to report results","messageType":1,"indicator":0.9750000000000001}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/AnimatedItemEnd.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/AnotherTabBar.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/BadgeTags.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationDemo.ets"}
+{"defects":[{"engineName":"performanceAgent","showIgnoreIcon":true,"_filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationFailures.ets","reportLine":93,"reportColumn":5,"description":"Replace state variables with local variables for temporary calculation","severity":1,"ruleId":"@performance/hp-arkui-use-local-var-to-replace-state-var","mergeKey":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationFailures.ets%93%5%1%@performance/hp-arkui-use-local-var-to-replace-state-var%Replace state variables with local variables for temporary calculation%","category":"","ruleDocPath":"docs/hp-arkui-use-local-var-to-replace-state-var.md","fixable":"false","fixKey":"93%5%1%@performance/hp-arkui-use-local-var-to-replace-state-var%"}],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ConfigurationFailures.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ContentInset.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/CYLGlassDock.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/DefaultTint.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoFlatDesign.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoGalleryScenes.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoLiquidGlass.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoPages.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoRows.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoScrollHide.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoTagList.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoTeardown.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/DemoThemes.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/entryability/EntryAbility.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Gallery.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/GalleryScene.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Index.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/LiquidGlassDock.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch1.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch2.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch2Content.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch2to5.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch3.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch3Content.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch4.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch4Content.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ParityBatch5.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/demo/ParityBatch5Content.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/PopPushDemo.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/Released.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RemoteConfigDemo.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/ResourceMissing.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RiveAndPag.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/RiveColors.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/SystemTabs.ets"}
+{"defects":[],"filePath":"<HOME>/cyl-hm-rtl/entry/src/main/ets/pages/TextPage.ets"}
+{"content":"report finish","messageType":1,"indicator":1}

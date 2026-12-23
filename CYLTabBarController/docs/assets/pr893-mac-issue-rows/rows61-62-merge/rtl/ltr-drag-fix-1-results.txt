@@ -1,0 +1,14 @@
+launch --ps cylScreen gallery
+tabs [["cyl-tab-home", [74, 2507, 220, 2721]], ["cyl-tab-video", [220, 2507, 366, 2721]], ["cyl-tab-photo", [366, 2507, 512, 2721]], ["cyl-tab-message", [512, 2507, 658, 2721]], ["cyl-tab-me", [658, 2507, 804, 2721]], ["cyl-tab-favor", [804, 2507, 950, 2721]], ["cyl-tab-shop", [950, 2507, 1096, 2721]], ["cyl-tab-reading", [1096, 2507, 1243, 2721]]]
+lens [59, 2521, 233, 2707]
+tap1-home: OK lens [59, 2521, 233, 2707] centerx 146 inside ['cyl-tab-home'] selected ['cyl-tab-home'] want cyl-tab-home
+tap2-video: OK lens [205, 2521, 379, 2706] centerx 292 inside ['cyl-tab-video'] selected ['cyl-tab-video'] want cyl-tab-video
+tap3-photo: OK lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-photo'] selected ['cyl-tab-photo'] want cyl-tab-photo
+tap4-message: OK lens [497, 2521, 671, 2706] centerx 584 inside ['cyl-tab-message'] selected ['cyl-tab-message'] want cyl-tab-message
+tap5-me: OK lens [643, 2521, 817, 2706] centerx 730 inside ['cyl-tab-me'] selected ['cyl-tab-me'] want cyl-tab-me
+tap6-favor: OK lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-favor'] selected ['cyl-tab-favor'] want cyl-tab-favor
+tap7-shop: OK lens [935, 2521, 1109, 2706] centerx 1022 inside ['cyl-tab-shop'] selected ['cyl-tab-shop'] want cyl-tab-shop
+tap8-reading: OK lens [1081, 2521, 1256, 2706] centerx 1168 inside ['cyl-tab-reading'] selected ['cyl-tab-reading'] want cyl-tab-reading
+probe before drag-A-to-C: uiResponsive=yes dump_s=0.8 since_launch_s=77
+drag-A-to-C: OK lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-photo'] selected ['cyl-tab-photo'] want cyl-tab-photo drag_to_settled_s=3.0 swipe_s=2.1 device_time 12-20 20:39:38 .. 12-20 20:39:41
+SUMMARY ltr-drag-fix-1: OK

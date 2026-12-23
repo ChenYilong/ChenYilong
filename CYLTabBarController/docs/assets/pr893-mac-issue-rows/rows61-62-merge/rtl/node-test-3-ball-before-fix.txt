@@ -1,0 +1,169 @@
+(node:29704) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ 3 slots, plus in the middle: left to right keeps the slots where they were (16.315625ms)
+✔ 3 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.168708ms)
+✔ 3 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.069792ms)
+✔ 3 slots, plus in the middle: mirroring twice gives the start back (0.059541ms)
+✔ 3 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.172666ms)
+✔ 3 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.347583ms)
+✔ 5 slots, plus in the middle: left to right keeps the slots where they were (0.061334ms)
+✔ 5 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.142042ms)
+✔ 5 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.072375ms)
+✔ 5 slots, plus in the middle: mirroring twice gives the start back (0.21125ms)
+✔ 5 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.091125ms)
+✔ 5 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (1.877041ms)
+(node:29704) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLGlassLensGeometry.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <REPO>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 8 slots, uneven, plus in the middle: left to right keeps the slots where they were (0.088083ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.042917ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.030042ms)
+✔ 8 slots, uneven, plus in the middle: mirroring twice gives the start back (0.124791ms)
+✔ 8 slots, uneven, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.050792ms)
+✔ 8 slots, uneven, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.211625ms)
+✖ 3 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (8.540625ms)
+✖ 3 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.434458ms)
+✖ 5 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.07225ms)
+✖ 5 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (1.024833ms)
+✖ 8 slots, uneven, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.326666ms)
+✖ 8 slots, uneven, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.318292ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 18
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1508.376042
+
+✖ failing tests:
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:100:3
+✖ 3 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (8.540625ms)
+  AssertionError [ERR_ASSERTION]: slot 0, rtl true: ends at 350, the row's center is 150
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:105:16
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:102:14)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:110:3
+✖ 3 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.434458ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  100 !== -100
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:114:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:111:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 100,
+    expected: -100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:100:3
+✖ 5 slots, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.07225ms)
+  AssertionError [ERR_ASSERTION]: slot 0, rtl true: ends at 455, the row's center is 175
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:105:16
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:102:14)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:110:3
+✖ 5 slots, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (1.024833ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  140 !== -140
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:114:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:111:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 140,
+    expected: -140,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:100:3
+✖ 8 slots, uneven, plus in the middle: the ball's slot ends at the center of the row, in both directions (0.326666ms)
+  AssertionError [ERR_ASSERTION]: slot 0, rtl true: ends at 526, the row's center is 190
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:105:16
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:102:14)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:110:3
+✖ 8 slots, uneven, plus in the middle: left to right, the shift is the old formula; right to left it is its sign flip (0.318292ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  168 !== -168
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:114:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:111:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 168,
+    expected: -168,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

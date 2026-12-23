@@ -1,0 +1,32 @@
+(node:28820) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ 3 slots, plus in the middle: left to right keeps the slots where they were (0.876667ms)
+✔ 3 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (1.099083ms)
+✔ 3 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.361042ms)
+✔ 3 slots, plus in the middle: mirroring twice gives the start back (0.176917ms)
+✔ 3 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.548417ms)
+✔ 3 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.835416ms)
+✔ 5 slots, plus in the middle: left to right keeps the slots where they were (0.0785ms)
+✔ 5 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.05325ms)
+✔ 5 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.044125ms)
+✔ 5 slots, plus in the middle: mirroring twice gives the start back (0.079459ms)
+✔ 5 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.061625ms)
+✔ 5 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.324625ms)
+✔ 8 slots, uneven, plus in the middle: left to right keeps the slots where they were (0.06725ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.05475ms)
+✔ 8 slots, uneven, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.03675ms)
+✔ 8 slots, uneven, plus in the middle: mirroring twice gives the start back (0.035833ms)
+✔ 8 slots, uneven, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.07075ms)
+✔ 8 slots, uneven, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.1585ms)
+(node:28820) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLGlassLensGeometry.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <REPO>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 561.97725

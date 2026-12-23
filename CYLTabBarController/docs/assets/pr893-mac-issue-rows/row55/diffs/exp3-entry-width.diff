@@ -1,0 +1,22 @@
+diff --git a/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/DemoTagList.ets b/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/DemoTagList.ets
+index 254eec9..17399ea 100644
+--- a/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/DemoTagList.ets
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/DemoTagList.ets
+@@ -1,3 +1,4 @@
++import { display } from '@kit.ArkUI';
+ import {
+   CYLConfiguration, CYLIndexPath, CYLMenuFoldControlKey, CYLMenuStyleKey, CYLTagItemKey, CYLTagListKey, CYLTagListState,
+   CYLTagSectionKey
+@@ -128,6 +129,12 @@ export class DemoTagLists {
+       },
+       menuDidChangeContentHeight: (menu: Object, height: number) => this.onHeight(page, height)
+     };
++    // [EN] A tag list is laid out before its view reports its width (onAreaChange); at width 0 CYLTagListState keeps no measuring, so aboutToAppear
++    //      measured every tag over and over (about 160000 text measures, a 12 s block on the emulator). The page is as wide as the screen: give it that width first.
++    // [CN] TagList 在其视图报告宽度（onAreaChange）之前就已布局；宽度为 0 时 CYLTagListState 不保留测量结果，aboutToAppear 反复测量每个标签
++    //      （约 16 万次文本测量，在模拟器上卡住 12 秒）。页面与屏幕同宽：先给它这个宽度。
++    const screen = display.getDefaultDisplaySync();
++    state.setLayoutWidth(screen.width / screen.densityPixels);
+     this.states.set(page, state);
+     this.signatures.set(page, signature);
+     return state;

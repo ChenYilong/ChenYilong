@@ -1,0 +1,4 @@
+b48a7119a9b1877cfb683588a251acd2d8e013ad609c194493f890d2f3017b2c  <HOME>/cyl-hm-base/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+[Info]App install path:<HOME>/cyl-hm-base/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap msg:install bundle successfully. 
+bf28d93626e5b841e71b3dfbdc616e0e08cac1213e7f9295c06a0ca5b3619bdb  <HOME>/cyl-hm-base/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+[Info]App install path:<HOME>/cyl-hm-base/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap msg:install bundle successfully. 

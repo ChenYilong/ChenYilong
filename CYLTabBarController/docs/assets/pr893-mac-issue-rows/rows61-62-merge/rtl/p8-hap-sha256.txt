@@ -1,0 +1,3 @@
+4ff56f0dfd06211e5a8629f36cd205c4b6045d30bcc9f1525f6ab8d62456bfc7  emulator/entry-emulator-unsigned.hap
+1c6a2030760463a2dacbc99acc57b7e57c71fbbd6925b990c63cd6c2cf371fbf  ohosTest/entry-ohosTest-unsigned.hap
+1158dfe997339bd33dde6b73e632edeb6c16a2feff4301ad50b3eee0cddd435c  default/entry-default-unsigned.hap

@@ -1,0 +1,16 @@
+launch --ps cylScreen gallery
+tabs [["cyl-tab-home", [1096, 2507, 1243, 2721]], ["cyl-tab-video", [950, 2507, 1096, 2721]], ["cyl-tab-photo", [804, 2507, 950, 2721]], ["cyl-tab-message", [658, 2507, 804, 2721]], ["cyl-tab-me", [512, 2507, 658, 2721]], ["cyl-tab-favor", [366, 2507, 512, 2721]], ["cyl-tab-shop", [220, 2507, 366, 2721]], ["cyl-tab-reading", [74, 2507, 220, 2721]]]
+lens [59, 2521, 233, 2707]
+tap1-home: MISMATCH lens [59, 2521, 233, 2707] centerx 146 inside ['cyl-tab-reading'] selected ['cyl-tab-home'] want cyl-tab-home
+tap2-video: MISMATCH lens [205, 2521, 379, 2706] centerx 292 inside ['cyl-tab-shop'] selected ['cyl-tab-video'] want cyl-tab-video
+tap3-photo: MISMATCH lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-favor'] selected ['cyl-tab-photo'] want cyl-tab-photo
+tap4-message: MISMATCH lens [497, 2521, 671, 2706] centerx 584 inside ['cyl-tab-me'] selected ['cyl-tab-message'] want cyl-tab-message
+tap5-me: MISMATCH lens [643, 2521, 817, 2706] centerx 730 inside ['cyl-tab-message'] selected ['cyl-tab-me'] want cyl-tab-me
+tap6-favor: MISMATCH lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-photo'] selected ['cyl-tab-favor'] want cyl-tab-favor
+tap7-shop: MISMATCH lens [935, 2521, 1109, 2706] centerx 1022 inside ['cyl-tab-video'] selected ['cyl-tab-shop'] want cyl-tab-shop
+tap8-reading: MISMATCH lens [1081, 2521, 1256, 2706] centerx 1168 inside ['cyl-tab-home'] selected ['cyl-tab-reading'] want cyl-tab-reading
+drag-A-to-C: MISMATCH lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-photo'] selected ['cyl-tab-favor'] want cyl-tab-photo
+drag-B-to-F: MISMATCH lens [351, 2521, 525, 2706] centerx 438 inside ['cyl-tab-favor'] selected ['cyl-tab-photo'] want cyl-tab-favor
+retap-F: MISMATCH lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-photo'] selected ['cyl-tab-favor'] want cyl-tab-favor
+retap-F-again: MISMATCH lens [789, 2521, 963, 2706] centerx 876 inside ['cyl-tab-photo'] selected ['cyl-tab-favor'] want cyl-tab-favor
+SUMMARY base-ar: 0/12 checks on the right tab

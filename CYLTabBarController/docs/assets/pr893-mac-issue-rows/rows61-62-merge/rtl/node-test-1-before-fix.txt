@@ -1,0 +1,178 @@
+(node:27423) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ 3 slots, plus in the middle: left to right keeps the slots where they were (0.9105ms)
+✖ 3 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.595416ms)
+✔ 3 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.181417ms)
+✔ 3 slots, plus in the middle: mirroring twice gives the start back (0.085916ms)
+✔ 3 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.2305ms)
+✖ 3 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.132875ms)
+✔ 5 slots, plus in the middle: left to right keeps the slots where they were (0.070583ms)
+✖ 5 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.084625ms)
+✔ 5 slots, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.043125ms)
+✔ 5 slots, plus in the middle: mirroring twice gives the start back (0.075042ms)
+✔ 5 slots, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.059625ms)
+✖ 5 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.053625ms)
+✔ 8 slots, uneven, plus in the middle: left to right keeps the slots where they were (0.068333ms)
+✖ 8 slots, uneven, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.063333ms)
+✖ 8 slots, uneven, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.064625ms)
+✔ 8 slots, uneven, plus in the middle: mirroring twice gives the start back (0.036417ms)
+✔ 8 slots, uneven, plus in the middle: a finger at the center of a slot's box selects that slot, in both directions (0.052292ms)
+(node:27423) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLGlassLensGeometry.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <REPO>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ 8 slots, uneven, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.037834ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 11
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 476.002958
+
+✖ failing tests:
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:31:3
+✖ 3 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.595416ms)
+  AssertionError [ERR_ASSERTION]: slot 0 sits 0 from the right edge
+  
+  0 !== 200
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:35:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:32:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:77:3
+✖ 3 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.132875ms)
+  AssertionError [ERR_ASSERTION]: starts on slot 0, got 2
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:80:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:31:3
+✖ 5 slots, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.084625ms)
+  AssertionError [ERR_ASSERTION]: slot 0 sits 0 from the right edge
+  
+  0 !== 280
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:35:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:32:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 280,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:77:3
+✖ 5 slots, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.053625ms)
+  AssertionError [ERR_ASSERTION]: starts on slot 0, got 4
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:80:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:31:3
+✖ 8 slots, uneven, plus in the middle: right to left, the lens box is the slot box mirrored in the row (0.063333ms)
+  AssertionError [ERR_ASSERTION]: slot 0 sits 0 from the right edge
+  
+  0 !== 336
+  
+      at file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:35:14
+      at Array.forEach (<anonymous>)
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:32:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 336,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:46:3
+✖ 8 slots, uneven, plus in the middle: right to left, the plus slot in the middle stays in the middle (0.064625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  198 !== 132
+  
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:51:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 198,
+    expected: 132,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:77:3
+✖ 8 slots, uneven, plus in the middle: right to left, a drag from the first slot to the last moves the lens from the far right to the far left (0.037834ms)
+  AssertionError [ERR_ASSERTION]: starts on slot 0, got 7
+      at TestContext.<anonymous> (file://<REPO>/CrossPlatform/harmonyos-cyltabbar/cyltabbar/test/CYLGlassLensGeometry.test.mjs:80:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
