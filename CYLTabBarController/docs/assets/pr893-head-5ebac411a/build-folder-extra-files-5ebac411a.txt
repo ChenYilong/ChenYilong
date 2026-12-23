@@ -1,0 +1,6 @@
+files in the build folder that are not in the commit: 103
+   85  cylclassifymenu: the CollectionViewClassifyMenu module fetched at the pinned commit (scripts/fetch-classifymenu.sh)
+    9  BuildProfile.ets written by hvigor
+    6  oh-package-lock.json5 written by ohpm
+    2  hvigor logs
+    1  other: entry/src/main/resources/rawfile/pag/demo.pag

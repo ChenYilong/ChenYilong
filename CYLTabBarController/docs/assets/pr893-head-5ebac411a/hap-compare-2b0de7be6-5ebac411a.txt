@@ -1,0 +1,25 @@
+# HAP zip entries, 2b0de7be6 (old) against 5ebac411a (new)
+
+## emulator HAP (hap-compare.py)
+old 29009540 bytes, 297 entries; new 29009635 bytes, 297 entries; size difference +95
+only in old: []; only in new: []
+differs: ets/modules.abc  uncompressed 5630280 -> 5630284 (+4), in the zip 5630280 -> 5630284 (+4), sha256 3ca86bf785ed955a -> ec720d81378471b9
+differs: ets/sourceMaps.map  uncompressed 1899736 -> 1899827 (+91), in the zip 1899736 -> 1899827 (+91), sha256 6847148ed48cffe5 -> ab0cc9fed72e2009
+equal entries: 295, different entries: 2; same entry order: True; equal content but other compressed size: 0
+size difference explained by the differing entries: +95 of +95; the rest (+0) is zip headers and padding
+
+source files in the map: old 360, new 360; only in old []; only in new []
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemControllerLink.ts  (mappings)
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemDragState.ts  (mappings)
+
+## ohosTest HAP
+old 33363788 bytes, 298 entries; new 33363887 bytes, 298 entries; size difference +99
+only in old: []; only in new: []
+differs: ets/modules.abc  uncompressed 5232112 -> 5232120 (+8), in the zip 5232112 -> 5232120 (+8), sha256 97a6e0b86bf0feea -> bf704eea7a9d4dc8
+differs: ets/sourceMaps.map  uncompressed 6651085 -> 6651176 (+91), in the zip 6651085 -> 6651176 (+91), sha256 768543dd285e1766 -> b05e0db1ae31d84b
+equal entries: 296, different entries: 2; same entry order: True; equal content but other compressed size: 0
+size difference explained by the differing entries: +99 of +99; the rest (+0) is zip headers and padding
+
+source files in the map: old 370, new 370; only in old []; only in new []
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemControllerLink.ts  (mappings)
+  other mapping: entry|cyl-animated-item|1.101.2|src/main/ets/CYLAnimatedItemDragState.ts  (mappings)
