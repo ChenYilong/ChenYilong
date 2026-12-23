@@ -1,0 +1,79 @@
+{"target":"veil","gap":0,"holdMs":609,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)609 shDismiss(veil)(at)678 sheetClose(at)678 finishSheet(at)678"}
+{"target":"veil","gap":20,"holdMs":634,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)634 shDismiss(veil)(at)709 sheetClose(at)709 finishSheet(at)709"}
+{"target":"veil","gap":40,"holdMs":1016,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)1016 shDismiss(veil)(at)1082 sheetClose(at)1082 finishSheet(at)1082"}
+{"target":"veil","gap":60,"holdMs":700,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)700 shDismiss(veil)(at)774 sheetClose(at)774 finishSheet(at)774"}
+{"target":"veil","gap":80,"holdMs":590,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)590 shDismiss(veil)(at)663 sheetClose(at)663 finishSheet(at)663"}
+{"target":"veil","gap":100,"holdMs":760,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)760 shDismiss(veil)(at)822 sheetClose(at)822 finishSheet(at)822"}
+{"target":"veil","gap":0,"holdMs":373,"acted":true,"events":"shTouchStart(veil)(at)0 shTouchEnd(veil)(at)373 shDismiss(veil)(at)442 sheetClose(at)442 finishSheet(at)442"}
+{"target":"grabber","gap":0,"holdMs":1313,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)1313 shGrabberTap(grabber)(at)1386"}
+{"target":"grabber","gap":20,"holdMs":783,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)783 shGrabberTap(grabber)(at)846"}
+{"target":"grabber","gap":40,"holdMs":1465,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)1465 shGrabberTap(grabber)(at)1527"}
+{"target":"grabber","gap":60,"holdMs":727,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)727 shGrabberTap(grabber)(at)792"}
+{"target":"grabber","gap":80,"holdMs":898,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)898 shGrabberTap(grabber)(at)965"}
+{"target":"grabber","gap":100,"holdMs":460,"acted":true,"events":"shTouchStart(grabber)(at)0 shTouchEnd(grabber)(at)460 shGrabberTap(grabber)(at)527"}
+{"target":"done","gap":0,"holdMs":157,"acted":true,"events":"shTouchStart(done)(at)0 shTouchEnd(done)(at)157 shDone(done)(at)158 sheetClose(at)158 finishSheet(at)158"}
+{"target":"done","gap":20,"holdMs":410,"acted":true,"events":"shTouchStart(done)(at)0 shTouchEnd(done)(at)410 shDone(done)(at)472 sheetClose(at)472 finishSheet(at)472"}
+{"target":"done","gap":740,"holdMs":1057,"acted":true,"events":"shTouchStart(done)(at)0 shTouchEnd(done)(at)1057 shDone(done)(at)1118 sheetClose(at)1118 finishSheet(at)1118"}
+{"target":"row","gap":0,"holdMs":726,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)726 shRowTap(row)(at)792 sheetClose(at)792 finishSheet(at)792 sheetChoose(at)796 barTap(at)796 emit:select(tabB)(at)801"}
+{"target":"row","gap":20,"holdMs":823,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)823 shRowTap(row)(at)895 sheetClose(at)895 finishSheet(at)895 sheetChoose(at)898"}
+{"target":"row","gap":40,"holdMs":1074,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)1074 shRowTap(row)(at)1143 sheetClose(at)1143 finishSheet(at)1143 sheetChoose(at)1145"}
+{"target":"row","gap":60,"holdMs":589,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)589 shRowTap(row)(at)660 sheetClose(at)660 finishSheet(at)660 sheetChoose(at)664"}
+{"target":"row","gap":80,"holdMs":697,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)697 shRowTap(row)(at)765 sheetClose(at)765 finishSheet(at)765 sheetChoose(at)768"}
+{"target":"row","gap":100,"holdMs":432,"acted":true,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)432 shRowTap(row)(at)495 sheetClose(at)495 finishSheet(at)495 sheetChoose(at)498"}
+{"target":"step","gap":0,"holdMs":618,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)618 shRowTap(row)(at)683 sheetClose(at)683 finishSheet(at)683 sheetChoose(at)685 barTap(at)685 emit:select(tabE)(at)689"}
+{"target":"step","gap":20,"holdMs":636,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)636 shRowTap(row)(at)711 sheetClose(at)711 finishSheet(at)711 sheetChoose(at)717"}
+{"target":"step","gap":40,"holdMs":697,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)697 shRowTap(row)(at)764 sheetClose(at)764 finishSheet(at)764 sheetChoose(at)770"}
+{"target":"step","gap":60,"holdMs":926,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)926 shRowTap(row)(at)1000 sheetClose(at)1000 finishSheet(at)1000 sheetChoose(at)1002"}
+{"target":"step","gap":80,"holdMs":98,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)98 shRowTap(row)(at)99 sheetClose(at)99 finishSheet(at)99 sheetChoose(at)102"}
+{"target":"step","gap":100,"holdMs":776,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)776 shRowTap(row)(at)849 sheetClose(at)849 finishSheet(at)849 sheetChoose(at)851"}
+{"target":"step","gap":0,"holdMs":null,"acted":false,"events":"shTouchStart(row)(at)0"}
+{"target":"step","gap":30,"holdMs":949,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)949 shRowTap(row)(at)1010 sheetClose(at)1010 finishSheet(at)1010 sheetChoose(at)1015"}
+{"target":"step","gap":50,"holdMs":660,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)660 shRowTap(row)(at)731 sheetClose(at)732 finishSheet(at)732 sheetChoose(at)735"}
+{"target":"step","gap":70,"holdMs":1098,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)1098 shRowTap(row)(at)1173 sheetClose(at)1173 finishSheet(at)1173 sheetChoose(at)1176"}
+{"target":"step","gap":90,"holdMs":1564,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)1564 shRowTap(row)(at)1635 sheetClose(at)1635 finishSheet(at)1635 sheetChoose(at)1638"}
+{"target":"step","gap":10,"holdMs":126,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)126 shRowTap(row)(at)127 sheetClose(at)127 finishSheet(at)127 sheetChoose(at)130"}
+{"target":"step","gap":0,"holdMs":722,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)722 shRowTap(row)(at)796 sheetClose(at)796 finishSheet(at)796 sheetChoose(at)802"}
+{"target":"step","gap":20,"holdMs":724,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)724 shRowTap(row)(at)794 sheetClose(at)794 finishSheet(at)794 sheetChoose(at)796"}
+{"target":"grip","gap":0,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)902"}
+{"target":"grip","gap":20,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)602"}
+{"target":"grip","gap":40,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)717"}
+{"target":"grip","gap":60,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)969"}
+{"target":"grip","gap":80,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)649"}
+{"target":"grip","gap":100,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)341"}
+{"target":"grip","gap":0,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)1548"}
+{"target":"grip","gap":30,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)519"}
+{"target":"grip","gap":50,"holdMs":null,"acted":false,"events":"shGripStart(at)0"}
+{"target":"grip","gap":70,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)395"}
+{"target":"grip","gap":90,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)690"}
+{"target":"grip","gap":10,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)793"}
+{"target":"grip","gap":0,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)679"}
+{"target":"grip","gap":20,"holdMs":null,"acted":false,"events":"shGripStart(at)0 shGripEnd(at)432"}
+{"target":"cardrow","gap":0,"holdMs":465,"acted":true,"events":"cdTouchStart(row)(at)0 cdTouchEnd(row)(at)465 cdRow(row)(at)541 cardChoose(at)542 barCloseMore(at)542 finishSheet(at)547 barTap(at)717 emit:select(tabG)(at)722"}
+{"target":"cardrow","gap":720,"holdMs":1564,"acted":true,"events":"cdTouchStart(row)(at)0 cdTouchEnd(row)(at)1564 cdRow(row)(at)1633 cardChoose(at)1633 barCloseMore(at)1633 finishSheet(at)1637 barTap(at)1796 emit:reselect(tabG)(at)1796"}
+{"target":"restore","gap":0,"holdMs":743,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)743 shRestore(restore)(at)816 emit:reorder(at)818"}
+{"target":"restore","gap":20,"holdMs":728,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)728 shRestore(restore)(at)793 emit:reorder(at)795"}
+{"target":"restore","gap":40,"holdMs":809,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)809 shRestore(restore)(at)883 emit:reorder(at)884"}
+{"target":"restore","gap":60,"holdMs":748,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)748 shRestore(restore)(at)809 emit:reorder(at)810"}
+{"target":"restore","gap":80,"holdMs":912,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)912 shRestore(restore)(at)983 emit:reorder(at)984"}
+{"target":"restore","gap":100,"holdMs":null,"acted":false,"events":"shTouchStart(restore)(at)0"}
+{"target":"restore","gap":0,"holdMs":674,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)674 shRestore(restore)(at)748 emit:reorder(at)749"}
+{"target":"restore","gap":20,"holdMs":701,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)701 shRestore(restore)(at)774 emit:reorder(at)775"}
+{"target":"restore","gap":40,"holdMs":715,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)715 shRestore(restore)(at)780 emit:reorder(at)782"}
+{"target":"restore","gap":60,"holdMs":539,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)539 shRestore(restore)(at)601 emit:reorder(at)602"}
+{"target":"restore","gap":80,"holdMs":1148,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)1148 shRestore(restore)(at)1210 emit:reorder(at)1211"}
+{"target":"restore","gap":100,"holdMs":795,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)795 shRestore(restore)(at)868 emit:reorder(at)869"}
+{"target":"restore","gap":0,"holdMs":719,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)719 shRestore(restore)(at)789 emit:reorder(at)790"}
+{"target":"restore","gap":30,"holdMs":735,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)735 shRestore(restore)(at)796 emit:reorder(at)797"}
+{"target":"restore","gap":0,"holdMs":619,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)619 shRestore(restore)(at)683 emit:reorder(at)684"}
+{"target":"restore","gap":100,"holdMs":721,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)721 shRestore(restore)(at)786 emit:reorder(at)787"}
+{"target":"restore","gap":0,"holdMs":666,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)666 shRestore(restore)(at)732 emit:reorder(at)733"}
+{"target":"restore","gap":10,"holdMs":882,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)882 shRestore(restore)(at)951 emit:reorder(at)952"}
+{"target":"restore","gap":100,"holdMs":786,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)786 shRestore(restore)(at)851 emit:reorder(at)853"}
+{"target":"restore","gap":0,"holdMs":826,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)826 shRestore(restore)(at)899 emit:reorder(at)901"}
+{"target":"restore","gap":0,"holdMs":537,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)537 shRestore(restore)(at)611 emit:reorder(at)613"}
+{"target":"restore","gap":100,"holdMs":959,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)959 shRestore(restore)(at)1027 emit:reorder(at)1029"}
+{"target":"restore","gap":10,"holdMs":817,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)817 shRestore(restore)(at)891 emit:reorder(at)893"}
+{"target":"restore","gap":0,"holdMs":181,"acted":true,"events":"shTouchStart(restore)(at)0 shTouchEnd(restore)(at)181 shRestore(restore)(at)182 emit:reorder(at)183"}
+{"target":"step","gap":0,"holdMs":17,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)17 shRowTap(row)(at)17 sheetClose(at)17 finishSheet(at)17 sheetChoose(at)20"}
+{"target":"step","gap":20,"holdMs":835,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)835 shRowTap(row)(at)907 sheetClose(at)907 finishSheet(at)907 sheetChoose(at)910"}
+{"target":"step","gap":40,"holdMs":579,"acted":false,"events":"shTouchStart(row)(at)0 shTouchEnd(row)(at)579 shRowTap(row)(at)645 sheetClose(at)645 finishSheet(at)645 sheetChoose(at)650"}

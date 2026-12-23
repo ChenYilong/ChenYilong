@@ -1,0 +1,55 @@
+## sheet open, current tab = Tab A
+dialog: <view class="cyl-sheet cyl-sheet-light cyl-sheet-medium"  aria-label="More" aria-modal="true" aria-role="dialog" data-id="cyl.moreSheet">
+row: <view   aria-label="Tab A, Pinned" aria-role="button" aria-selected="true" data-id="cyl.moreSheet.row.tabA" data-index="0" data-key="tabA" data-role="row">
+row: <view   aria-label="Tab D" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabD" data-index="1" data-key="tabD" data-role="row">
+row: <view   aria-label="Tab C" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabC" data-index="2" data-key="tabC" data-role="row">
+row: <view   aria-label="Tab B" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabB" data-index="3" data-key="tabB" data-role="row">
+row: <view   aria-label="Tab F" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabF" data-index="4" data-key="tabF" data-role="row">
+row: <view   aria-label="Tab E" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabE" data-index="6" data-key="tabE" data-role="row">
+row: <view   aria-label="Tab G" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabG" data-index="7" data-key="tabG" data-role="row">
+grip: <view  aria-hidden="true" data-index="1">
+grip: <view  aria-hidden="true" data-index="2">
+grip: <view  aria-hidden="true" data-index="3">
+grip: <view  aria-hidden="true" data-index="4">
+grip: <view  aria-hidden="true" data-index="6">
+grip: <view  aria-hidden="true" data-index="7">
+steps: <view  aria-label="Tab D, Move up" aria-role="button"     >
+       <view  aria-label="Tab D, Move down" aria-role="button"     >
+       <view  aria-label="Tab C, Move up" aria-role="button"     >
+       <view  aria-label="Tab C, Move down" aria-role="button"     >
+other: <view class="cyl-sheet-divider" style="height: 44px" aria-role="heading">
+other: <view class="cyl-sheet-lock" aria-hidden="true">
+other: <view class="cyl-sheet-pinned" aria-hidden="true">
+other: <view class="cyl-sheet-name" aria-hidden="true">
+other: <view class="cyl-sheet-title" aria-role="heading">
+other: <view class="cyl-sheet-button cyl-sheet-done" aria-role="button" data-id="cyl.moreSheet.done" data-key="done" data-role="done">
+other: <view class="cyl-sheet-explainer">
+other: NONE /<view class="cyl-sheet-dot[^>]*>/
+
+## sheet still open, the page selected Tab C
+dialog: <view class="cyl-sheet cyl-sheet-light cyl-sheet-medium"  aria-label="More" aria-modal="true" aria-role="dialog" data-id="cyl.moreSheet">
+row: <view   aria-label="Tab A, Pinned" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabA" data-index="0" data-key="tabA" data-role="row">
+row: <view   aria-label="Tab D" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabD" data-index="1" data-key="tabD" data-role="row">
+row: <view   aria-label="Tab C" aria-role="button" aria-selected="true" data-id="cyl.moreSheet.row.tabC" data-index="2" data-key="tabC" data-role="row">
+row: <view   aria-label="Tab B" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabB" data-index="3" data-key="tabB" data-role="row">
+row: <view   aria-label="Tab F" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabF" data-index="4" data-key="tabF" data-role="row">
+row: <view   aria-label="Tab E" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabE" data-index="6" data-key="tabE" data-role="row">
+row: <view   aria-label="Tab G" aria-role="button" aria-selected="false" data-id="cyl.moreSheet.row.tabG" data-index="7" data-key="tabG" data-role="row">
+grip: <view  aria-hidden="true" data-index="1">
+grip: <view  aria-hidden="true" data-index="2">
+grip: <view  aria-hidden="true" data-index="3">
+grip: <view  aria-hidden="true" data-index="4">
+grip: <view  aria-hidden="true" data-index="6">
+grip: <view  aria-hidden="true" data-index="7">
+steps: <view  aria-label="Tab D, Move up" aria-role="button"     >
+       <view  aria-label="Tab D, Move down" aria-role="button"     >
+       <view  aria-label="Tab C, Move up" aria-role="button"     >
+       <view  aria-label="Tab C, Move down" aria-role="button"     >
+other: <view class="cyl-sheet-divider" style="height: 44px" aria-role="heading">
+other: <view class="cyl-sheet-lock" aria-hidden="true">
+other: <view class="cyl-sheet-pinned" aria-hidden="true">
+other: <view class="cyl-sheet-name" aria-hidden="true">
+other: <view class="cyl-sheet-title" aria-role="heading">
+other: <view class="cyl-sheet-button cyl-sheet-done" aria-role="button" data-id="cyl.moreSheet.done" data-key="done" data-role="done">
+other: <view class="cyl-sheet-explainer">
+other: NONE /<view class="cyl-sheet-dot[^>]*>/

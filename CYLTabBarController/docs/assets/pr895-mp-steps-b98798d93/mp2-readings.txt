@@ -1,0 +1,8 @@
+opened: open=true detent=medium sheetH=452 (60.0% of 753) top=301 sel=tabA
+grabber tap: open=true detent=large sheetH=693 (92.0% of 753) top=60 sel=tabA
+swipe down on head at large: open=true detent=medium sheetH=452 (60.0% of 753) top=301 sel=tabA
+swipe up on head at medium: open=true detent=large sheetH=693 (92.0% of 753) top=60 sel=tabA
+grabber tap at large: open=true detent=medium sheetH=452 (60.0% of 753) top=301 sel=tabA
+grabber tap at medium again: open=true detent=large sheetH=693 (92.0% of 753) top=60 sel=tabA
+swipe down at large (from grabber-tap large): open=true detent=medium sheetH=452 (60.0% of 753) top=301 sel=tabA
+swipe down at medium: open=false detent=medium sheetH=null (-% of 753) top=null sel=tabA

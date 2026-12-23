@@ -1,0 +1,10 @@
+mp unmutated {"status":0,"pass":"11","fail":"0","fails":[]}
+mp eg3 {"status":1,"pass":"10","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+mp eg4 {"status":1,"pass":"10","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+mp mv2 {"status":1,"pass":"10","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+mp dc9 {"status":1,"pass":"9","fail":"2","fails":["decode, decodeRaw: never throws, drops unknown and repeated entries, keeps the locked tabs first","the total of checks is the total of the shared checker (262)"]}
+hm unmutated {"status":0,"pass":"9","fail":"0","fails":[]}
+hm eg3 {"status":1,"pass":"8","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+hm eg4 {"status":1,"pass":"8","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+hm mv2 {"status":1,"pass":"8","fail":"1","fails":["eligible is case-sensitive and refuses a missing identifier; move refuses a position beyond the end"]}
+hm dc9 {"status":1,"pass":"7","fail":"2","fails":["decode and decodeRaw","every group of the case file ran, with as many checks as the check script"]}
