@@ -1,0 +1,12 @@
+== b-r33
+a96afe0a2431682ae035a71745701c842007514850d22114eb069dbead95494e  entries <OUT>/b-r33/cylanimateditem/build/default/outputs/default/cylanimateditem.har
+d9cbd9b34320ba59335989ecee794028b9cd0afeaf14babec28d9292a9918ef5  entries <OUT>/b-r33/cyldeallocblockexecutor/build/default/outputs/default/cyldeallocblockexecutor.har
+2b29ed61ce7fa8bc2401cfdea628bd72626e56a9f8c4d472236d015248776195 299 entries <OUT>/b-r33/entry/build/default/outputs/default/entry-default-unsigned.hap
+fd7449c94e8b88fce0af1ef978a83c2b3dbaf98b9752b5c9503a4d2dd453a09e 296 entries <OUT>/b-r33/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+1cd655f78caa5efd9a41cc04f7dc298c26f12b76c93abbff38fc30ffe599cc9a 297 entries <OUT>/b-r33/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+== b-r33m
+492f05779435760ff007dc2bbdf8b0f30ca2606c77f8b774dcf2e8d2c7a1af5e  entries <OUT>/b-r33m/cylanimateditem/build/default/outputs/default/cylanimateditem.har
+4773f9b4c8eb1f8020e9269f76051499b28222a42026e8799dbb76a310790a2c  entries <OUT>/b-r33m/cyldeallocblockexecutor/build/default/outputs/default/cyldeallocblockexecutor.har
+c6fb8a7d603dc5578f33fb0c9f6c0fb74361d7467be77f53c56d79da165d66ac 289 entries <OUT>/b-r33m/entry/build/default/outputs/default/entry-default-unsigned.hap
+bcb8d719d232f7ac1230b07ded64172639c722c32131223e0084c1e853f3d54f 286 entries <OUT>/b-r33m/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+9fec0d3af71f76db90c8d49b5f4bc2d084353c3a5f07630a938923ccd70c3199 287 entries <OUT>/b-r33m/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap

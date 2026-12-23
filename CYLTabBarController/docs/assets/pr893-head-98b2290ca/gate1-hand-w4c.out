@@ -1,0 +1,11 @@
+start ability successfully.
+W4 item box (493, 1676, 823, 1830) log 'no drag yet'
+W4 nodes inside the item (before): [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 control drag, after: log 'end 57, 17; endWithCancel 57, 17, cancelled false' inside: [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 during (picture at +2.5s, dump at +8.5s): log 'move 25, 7' item box ('', (493, 1676, 823, 1830)) nodes inside item [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (593, 1730, 691, 1828)), ('', 'Stack', '', (593, 1730, 691, 1828)), ('', 'Image', '', (593, 1730, 691, 1828)), ('', 'Column', '', (593, 1730, 691, 1828)), ('', 'Text', '', (705, 1751, 895, 1808))]
+W4 second picture at +10.7s saved
+W4 HOME at +11.7s
+W4 after HOME and return: ids ['cyl-all-p4-drag-item', 'cyl-all-p4-veto', 'cyl-all-p4-drag-log']
+W4 after: log 'move 57, 17; endWithCancel 57, 17, cancelled true' item box ('', (493, 1676, 823, 1830)) nodes inside item [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 3 s later: log 'move 57, 17; endWithCancel 57, 17, cancelled true'
+saved <LOGS>\r33-shots\harmonyos-893-w4-cancelled-dragmovesview-98b2290ca.png (2367, 493) 195158 bytes

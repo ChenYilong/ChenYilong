@@ -1,0 +1,160 @@
+TAP version 13
+# (node:54240) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditemrive/src/main/ets/CYLAnimatedItemRiveOptions.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the color option is read for view model files only, as on iOS
+ok 1 - the color option is read for view model files only, as on iOS
+  ---
+  duration_ms: 3.0401
+  type: 'test'
+  ...
+# Subtest: a number input steps through its values, cycling, else +1
+ok 2 - a number input steps through its values, cycling, else +1
+  ---
+  duration_ms: 0.3506
+  type: 'test'
+  ...
+# Subtest: state machine inputs and named animations play without the view model
+ok 3 - state machine inputs and named animations play without the view model
+  ---
+  duration_ms: 0.5415
+  type: 'test'
+  ...
+# Subtest: the boolean stays true for the duration option, 1 s by default
+ok 4 - the boolean stays true for the duration option, 1 s by default
+  ---
+  duration_ms: 0.3312
+  type: 'test'
+  ...
+# Subtest: the NO window of a restart lasts a frame, waits for the machine to settle, ends at 1.5 s
+ok 5 - the NO window of a restart lasts a frame, waits for the machine to settle, ends at 1.5 s
+  ---
+  duration_ms: 0.27
+  type: 'test'
+  ...
+# Subtest: the NO window cap follows the active duration between a frame and 1.5 s (the case table of iOS and Android)
+ok 6 - the NO window cap follows the active duration between a frame and 1.5 s (the case table of iOS and Android)
+  ---
+  duration_ms: 0.1943
+  type: 'test'
+  ...
+# Subtest: a machine that never settles does not wait the full cap for a short input
+ok 7 - a machine that never settles does not wait the full cap for a short input
+  ---
+  duration_ms: 0.3087
+  type: 'test'
+  ...
+# Subtest: cylanimateditem_rive exports the names it always exported, from cylanimateditemrive
+ok 8 - cylanimateditem_rive exports the names it always exported, from cylanimateditemrive
+  ---
+  duration_ms: 22.8818
+  type: 'test'
+  ...
+# Subtest: cylanimateditemrive keeps its export list
+ok 9 - cylanimateditemrive keeps its export list
+  ---
+  duration_ms: 9.1713
+  type: 'test'
+  ...
+# Subtest: the option constants keep their strings
+ok 10 - the option constants keep their strings
+  ---
+  duration_ms: 31.3433
+  type: 'test'
+  ...
+# Subtest: the thin module has no Rive logic of its own
+ok 11 - the thin module has no Rive logic of its own
+  ---
+  duration_ms: 0.5414
+  type: 'test'
+  ...
+# (node:56512) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditemrive/src/main/ets/CYLRiveLoopPolicy.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the tab policy is the same as the strings the tab bar relied on: active only while selected
+ok 12 - the tab policy is the same as the strings the tab bar relied on: active only while selected
+  ---
+  duration_ms: 1.2912
+  type: 'test'
+  ...
+# Subtest: tab policy: a load or a change plays when selected and stops otherwise, as before
+ok 13 - tab policy: a load or a change plays when selected and stops otherwise, as before
+  ---
+  duration_ms: 0.2573
+  type: 'test'
+  ...
+# Subtest: while playing: the next pass is scheduled without any selection
+ok 14 - while playing: the next pass is scheduled without any selection
+  ---
+  duration_ms: 1.477
+  type: 'test'
+  ...
+# Subtest: while playing: a never-selected item plays at load; stopped, it rests until a restart
+ok 15 - while playing: a never-selected item plays at load; stopped, it rests until a restart
+  ---
+  duration_ms: 0.212
+  type: 'test'
+  ...
+# Subtest: while playing: unselected after it was selected stops it; selected plays again
+ok 16 - while playing: unselected after it was selected stops it; selected plays again
+  ---
+  duration_ms: 0.1651
+  type: 'test'
+  ...
+# Subtest: registering Rive the way cylRegisterRiveEngine does keeps the x86_64 debug kit working
+ok 17 - registering Rive the way cylRegisterRiveEngine does keeps the x86_64 debug kit working
+  ---
+  duration_ms: 1.5937
+  type: 'test'
+  ...
+# Subtest: the default policy is the tab one
+ok 18 - the default policy is the tab one
+  ---
+  duration_ms: 1.1573
+  type: 'test'
+  ...
+# (node:56360) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditemrive/src/main/ets/CYLRivePausePolicy.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a pause holds a view that plays, once
+ok 19 - a pause holds a view that plays, once
+  ---
+  duration_ms: 1.1432
+  type: 'test'
+  ...
+# Subtest: a pause never touches a view that rests or has ended, and its end does not start it
+ok 20 - a pause never touches a view that rests or has ended, and its end does not start it
+  ---
+  duration_ms: 0.2236
+  type: 'test'
+  ...
+# Subtest: the end of the pause continues what was held
+ok 21 - the end of the pause continues what was held
+  ---
+  duration_ms: 0.1311
+  type: 'test'
+  ...
+# Subtest: a held view is not playing, and that is not the end of its pass
+ok 22 - a held view is not playing, and that is not the end of its pass
+  ---
+  duration_ms: 0.2163
+  type: 'test'
+  ...
+# Subtest: the player applies the policy: pause by the file controller, continue by name, forget on a new play or a stop
+ok 23 - the player applies the policy: pause by the file controller, continue by name, forget on a new play or a stop
+  ---
+  duration_ms: 57.4846
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 486.2995

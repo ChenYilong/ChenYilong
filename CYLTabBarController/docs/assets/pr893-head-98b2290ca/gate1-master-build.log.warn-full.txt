@@ -1,0 +1,121 @@
+cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30 Function may throw exceptions. Special handling is required.
+cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:38 To use this API, you need to apply for the permissions: ohos.permission.INTERNET
+cylbadge/src/main/ets/CYLBadge.ets:385:7 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:390:7 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:400:9 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:405:15 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:425:9 'animateTo' has been deprecated.
+cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1197:22 The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81 'getMediaContentSync' has been deprecated.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12 'getContext' has been deprecated.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9 The (at)Prop property 'tagWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9 The (at)Prop property 'tagHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9 The (at)Prop property 'cellWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9 The (at)Prop property 'cellHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9 The (at)Prop property 'cellWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9 The (at)Prop property 'cellHeight' cannot be an optional parameter.
+cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11 Classes cannot be used as objects (arkts-no-classes-as-obj)
+cyltabbar/src/main/ets/CYLLocalization.ets:38:49 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:63:47 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:64:36 'getStringSync' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:98:3 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:166:10 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:178:10 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:215:10 'pushUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:215:3 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:224:24 'getStateByUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:226:12 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:229:12 'pushUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:229:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:244:26 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:245:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:246:25 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:249:9 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLThemeManager.ets:164:18 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLThemeManager.ets:165:19 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:132:31 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:136:31 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:154:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:155:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:160:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:161:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:162:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:189:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:190:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:37:12 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:41:19 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:46:19 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:51:12 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:65:12 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:70:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:71:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:77:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:78:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:80:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/entryability/EntryAbility.ets:27:7 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/entryability/EntryAbility.ets:98:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/AnimatedItemEnd.ets:45:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/AnotherTabBar.ets:90:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/BadgeTags.ets:99:39 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/ConfigurationDemo.ets:126:63 'back' has been deprecated.
+entry/src/main/ets/pages/ConfigurationDemo.ets:169:65 'back' has been deprecated.
+entry/src/main/ets/pages/ConfigurationDemo.ets:58:27 'getParams' has been deprecated.
+entry/src/main/ets/pages/ConfigurationDemo.ets:64:77 'getContext' has been deprecated.
+entry/src/main/ets/pages/ConfigurationFailures.ets:110:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/ContentInset.ets:39:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/DefaultTint.ets:65:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/Gallery.ets:20:7 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Gallery.ets:22:7 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Gallery.ets:24:7 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Gallery.ets:44:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/GalleryScene.ets:129:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/Index.ets:318:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Index.ets:322:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Index.ets:370:5 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Index.ets:810:11 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/Index.ets:827:9 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/LiquidGlassDock.ets:70:14 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/LiquidGlassDock.ets:71:35 'back' has been deprecated.
+entry/src/main/ets/pages/ParityBatch1.ets:99:14 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/ParityBatch2.ets:16:83 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/PopPushDemo.ets:42:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/RemoteConfigDemo.ets:144:28 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/RemoteConfigDemo.ets:173:27 'getParams' has been deprecated.
+entry/src/main/ets/pages/RemoteConfigDemo.ets:188:23 'getContext' has been deprecated.
+entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:139:21 'getContext' has been deprecated.
+entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:231:21 'getContext' has been deprecated.
+entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:269:75 'getContext' has been deprecated.
+entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:275:30 Function may throw exceptions. Special handling is required.
+entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:319:21 'getContext' has been deprecated.
+entry/src/main/ets/pages/ResourceMissing.ets:79:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/RiveAndPag.ets:79:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/RiveColors.ets:56:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/SystemTabs.ets:48:12 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.
+entry/src/main/ets/pages/TextPage.ets:66:14 The current component id "cyl-back" is duplicate with entry/src/main/ets/pages/TextPage.ets:33:14.

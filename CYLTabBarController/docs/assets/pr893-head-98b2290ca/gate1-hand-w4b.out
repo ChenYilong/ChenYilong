@@ -1,0 +1,8 @@
+start ability successfully.
+W4 item box (493, 1676, 823, 1830) log 'no drag yet'
+W4 nodes inside the item (before): [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 control drag, after: log 'end 57, 17; endWithCancel 57, 17, cancelled false' inside: [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 during the finger is down: log 'move 50, 15' inside: [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830))] item box ('', (493, 1676, 823, 1830))
+W4 after HOME and return: ids visible ['cyl-all-p4-drag-item', 'cyl-all-p4-veto', 'cyl-all-p4-drag-log']
+W4 after the cancelled drag: log 'end 57, 17; endWithCancel 57, 17, cancelled false' inside: [] item box ('', (493, 1676, 823, 1830))
+saved <LOGS>\r33-shots\harmonyos-893-w4-cancelled-dragmovesview-98b2290ca.png (2367, 493) 163040 bytes

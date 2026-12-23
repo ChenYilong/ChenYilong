@@ -1,0 +1,7 @@
+flood 0
+cold start first page s 2.5
+{'round': 1, 'steps': [('city', 'shown', 1.1), ('message', 'shown', 1.1), ('me', 'shown', 1.1), ('message', 'shown', 1.5), ('city', 'shown', 1.1)], 'new': [], 'reasons': []}
+{'round': 2, 'steps': [('city', 'shown', 1.0), ('message', 'shown', 1.0), ('me', 'shown', 1.0), ('message', 'shown', 1.0), ('city', 'shown', 1.0)], 'new': [], 'reasons': []}
+{'round': 3, 'steps': [('city', 'shown', 1.1), ('message', 'shown', 1.2), ('me', 'shown', 1.1), ('message', 'shown', 1.2), ('city', 'shown', 1.2)], 'new': [], 'reasons': []}
+{'round': 4, 'steps': [('city', 'shown', 1.2), ('message', 'shown', 1.1), ('me', 'shown', 1.2), ('message', 'shown', 1.1), ('city', 'shown', 1.1)], 'new': [], 'reasons': []}
+{'round': 5, 'steps': [('city', 'shown', 1.1), ('message', 'shown', 1.1), ('me', 'shown', 1.1), ('message', 'shown', 1.2), ('city', 'shown', 1.1)], 'new': [], 'reasons': []}

@@ -1,0 +1,73 @@
+cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30 Function may throw exceptions. Special handling is required.
+cylbadge/src/main/ets/CYLBadge.ets:385:7 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:390:7 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:400:9 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:405:15 'animateTo' has been deprecated.
+cylbadge/src/main/ets/CYLBadge.ets:425:9 'animateTo' has been deprecated.
+cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1197:22 The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81 'getMediaContentSync' has been deprecated.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5 Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12 'getContext' has been deprecated.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9 The (at)Prop property 'tagWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9 The (at)Prop property 'tagHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9 The (at)Prop property 'cellWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9 The (at)Prop property 'cellHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9 The (at)Prop property 'cellWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9 The (at)Prop property 'cellHeight' cannot be an optional parameter.
+cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11 Classes cannot be used as objects (arkts-no-classes-as-obj)
+cyltabbar/src/main/ets/CYLLocalization.ets:38:49 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:63:47 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:64:36 'getStringSync' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets:98:3 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:166:10 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:178:10 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:215:10 'pushUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:215:3 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:224:24 'getStateByUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:226:12 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:229:12 'pushUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets:229:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:244:26 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:245:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:246:25 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:249:9 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLThemeManager.ets:164:18 Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLThemeManager.ets:165:19 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/CYLAnimatedItemFallback.test.ets:25:114 'createModuleContext' has been deprecated.
+entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets:6:16 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:13:18 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:14:23 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:18:11 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:19:11 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:26:27 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:30:16 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:35:27 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets:37:9 Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/testability/pages/Index.ets:58:91 'createModuleContext' has been deprecated.
+entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ets:13:11 Function may throw exceptions. Special handling is required.

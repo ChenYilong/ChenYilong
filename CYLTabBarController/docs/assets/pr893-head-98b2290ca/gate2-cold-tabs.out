@@ -1,0 +1,34 @@
+flood 0 before city
+{'tab': 'city', 'run': 1, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 2, 'first_page_s': 1.6, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 3, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 4, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.4, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 5, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 0.9, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 6, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 7, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 8, 'first_page_s': 2.2, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 9, 'first_page_s': 1.8, 'switch_ok': 'yes', 'switch_s': 1.8, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'city', 'run': 10, 'first_page_s': 2.8, 'switch_ok': 'yes', 'switch_s': 2.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+flood 0 before message
+{'tab': 'message', 'run': 1, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 2, 'first_page_s': 1.6, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 3, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 4, 'first_page_s': 1.4, 'switch_ok': 'yes', 'switch_s': 0.9, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 5, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 0.9, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 6, 'first_page_s': 1.6, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 7, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 8, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 9, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.3, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'message', 'run': 10, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+flood 0 before me
+{'tab': 'me', 'run': 1, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 2, 'first_page_s': 2.3, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 3, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 4, 'first_page_s': 1.4, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 5, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 6, 'first_page_s': 2.0, 'switch_ok': 'yes', 'switch_s': 1.1, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 7, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 0.9, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 8, 'first_page_s': 1.5, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 9, 'first_page_s': 1.6, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+{'tab': 'me', 'run': 10, 'first_page_s': 1.7, 'switch_ok': 'yes', 'switch_s': 1.0, 'new': [], 'reasons': [], 'note': 'probe visible before tap: False; '}
+flood 0 end

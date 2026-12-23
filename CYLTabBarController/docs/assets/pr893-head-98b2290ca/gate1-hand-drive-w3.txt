@@ -1,0 +1,12 @@
+(run 16:28 to 16:29 NZDT, hand.py w3(); console transcript; t = tool time since the Start tap, one layout dump takes about 1.3 s)
+W3 idle: readout 'tick -' countdown item text ''
+W3 after Read (idle): readout 'state 0, left 0' item ''
+W3 t=  2.5s readout 'state 1, left 4' item ''
+W3 t=  3.8s readout 'state 1, left 3' item ''
+W3 t=  5.1s readout 'state 1, left 2' item ''
+W3 t=  6.5s readout 'state 1, left 1' item ''
+W3 t=  8.2s readout 'state 2, left 0' item ''
+W3 finished after Read: readout 'state 2, left 0' item ''
+W3 after Reset: readout 'state 0, left 0' item ''
+W3 after Reset then Read: readout 'state 0, left 0' item ''
+saved harmonyos-893-w3-countdown-reset-98b2290ca.png

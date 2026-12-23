@@ -1,0 +1,96 @@
+TAP version 13
+# (node:47172) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLConfigurationBadges.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a number becomes its text, a whole number without a fraction
+ok 1 - a number becomes its text, a whole number without a fraction
+  ---
+  duration_ms: 1.8323
+  type: 'test'
+  ...
+# Subtest: the value wins over the value inside the attributes and keeps the style
+ok 2 - the value wins over the value inside the attributes and keeps the style
+  ---
+  duration_ms: 0.9921
+  type: 'test'
+  ...
+# Subtest: the skin badge keys: the skin first, then the top level
+ok 3 - the skin badge keys: the skin first, then the top level
+  ---
+  duration_ms: 0.2084
+  type: 'test'
+  ...
+# Subtest: the tab style goes over the skin look
+ok 4 - the tab style goes over the skin look
+  ---
+  duration_ms: 0.6319
+  type: 'test'
+  ...
+# Subtest: the top-level animation: a name in any case or its number; unknown is undefined
+ok 5 - the top-level animation: a name in any case or its number; unknown is undefined
+  ---
+  duration_ms: 0.4482
+  type: 'test'
+  ...
+# Subtest: invalid styles: attributes that are not a dictionary are ignored, unreadable values keep the default
+ok 6 - invalid styles: attributes that are not a dictionary are ignored, unreadable values keep the default
+  ---
+  duration_ms: 19.2549
+  type: 'test'
+  ...
+# Subtest: the sample configuration carries the badges of every format
+ok 7 - the sample configuration carries the badges of every format
+  ---
+  duration_ms: 9.2228
+  type: 'test'
+  ...
+# (node:9492) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cyltabbar/src/main/ets/CYLGIFImagePlayback.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a GIF path is recognized before its query
+ok 8 - a GIF path is recognized before its query
+  ---
+  duration_ms: 2.8523
+  type: 'test'
+  ...
+# Subtest: the duration adds the delays, 100 ms for a missing one
+ok 9 - the duration adds the delays, 100 ms for a missing one
+  ---
+  duration_ms: 0.8504
+  type: 'test'
+  ...
+# Subtest: a GIF image rests, plays one pass per play, then rests
+ok 10 - a GIF image rests, plays one pass per play, then rests
+  ---
+  duration_ms: 0.5274
+  type: 'test'
+  ...
+# Subtest: looping repeats the selected GIF image, and off rests them all
+ok 11 - looping repeats the selected GIF image, and off rests them all
+  ---
+  duration_ms: 0.3331
+  type: 'test'
+  ...
+# Subtest: CYLTabBarController.ets: icons are not tinted with Image.fillColor
+ok 12 - CYLTabBarController.ets: icons are not tinted with Image.fillColor
+  ---
+  duration_ms: 62.9888
+  type: 'test'
+  ...
+# Subtest: CYLAnimatedItemView.ets: icons are not tinted with Image.fillColor
+ok 13 - CYLAnimatedItemView.ets: icons are not tinted with Image.fillColor
+  ---
+  duration_ms: 2.1599
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 397.1589

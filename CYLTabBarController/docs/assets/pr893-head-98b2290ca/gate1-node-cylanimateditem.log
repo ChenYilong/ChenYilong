@@ -1,0 +1,1390 @@
+TAP version 13
+# (node:44104) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemTypes.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: with an icon the badge is on the icon slot, with or without a title
+ok 1 - with an icon the badge is on the icon slot, with or without a title
+  ---
+  duration_ms: 1.6759
+  type: 'test'
+  ...
+# Subtest: with no icon the badge is on the title
+ok 2 - with no icon the badge is on the title
+  ---
+  duration_ms: 0.1951
+  type: 'test'
+  ...
+# Subtest: neither icon nor title, or a divider: no badge
+ok 3 - neither icon nor title, or a divider: no badge
+  ---
+  duration_ms: 0.163
+  type: 'test'
+  ...
+# (node:48096) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemColors.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: built-ins: names of the SDK colors and the iOS probe constants, light and dark
+ok 4 - built-ins: names of the SDK colors and the iOS probe constants, light and dark
+  ---
+  duration_ms: 37.1772
+  type: 'test'
+  ...
+# Subtest: state color: item explicit > stack explicit > built-in, per state, each property on its own
+ok 5 - state color: item explicit > stack explicit > built-in, per state, each property on its own
+  ---
+  duration_ms: 0.911
+  type: 'test'
+  ...
+# Subtest: the built-in divider and an explicit icon color: alpha 0.6 and the constant
+ok 6 - the built-in divider and an explicit icon color: alpha 0.6 and the constant
+  ---
+  duration_ms: 0.6366
+  type: 'test'
+  ...
+# Subtest: contrast helper: black on white is 21:1, same color 1:1
+ok 7 - contrast helper: black on white is 21:1, same color 1:1
+  ---
+  duration_ms: 1.1359
+  type: 'test'
+  ...
+# Subtest: stack: item defaults and the stack level of title / disabled / rendering mode
+ok 8 - stack: item defaults and the stack level of title / disabled / rendering mode
+  ---
+  duration_ms: 299.5167
+  type: 'test'
+  ...
+# (node:46944) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemColorCount.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: fixtures: the camera Lottie is one color; multi-color, gradient and image-asset files are multi-color
+ok 9 - fixtures: the camera Lottie is one color; multi-color, gradient and image-asset files are multi-color
+  ---
+  duration_ms: 302.5923
+  type: 'test'
+  ...
+# Subtest: Lottie: distinct fill and stroke colors, static and keyframes; tolerance +-2/255; alpha ignored; transparent skipped
+ok 10 - Lottie: distinct fill and stroke colors, static and keyframes; tolerance +-2/255; alpha ignored; transparent skipped
+  ---
+  duration_ms: 1.0939
+  type: 'test'
+  ...
+# Subtest: Lottie: a parse failure is unknown (the original colors stay)
+ok 11 - Lottie: a parse failure is unknown (the original colors stay)
+  ---
+  duration_ms: 0.6936
+  type: 'test'
+  ...
+# Subtest: GIF: one 4-bit bucket with >= 98 % of the visible pixels is one color
+ok 12 - GIF: one 4-bit bucket with >= 98 % of the visible pixels is one color
+  ---
+  duration_ms: 0.5761
+  type: 'test'
+  ...
+# Subtest: GIF: pixels with alpha < 0.1 are ignored; no visible pixel is unknown
+ok 13 - GIF: pixels with alpha < 0.1 are ignored; no visible pixel is unknown
+  ---
+  duration_ms: 0.2164
+  type: 'test'
+  ...
+# Subtest: GIF: premultiplied pixels are un-premultiplied first (a half-transparent red edge is red, not dark red)
+ok 14 - GIF: premultiplied pixels are un-premultiplied first (a half-transparent red edge is red, not dark red)
+  ---
+  duration_ms: 0.1416
+  type: 'test'
+  ...
+# Subtest: detectable types and the cache
+ok 15 - detectable types and the cache
+  ---
+  duration_ms: 0.3319
+  type: 'test'
+  ...
+# Subtest: static image: alwaysTemplate tints, alwaysOriginal never, automatic only a one-color image
+ok 16 - static image: alwaysTemplate tints, alwaysOriginal never, automatic only a one-color image
+  ---
+  duration_ms: 0.2708
+  type: 'test'
+  ...
+# (node:18980) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemColors.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: hex colors with and without alpha, with and without \#
+ok 17 - hex colors with and without alpha, with and without \#
+  ---
+  duration_ms: 9.493
+  type: 'test'
+  ...
+# Subtest: ARGB integers as Rive color properties take them
+ok 18 - ARGB integers as Rive color properties take them
+  ---
+  duration_ms: 1.0113
+  type: 'test'
+  ...
+# Subtest: a glass tint: alpha x 0.75; alpha 0 (clear) is the default frosted tint, as an unset color
+ok 19 - a glass tint: alpha x 0.75; alpha 0 (clear) is the default frosted tint, as an unset color
+  ---
+  duration_ms: 0.5336
+  type: 'test'
+  ...
+# Subtest: tint colors: \#RRGGBB / \#RRGGBBAA to ArkUI \#AARRGGBB
+ok 20 - tint colors: \#RRGGBB / \#RRGGBBAA to ArkUI \#AARRGGBB
+  ---
+  duration_ms: 0.3138
+  type: 'test'
+  ...
+# Subtest: tint resolution table: state x tint kind x explicit selected color x dark
+ok 21 - tint resolution table: state x tint kind x explicit selected color x dark
+  ---
+  duration_ms: 1.4732
+  type: 'test'
+  ...
+# Subtest: a fixed tint on a SELECTED item yields only to an EXPLICIT selected icon color, never to the built-in selected color
+ok 22 - a fixed tint on a SELECTED item yields only to an EXPLICIT selected icon color, never to the built-in selected color
+  ---
+  duration_ms: 0.2424
+  type: 'test'
+  ...
+# Subtest: rendering mode automatic x oneColor with no tint = icon
+ok 23 - rendering mode automatic x oneColor with no tint = icon
+  ---
+  duration_ms: 0.2714
+  type: 'test'
+  ...
+# Subtest: rendering mode automatic x multiColor with no tint = none
+ok 24 - rendering mode automatic x multiColor with no tint = none
+  ---
+  duration_ms: 0.1323
+  type: 'test'
+  ...
+# Subtest: rendering mode automatic x unknown with no tint = none
+ok 25 - rendering mode automatic x unknown with no tint = none
+  ---
+  duration_ms: 0.4199
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysTemplate x oneColor with no tint = icon
+ok 26 - rendering mode alwaysTemplate x oneColor with no tint = icon
+  ---
+  duration_ms: 0.6541
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysTemplate x multiColor with no tint = icon
+ok 27 - rendering mode alwaysTemplate x multiColor with no tint = icon
+  ---
+  duration_ms: 0.1247
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysTemplate x unknown with no tint = icon
+ok 28 - rendering mode alwaysTemplate x unknown with no tint = icon
+  ---
+  duration_ms: 0.0698
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysOriginal x oneColor with no tint = none
+ok 29 - rendering mode alwaysOriginal x oneColor with no tint = none
+  ---
+  duration_ms: 0.0736
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysOriginal x multiColor with no tint = none
+ok 30 - rendering mode alwaysOriginal x multiColor with no tint = none
+  ---
+  duration_ms: 0.056
+  type: 'test'
+  ...
+# Subtest: rendering mode alwaysOriginal x unknown with no tint = none
+ok 31 - rendering mode alwaysOriginal x unknown with no tint = none
+  ---
+  duration_ms: 0.1811
+  type: 'test'
+  ...
+# Subtest: rendering mode bogus x oneColor with no tint = icon
+ok 32 - rendering mode bogus x oneColor with no tint = icon
+  ---
+  duration_ms: 0.0799
+  type: 'test'
+  ...
+# Subtest: rendering mode (empty) x multiColor with no tint = none
+ok 33 - rendering mode (empty) x multiColor with no tint = none
+  ---
+  duration_ms: 0.0535
+  type: 'test'
+  ...
+# Subtest: an explicit tint always wins over the rendering mode
+ok 34 - an explicit tint always wins over the rendering mode
+  ---
+  duration_ms: 0.3304
+  type: 'test'
+  ...
+# Subtest: effective rendering mode: item (not automatic) > URL option > stack > automatic
+ok 35 - effective rendering mode: item (not automatic) > URL option > stack > automatic
+  ---
+  duration_ms: 0.1498
+  type: 'test'
+  ...
+# Subtest: a fixed tint without a valid dark tint: dark mode keeps the fixed color; 8-digit hex is \#RRGGBBAA
+ok 36 - a fixed tint without a valid dark tint: dark mode keeps the fixed color; 8-digit hex is \#RRGGBBAA
+  ---
+  duration_ms: 0.1416
+  type: 'test'
+  ...
+# Subtest: "title" ignores the dark tint
+ok 37 - "title" ignores the dark tint
+  ---
+  duration_ms: 0.0787
+  type: 'test'
+  ...
+# Subtest: a set property overrides the same source option, each on its own; unset uses the option
+ok 38 - a set property overrides the same source option, each on its own; unset uses the option
+  ---
+  duration_ms: 0.1346
+  type: 'test'
+  ...
+# (node:47004) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemControllerLink.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the empty closures do nothing and return undefined
+ok 39 - the empty closures do nothing and return undefined
+  ---
+  duration_ms: 1.4389
+  type: 'test'
+  ...
+# Subtest: attach installs the seven closures in the controller
+ok 40 - attach installs the seven closures in the controller
+  ---
+  duration_ms: 1.1375
+  type: 'test'
+  ...
+# Subtest: attach then detach: the seven members are the empty closures again and the readout is reset (resetAnimation, then noteCountdown(0, 0))
+ok 41 - attach then detach: the seven members are the empty closures again and the readout is reset (resetAnimation, then noteCountdown(0, 0))
+  ---
+  duration_ms: 0.4438
+  type: 'test'
+  ...
+# Subtest: a late teardown of the first item does not detach a second item that attached the same controller
+ok 42 - a late teardown of the first item does not detach a second item that attached the same controller
+  ---
+  duration_ms: 0.3431
+  type: 'test'
+  ...
+# Subtest: the controller the closures were installed on is detached, not the one the item holds at teardown
+ok 43 - the controller the closures were installed on is detached, not the one the item holds at teardown
+  ---
+  duration_ms: 0.3593
+  type: 'test'
+  ...
+# Subtest: a detach before any attach does not throw, and a repeated detach leaves the closures another item installed in between
+ok 44 - a detach before any attach does not throw, and a repeated detach leaves the closures another item installed in between
+  ---
+  duration_ms: 0.2772
+  type: 'test'
+  ...
+# Subtest: only the members another item replaced are kept, and the readout stays with the owner of the restart closure
+ok 45 - only the members another item replaced are kept, and the readout stays with the owner of the restart closure
+  ---
+  duration_ms: 0.5564
+  type: 'test'
+  ...
+# Subtest: an item whose controller only got the countdown closures (no playback attach) detaches those
+ok 46 - an item whose controller only got the countdown closures (no playback attach) detaches those
+  ---
+  duration_ms: 0.1879
+  type: 'test'
+  ...
+# Subtest: a controller that only got the playback closures (no countdown attach) detaches those
+ok 47 - a controller that only got the playback closures (no countdown attach) detaches those
+  ---
+  duration_ms: 0.3495
+  type: 'test'
+  ...
+# Subtest: a second detach does nothing even when the controller holds the first detach's closures again
+ok 48 - a second detach does nothing even when the controller holds the first detach's closures again
+  ---
+  duration_ms: 0.474
+  type: 'test'
+  ...
+# Subtest: playback on one controller, then countdown on another: the second attach does not move the first, detach acts on the second
+ok 49 - playback on one controller, then countdown on another: the second attach does not move the first, detach acts on the second
+  ---
+  duration_ms: 0.4344
+  type: 'test'
+  ...
+# Subtest: countdown on one controller, then playback on another: the second attach does not move the first, detach acts on the second
+ok 50 - countdown on one controller, then playback on another: the second attach does not move the first, detach acts on the second
+  ---
+  duration_ms: 0.239
+  type: 'test'
+  ...
+# (node:44388) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemCountdown.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the text replaces %d and %ld
+ok 51 - the text replaces %d and %ld
+  ---
+  duration_ms: 1.1364
+  type: 'test'
+  ...
+# Subtest: the seconds spent in the background count (issue \#1)
+ok 52 - the seconds spent in the background count (issue \#1)
+  ---
+  duration_ms: 1.4466
+  type: 'test'
+  ...
+# Subtest: it ticks once per second and finishes exactly
+ok 53 - it ticks once per second and finishes exactly
+  ---
+  duration_ms: 0.2407
+  type: 'test'
+  ...
+# Subtest: a clock set back to before the start, or far past the end, closes the countdown
+ok 54 - a clock set back to before the start, or far past the end, closes the countdown
+  ---
+  duration_ms: 0.369
+  type: 'test'
+  ...
+# Subtest: a reset is not a finish
+ok 55 - a reset is not a finish
+  ---
+  duration_ms: 0.29
+  type: 'test'
+  ...
+# Subtest: a cached countdown is taken up again, with no start callback
+ok 56 - a cached countdown is taken up again, with no start callback
+  ---
+  duration_ms: 0.4721
+  type: 'test'
+  ...
+# Subtest: an expired, finished, reset or future cache is not taken up
+ok 57 - an expired, finished, reset or future cache is not taken up
+  ---
+  duration_ms: 0.4452
+  type: 'test'
+  ...
+# Subtest: one width for every title
+ok 58 - one width for every title
+  ---
+  duration_ms: 0.5107
+  type: 'test'
+  ...
+# (node:57088) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemDragState.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a drag begins when enabled and not vetoed
+ok 59 - a drag begins when enabled and not vetoed
+  ---
+  duration_ms: 2.5356
+  type: 'test'
+  ...
+# Subtest: a veto, a non-true answer and a throwing veto stop the drag
+ok 60 - a veto, a non-true answer and a throwing veto stop the drag
+  ---
+  duration_ms: 0.3023
+  type: 'test'
+  ...
+# Subtest: an end is reported once, for an active drag only
+ok 61 - an end is reported once, for an active drag only
+  ---
+  duration_ms: 0.272
+  type: 'test'
+  ...
+# Subtest: a cancelled end has the last translation of the drag, as iOS
+ok 62 - a cancelled end has the last translation of the drag, as iOS
+  ---
+  duration_ms: 1.2468
+  type: 'test'
+  ...
+# Subtest: end(): a normal end reports the event translation, a cancelled end the last translation seen
+ok 63 - end(): a normal end reports the event translation, a cancelled end the last translation seen
+  ---
+  duration_ms: 0.3951
+  type: 'test'
+  ...
+# Subtest: end(): a cancel straight after begin() reports 0, 0; a vetoed or disabled drag reports nothing
+ok 64 - end(): a cancel straight after begin() reports 0, 0; a vetoed or disabled drag reports nothing
+  ---
+  duration_ms: 0.1866
+  type: 'test'
+  ...
+# Subtest: end(): moves after a drag ended (no drag) do not change what a late cancel reports
+ok 65 - end(): moves after a drag ended (no drag) do not change what a late cancel reports
+  ---
+  duration_ms: 0.1997
+  type: 'test'
+  ...
+# Subtest: the gesture handlers report what end() returns
+ok 66 - the gesture handlers report what end() returns
+  ---
+  duration_ms: 0.5613
+  type: 'test'
+  ...
+# Subtest: the item uses the state, the veto and the cancel callback
+ok 67 - the item uses the state, the veto and the cancel callback
+  ---
+  duration_ms: 1.9351
+  type: 'test'
+  ...
+# (node:14908) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemGIFTiming.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a GIF has its trailer only when its last byte is 0x3B
+ok 68 - a GIF has its trailer only when its last byte is 0x3B
+  ---
+  duration_ms: 1.0811
+  type: 'test'
+  ...
+# Subtest: a truncated GIF drops its incomplete last frame but keeps one
+ok 69 - a truncated GIF drops its incomplete last frame but keeps one
+  ---
+  duration_ms: 0.2472
+  type: 'test'
+  ...
+# Subtest: the cache file name is stable for a URL and a size
+ok 70 - the cache file name is stable for a URL and a size
+  ---
+  duration_ms: 0.4592
+  type: 'test'
+  ...
+# (node:48356) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemLayout.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the accessory side falls back to 18
+ok 71 - the accessory side falls back to 18
+  ---
+  duration_ms: 4.1054
+  type: 'test'
+  ...
+# Subtest: the padding adds the insets to the fixed padding; bad insets count as 0
+ok 72 - the padding adds the insets to the fixed padding; bad insets count as 0
+  ---
+  duration_ms: 1.7707
+  type: 'test'
+  ...
+# Subtest: only Leading is leading
+ok 73 - only Leading is leading
+  ---
+  duration_ms: 0.3854
+  type: 'test'
+  ...
+# Subtest: the alignment prop is typed 0 | 1, the class values have that type, the fallback for other numbers stays
+ok 74 - the alignment prop is typed 0 | 1, the class values have that type, the fallback for other numbers stays
+  ---
+  duration_ms: 0.7113
+  type: 'test'
+  ...
+# Subtest: a drag moves the view only while dragging and only when it moves
+ok 75 - a drag moves the view only while dragging and only when it moves
+  ---
+  duration_ms: 0.1849
+  type: 'test'
+  ...
+# Subtest: the item has the props and uses the rules
+ok 76 - the item has the props and uses the rules
+  ---
+  duration_ms: 1.037
+  type: 'test'
+  ...
+# Subtest: only a drag that moves the view writes state, and a cancelled drag springs back too
+ok 77 - only a drag that moves the view writes state, and a cancelled drag springs back too
+  ---
+  duration_ms: 0.7263
+  type: 'test'
+  ...
+# Subtest: a new drag starts at 0, not at the offset of the last drag
+ok 78 - a new drag starts at 0, not at the offset of the last drag
+  ---
+  duration_ms: 0.3737
+  type: 'test'
+  ...
+# Subtest: the vertical axis keeps the group centered vertically and moves it to the leading edge horizontally
+ok 79 - the vertical axis keeps the group centered vertically and moves it to the leading edge horizontally
+  ---
+  duration_ms: 2.3787
+  type: 'test'
+  ...
+# Subtest: a vertical item takes the width of its parent, so Center and Leading differ in a wide slot (emulator: a Column Flex is content-wide otherwise)
+ok 80 - a vertical item takes the width of its parent, so Center and Leading differ in a wide slot (emulator: a Column Flex is content-wide otherwise)
+  ---
+  duration_ms: 0.6066
+  type: 'test'
+  ...
+# (node:22548) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemMissing.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the four reasons are the strings every platform uses
+ok 81 - the four reasons are the strings every platform uses
+  ---
+  duration_ms: 8.8639
+  type: 'test'
+  ...
+# Subtest: the resource is the file as configured, without the \# options
+ok 82 - the resource is the file as configured, without the \# options
+  ---
+  duration_ms: 0.2779
+  type: 'test'
+  ...
+# Subtest: the reporter calls the item callback and the global listener once per resource
+ok 83 - the reporter calls the item callback and the global listener once per resource
+  ---
+  duration_ms: 2.2614
+  type: 'test'
+  ...
+# Subtest: a throwing callback does not stop the listener, and no callback is fine
+ok 84 - a throwing callback does not stop the listener, and no callback is fine
+  ---
+  duration_ms: 0.4563
+  type: 'test'
+  ...
+# (node:41292) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemPauseState.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a host pause and resume: one event each, none when nothing changes
+ok 85 - a host pause and resume: one event each, none when nothing changes
+  ---
+  duration_ms: 1.6295
+  type: 'test'
+  ...
+# Subtest: the scroll pause alone posts what it posted before
+ok 86 - the scroll pause alone posts what it posted before
+  ---
+  duration_ms: 0.3404
+  type: 'test'
+  ...
+# Subtest: a host pause survives the end of a scroll (host first)
+ok 87 - a host pause survives the end of a scroll (host first)
+  ---
+  duration_ms: 0.2077
+  type: 'test'
+  ...
+# Subtest: a host pause survives the end of a scroll (scroll first)
+ok 88 - a host pause survives the end of a scroll (scroll first)
+  ---
+  duration_ms: 0.1484
+  type: 'test'
+  ...
+# Subtest: a host resume does not play an item in a scroll that still runs
+ok 89 - a host resume does not play an item in a scroll that still runs
+  ---
+  duration_ms: 0.1482
+  type: 'test'
+  ...
+# Subtest: playing from the start ends the host pause and not the scroll pause
+ok 90 - playing from the start ends the host pause and not the scroll pause
+  ---
+  duration_ms: 0.1874
+  type: 'test'
+  ...
+# Subtest: a paused timed player draws nothing, is still playing, and continues from the same frame
+ok 91 - a paused timed player draws nothing, is still playing, and continues from the same frame
+  ---
+  duration_ms: 1.064
+  type: 'test'
+  ...
+# Subtest: a pause does not start a player that was stopped
+ok 92 - a pause does not start a player that was stopped
+  ---
+  duration_ms: 0.2553
+  type: 'test'
+  ...
+# Subtest: the view: the controller reaches the host pause, the scroll observer the scroll pause, and the engine gets speed 0 for either
+ok 93 - the view: the controller reaches the host pause, the scroll observer the scroll pause, and the engine gets speed 0 for either
+  ---
+  duration_ms: 1.3989
+  type: 'test'
+  ...
+# (node:35452) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemPlayer.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a timed player plays one pass at its speed, then ends once
+ok 94 - a timed player plays one pass at its speed, then ends once
+  ---
+  duration_ms: 10.1361
+  type: 'test'
+  ...
+# Subtest: a looping timed player wraps around and never ends; stopAtProgress clamps
+ok 95 - a looping timed player wraps around and never ends; stopAtProgress clamps
+  ---
+  duration_ms: 1.9162
+  type: 'test'
+  ...
+# Subtest: default rules: selected plays, unselected rests at 0, a restart plays, speed and loop apply
+ok 96 - default rules: selected plays, unselected rests at 0, a restart plays, speed and loop apply
+  ---
+  duration_ms: 1.7911
+  type: 'test'
+  ...
+# Subtest: the binding hands the player out, reports it loaded, forwards its end, and releases it
+ok 97 - the binding hands the player out, reports it loaded, forwards its end, and releases it
+  ---
+  duration_ms: 0.8947
+  type: 'test'
+  ...
+# Subtest: the binding passes the reason of a failure to the host, undefined when the engine gives none
+ok 98 - the binding passes the reason of a failure to the host, undefined when the engine gives none
+  ---
+  duration_ms: 0.5234
+  type: 'test'
+  ...
+# Subtest: a host that drives the player itself gets it untouched
+ok 99 - a host that drives the player itself gets it untouched
+  ---
+  duration_ms: 0.5357
+  type: 'test'
+  ...
+# Subtest: GIF timing: default delays, the frame at a progress, the last frame at 1
+ok 100 - GIF timing: default delays, the frame at a progress, the last frame at 1
+  ---
+  duration_ms: 0.6276
+  type: 'test'
+  ...
+# Subtest: GIF timing: a delay of 10 ms or less shows for 100 ms, as browsers and the iOS / Android engines do
+ok 101 - GIF timing: a delay of 10 ms or less shows for 100 ms, as browsers and the iOS / Android engines do
+  ---
+  duration_ms: 0.1645
+  type: 'test'
+  ...
+# Subtest: playback speed 0 (paused by scrolling) holds the frame; resuming continues at the item speed
+ok 102 - playback speed 0 (paused by scrolling) holds the frame; resuming continues at the item speed
+  ---
+  duration_ms: 1.5516
+  type: 'test'
+  ...
+# Subtest: a player attached while paused does not advance until resumed
+ok 103 - a player attached while paused does not advance until resumed
+  ---
+  duration_ms: 1.8003
+  type: 'test'
+  ...
+# Subtest: a hold command stops the player at its progress (stopAnimation, showAnimationLastFrame); a restart wins over a hold in the same update
+ok 104 - a hold command stops the player at its progress (stopAnimation, showAnimationLastFrame); a restart wins over a hold in the same update
+  ---
+  duration_ms: 0.5544
+  type: 'test'
+  ...
+# Subtest: the resting progress goes through the same clamp: NaN gives 0 once, Infinity gives 1
+ok 105 - the resting progress goes through the same clamp: NaN gives 0 once, Infinity gives 1
+  ---
+  duration_ms: 0.4045
+  type: 'test'
+  ...
+# Subtest: the clamp helper is not exported by the package index
+ok 106 - the clamp helper is not exported by the package index
+  ---
+  duration_ms: 99.4911
+  type: 'test'
+  ...
+# Subtest: stopAnimation holds on the resting progress, showAnimationLastFrame on 1 (iOS)
+ok 107 - stopAnimation holds on the resting progress, showAnimationLastFrame on 1 (iOS)
+  ---
+  duration_ms: 0.35
+  type: 'test'
+  ...
+# Subtest: the item and the controller have the stop and last-frame commands
+ok 108 - the item and the controller have the stop and last-frame commands
+  ---
+  duration_ms: 72.3324
+  type: 'test'
+  ...
+# (node:47756) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemReadout.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: loaded, failed and a new file
+ok 109 - loaded, failed and a new file
+  ---
+  duration_ms: 2.0957
+  type: 'test'
+  ...
+# Subtest: the countdown is copied; only a running one has seconds left
+ok 110 - the countdown is copied; only a running one has seconds left
+  ---
+  duration_ms: 0.4115
+  type: 'test'
+  ...
+# Subtest: the item feeds the readout and the controller exposes it
+ok 111 - the item feeds the readout and the controller exposes it
+  ---
+  duration_ms: 1.2582
+  type: 'test'
+  ...
+# Subtest: a second file after a failed one: noteFailed, then resetAnimation, then noteLoaded
+ok 112 - a second file after a failed one: noteFailed, then resetAnimation, then noteLoaded
+  ---
+  duration_ms: 0.7353
+  type: 'test'
+  ...
+# Subtest: the field is internal (cylReadout), only the five getters are public
+ok 113 - the field is internal (cylReadout), only the five getters are public
+  ---
+  duration_ms: 0.8687
+  type: 'test'
+  ...
+# Subtest: attaching a controller resets its readout before the countdown takes up a cached one
+ok 114 - attaching a controller resets its readout before the countdown takes up a cached one
+  ---
+  duration_ms: 0.3193
+  type: 'test'
+  ...
+# Subtest: the item installs its closures through the link and detaches through it after the didStop event (the behaviour is in CYLAnimatedItemControllerLink.test.mjs)
+ok 115 - the item installs its closures through the link and detaches through it after the didStop event (the behaviour is in CYLAnimatedItemControllerLink.test.mjs)
+  ---
+  duration_ms: 1.3054
+  type: 'test'
+  ...
+# Subtest: the view: the controller class implements the target, every default is the matching empty closure, the link is per item
+ok 116 - the view: the controller class implements the target, every default is the matching empty closure, the link is per item
+  ---
+  duration_ms: 1.5393
+  type: 'test'
+  ...
+# (node:56620) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemResources.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a sys.symbol resource is recognized by its type, as logged on the emulator
+ok 117 - a sys.symbol resource is recognized by its type, as logged on the emulator
+  ---
+  duration_ms: 1.9439
+  type: 'test'
+  ...
+# (node:33772) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/svga/CYLSVGADecoder.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the SVGA engine is picked by extension
+ok 118 - the SVGA engine is picked by extension
+  ---
+  duration_ms: 1.7362
+  type: 'test'
+  ...
+# Subtest: decodes params, images and sprites
+ok 119 - decodes params, images and sprites
+  ---
+  duration_ms: 2.5017
+  type: 'test'
+  ...
+# Subtest: decodes frames as SVGAPlayer draws them
+ok 120 - decodes frames as SVGAPlayer draws them
+  ---
+  duration_ms: 1.4193
+  type: 'test'
+  ...
+# Subtest: maps progress to frames
+ok 121 - maps progress to frames
+  ---
+  duration_ms: 0.6315
+  type: 'test'
+  ...
+# Subtest: rejects SVGA 1.x and damaged files
+ok 122 - rejects SVGA 1.x and damaged files
+  ---
+  duration_ms: 1.3848
+  type: 'test'
+  ...
+# Subtest: the inflate matches Node zlib on the example SVGA files
+ok 123 - the inflate matches Node zlib on the example SVGA files
+  ---
+  duration_ms: 65.0002
+  type: 'test'
+  ...
+# Subtest: the inflate reads stored and fixed-Huffman blocks
+ok 124 - the inflate reads stored and fixed-Huffman blocks
+  ---
+  duration_ms: 3.1598
+  type: 'test'
+  ...
+# (node:49076) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemSVGATiming.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: an SVGA pass lasts frames / fps seconds, 20 fps when the file gives none
+ok 125 - an SVGA pass lasts frames / fps seconds, 20 fps when the file gives none
+  ---
+  duration_ms: 1.4338
+  type: 'test'
+  ...
+# Subtest: progress 0 is the first frame and 1 the last
+ok 126 - progress 0 is the first frame and 1 the last
+  ---
+  duration_ms: 0.2687
+  type: 'test'
+  ...
+# (node:45196) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemSharedLoads.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the views of one file load it once and get the same value
+ok 127 - the views of one file load it once and get the same value
+  ---
+  duration_ms: 3.3929
+  type: 'test'
+  ...
+# Subtest: the byte cap: unused values are kept up to the cap, and the oldest go first when it is passed
+ok 128 - the byte cap: unused values are kept up to the cap, and the oldest go first when it is passed
+  ---
+  duration_ms: 0.6486
+  type: 'test'
+  ...
+# Subtest: the byte count follows take, give back and eviction
+ok 129 - the byte count follows take, give back and eviction
+  ---
+  duration_ms: 2.2382
+  type: 'test'
+  ...
+# Subtest: a value in use is never disposed, whatever its size and whatever else is unused
+ok 130 - a value in use is never disposed, whatever its size and whatever else is unused
+  ---
+  duration_ms: 0.8742
+  type: 'test'
+  ...
+# Subtest: a value larger than the cap is not kept unused, and evicts nothing
+ok 131 - a value larger than the cap is not kept unused, and evicts nothing
+  ---
+  duration_ms: 0.3402
+  type: 'test'
+  ...
+# Subtest: a memory warning disposes every unused value and no value in use
+ok 132 - a memory warning disposes every unused value and no value in use
+  ---
+  duration_ms: 0.2359
+  type: 'test'
+  ...
+# Subtest: a memory warning while a value without a view still loads: disposed when the load ends
+ok 133 - a memory warning while a value without a view still loads: disposed when the load ends
+  ---
+  duration_ms: 0.4245
+  type: 'test'
+  ...
+# Subtest: a value whose last view left while it loaded is placed by its size when the load ends
+ok 134 - a value whose last view left while it loaded is placed by its size when the load ends
+  ---
+  duration_ms: 0.3058
+  type: 'test'
+  ...
+# Subtest: cap 0 keeps nothing unused: views alive together share one load, and the file is released with its last view
+ok 135 - cap 0 keeps nothing unused: views alive together share one load, and the file is released with its last view
+  ---
+  duration_ms: 0.6491
+  type: 'test'
+  ...
+# Subtest: a failed load is not kept, is no use, and the next view loads again
+ok 136 - a failed load is not kept, is no use, and the next view loads again
+  ---
+  duration_ms: 1.4661
+  type: 'test'
+  ...
+# Subtest: view level: two views of one file make one load and draw the same images; the file goes with the last view
+ok 137 - view level: two views of one file make one load and draw the same images; the file goes with the last view
+  ---
+  duration_ms: 0.9366
+  type: 'test'
+  ...
+# Subtest: view level: a view gone while its file loads gets no use and gives the file back
+ok 138 - view level: a view gone while its file loads gets no use and gives the file back
+  ---
+  duration_ms: 0.3562
+  type: 'test'
+  ...
+# Subtest: view level: a view that took another file while the first loaded keeps only the second
+ok 139 - view level: a view that took another file while the first loaded keeps only the second
+  ---
+  duration_ms: 0.2962
+  type: 'test'
+  ...
+# Subtest: view level: a remote file is loaded for each view and released by that view alone
+ok 140 - view level: a remote file is loaded for each view and released by that view alone
+  ---
+  duration_ms: 0.2751
+  type: 'test'
+  ...
+# Subtest: view level: a failed load reaches the view as an error and leaves no use
+ok 141 - view level: a failed load reaches the view as an error and leaves no use
+  ---
+  duration_ms: 0.6707
+  type: 'test'
+  ...
+# Subtest: the SVGA view: 8 MB of unused files at most, released on any memory level, one listener per process
+ok 142 - the SVGA view: 8 MB of unused files at most, released on any memory level, one listener per process
+  ---
+  duration_ms: 45.3689
+  type: 'test'
+  ...
+# (node:45140) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemSource.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a rawfile path with "\#" options, decoded, and its type
+ok 143 - a rawfile path with "\#" options, decoded, and its type
+  ---
+  duration_ms: 1.8713
+  type: 'test'
+  ...
+# Subtest: "?" (the earlier HarmonyOS form), a second group after "\#", and a color inside a value
+ok 144 - "?" (the earlier HarmonyOS form), a second group after "\#", and a color inside a value
+  ---
+  duration_ms: 0.2883
+  type: 'test'
+  ...
+# Subtest: inline Lottie JSON and a plain path without options
+ok 145 - inline Lottie JSON and a plain path without options
+  ---
+  duration_ms: 0.3762
+  type: 'test'
+  ...
+# Subtest: rawfile names: the path, then its last component
+ok 146 - rawfile names: the path, then its last component
+  ---
+  duration_ms: 1.634
+  type: 'test'
+  ...
+# Subtest: a Flutter asset value is read like an asset: value (the prefix is dropped)
+ok 147 - a Flutter asset value is read like an asset: value (the prefix is dropped)
+  ---
+  duration_ms: 0.2983
+  type: 'test'
+  ...
+# (node:46240) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemStackModel.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: items are arranged in order and the first is reserved
+ok 148 - items are arranged in order and the first is reserved
+  ---
+  duration_ms: 2.8842
+  type: 'test'
+  ...
+# Subtest: an empty stack has no first item
+ok 149 - an empty stack has no first item
+  ---
+  duration_ms: 0.2944
+  type: 'test'
+  ...
+# Subtest: append ignores duplicates and sets the spacing
+ok 150 - append ignores duplicates and sets the spacing
+  ---
+  duration_ms: 0.2747
+  type: 'test'
+  ...
+# Subtest: an item tap performs its action
+ok 151 - an item tap performs its action
+  ---
+  duration_ms: 0.4844
+  type: 'test'
+  ...
+# Subtest: an item without an action takes no taps
+ok 152 - an item without an action takes no taps
+  ---
+  duration_ms: 0.1965
+  type: 'test'
+  ...
+# Subtest: handlers can be set and removed
+ok 153 - handlers can be set and removed
+  ---
+  duration_ms: 0.1397
+  type: 'test'
+  ...
+# Subtest: the background action, and the first item reads as its button
+ok 154 - the background action, and the first item reads as its button
+  ---
+  duration_ms: 0.2391
+  type: 'test'
+  ...
+# Subtest: roles survive a title change
+ok 155 - roles survive a title change
+  ---
+  duration_ms: 0.1498
+  type: 'test'
+  ...
+# Subtest: a decorative item is hidden from the screen reader
+ok 156 - a decorative item is hidden from the screen reader
+  ---
+  duration_ms: 0.3389
+  type: 'test'
+  ...
+# Subtest: removing an item moves the reserved role
+ok 157 - removing an item moves the reserved role
+  ---
+  duration_ms: 0.5296
+  type: 'test'
+  ...
+# Subtest: a long title wraps to the view width
+ok 158 - a long title wraps to the view width
+  ---
+  duration_ms: 0.2159
+  type: 'test'
+  ...
+# Subtest: every change tells the listeners
+ok 159 - every change tells the listeners
+  ---
+  duration_ms: 0.2195
+  type: 'test'
+  ...
+# Subtest: a disabled item with an action lets the background act and reads as text
+ok 160 - a disabled item with an action lets the background act and reads as text
+  ---
+  duration_ms: 0.3416
+  type: 'test'
+  ...
+# Subtest: a disabled first item with an action stands for the background
+ok 161 - a disabled first item with an action stands for the background
+  ---
+  duration_ms: 0.2231
+  type: 'test'
+  ...
+# Subtest: isItemInteractive can be overridden, and updateInteractionOfItemViews applies it again
+ok 162 - isItemInteractive can be overridden, and updateInteractionOfItemViews applies it again
+  ---
+  duration_ms: 0.4583
+  type: 'test'
+  ...
+# Subtest: axis is vertical by default, horizontal lays the items in a row
+ok 163 - axis is vertical by default, horizontal lays the items in a row
+  ---
+  duration_ms: 0.1794
+  type: 'test'
+  ...
+# Subtest: spacing applies to the items without their own spacingBefore
+ok 164 - spacing applies to the items without their own spacingBefore
+  ---
+  duration_ms: 0.1722
+  type: 'test'
+  ...
+# Subtest: icon colors: the stack default, an item's own color wins, each property on its own (no selected fallback to normal)
+ok 165 - icon colors: the stack default, an item's own color wins, each property on its own (no selected fallback to normal)
+  ---
+  duration_ms: 1.0362
+  type: 'test'
+  ...
+# (node:22344) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemColors.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: divider color {"dark":false,"dividerColor":"\#FF8000","iconColor":"\#112233","expect":{"source":"divider","color":"\#FF8000","resource":"","opacity":1}}
+ok 166 - divider color {"dark":false,"dividerColor":"\#FF8000","iconColor":"\#112233","expect":{"source":"divider","color":"\#FF8000","resource":"","opacity":1}}
+  ---
+  duration_ms: 11.4139
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"\#80FF8000","iconColor":"","expect":{"source":"divider","color":"\#80FF8000","resource":"","opacity":1}}
+ok 167 - divider color {"dark":false,"dividerColor":"\#80FF8000","iconColor":"","expect":{"source":"divider","color":"\#80FF8000","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.2849
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"red","iconColor":"","expect":{"source":"divider","color":"red","resource":"","opacity":1}}
+ok 168 - divider color {"dark":false,"dividerColor":"red","iconColor":"","expect":{"source":"divider","color":"red","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.1724
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"","iconColor":"\#112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+ok 169 - divider color {"dark":false,"dividerColor":"","iconColor":"\#112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.458
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"","iconColor":"\#FF112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+ok 170 - divider color {"dark":false,"dividerColor":"","iconColor":"\#FF112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.3692
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"","iconColor":"\#ffaabbcc","expect":{"source":"icon","color":"\#99AABBCC","resource":"","opacity":1}}
+ok 171 - divider color {"dark":false,"dividerColor":"","iconColor":"\#ffaabbcc","expect":{"source":"icon","color":"\#99AABBCC","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.1453
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"","iconColor":"blue","expect":{"source":"icon","color":"blue","resource":"","opacity":0.6}}
+ok 172 - divider color {"dark":false,"dividerColor":"","iconColor":"blue","expect":{"source":"icon","color":"blue","resource":"","opacity":0.6}}
+  ---
+  duration_ms: 0.212
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":false,"dividerColor":"  ","iconColor":"","expect":{"source":"builtin","color":"\#993C3C43","resource":"font_secondary","opacity":1}}
+ok 173 - divider color {"dark":false,"dividerColor":"  ","iconColor":"","expect":{"source":"builtin","color":"\#993C3C43","resource":"font_secondary","opacity":1}}
+  ---
+  duration_ms: 0.2443
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"\#FF8000","iconColor":"\#112233","expect":{"source":"divider","color":"\#FF8000","resource":"","opacity":1}}
+ok 174 - divider color {"dark":true,"dividerColor":"\#FF8000","iconColor":"\#112233","expect":{"source":"divider","color":"\#FF8000","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.4333
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"\#80FF8000","iconColor":"","expect":{"source":"divider","color":"\#80FF8000","resource":"","opacity":1}}
+ok 175 - divider color {"dark":true,"dividerColor":"\#80FF8000","iconColor":"","expect":{"source":"divider","color":"\#80FF8000","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.4545
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"red","iconColor":"","expect":{"source":"divider","color":"red","resource":"","opacity":1}}
+ok 176 - divider color {"dark":true,"dividerColor":"red","iconColor":"","expect":{"source":"divider","color":"red","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.5482
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"","iconColor":"\#112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+ok 177 - divider color {"dark":true,"dividerColor":"","iconColor":"\#112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.4668
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"","iconColor":"\#FF112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+ok 178 - divider color {"dark":true,"dividerColor":"","iconColor":"\#FF112233","expect":{"source":"icon","color":"\#99112233","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.101
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"","iconColor":"\#ffaabbcc","expect":{"source":"icon","color":"\#99AABBCC","resource":"","opacity":1}}
+ok 179 - divider color {"dark":true,"dividerColor":"","iconColor":"\#ffaabbcc","expect":{"source":"icon","color":"\#99AABBCC","resource":"","opacity":1}}
+  ---
+  duration_ms: 0.0715
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"","iconColor":"blue","expect":{"source":"icon","color":"blue","resource":"","opacity":0.6}}
+ok 180 - divider color {"dark":true,"dividerColor":"","iconColor":"blue","expect":{"source":"icon","color":"blue","resource":"","opacity":0.6}}
+  ---
+  duration_ms: 0.0644
+  type: 'test'
+  ...
+# Subtest: divider color {"dark":true,"dividerColor":"  ","iconColor":"","expect":{"source":"builtin","color":"\#99EBEBF5","resource":"font_secondary","opacity":1}}
+ok 181 - divider color {"dark":true,"dividerColor":"  ","iconColor":"","expect":{"source":"builtin","color":"\#99EBEBF5","resource":"font_secondary","opacity":1}}
+  ---
+  duration_ms: 0.0535
+  type: 'test'
+  ...
+# Subtest: divider contrast >= 3:1 on light and dark bars (built-in constants and SDK colors)
+ok 182 - divider contrast >= 3:1 on light and dark bars (built-in constants and SDK colors)
+  ---
+  duration_ms: 2.0201
+  type: 'test'
+  ...
+# Subtest: explicit icon color at alpha 0.6: contrast of black and white icon colors on their bars
+ok 183 - explicit icon color at alpha 0.6: contrast of black and white icon colors on their bars
+  ---
+  duration_ms: 1.5894
+  type: 'test'
+  ...
+# Subtest: constants
+ok 184 - constants
+  ---
+  duration_ms: 0.6496
+  type: 'test'
+  ...
+# Subtest: effective = own ?? inherited
+ok 185 - effective = own ?? inherited
+  ---
+  duration_ms: 0.2096
+  type: 'test'
+  ...
+# Subtest: stack tint: stack only, item wins, appended later, cleared, appearance change
+ok 186 - stack tint: stack only, item wins, appended later, cleared, appearance change
+  ---
+  duration_ms: 1.2179
+  type: 'test'
+  ...
+# Subtest: stack setters notify (so the view redraws)
+ok 187 - stack setters notify (so the view redraws)
+  ---
+  duration_ms: 0.3804
+  type: 'test'
+  ...
+# Subtest: dispatchesItemTaps false: no item or background action runs, nothing takes touches
+ok 188 - dispatchesItemTaps false: no item or background action runs, nothing takes touches
+  ---
+  duration_ms: 0.4216
+  type: 'test'
+  ...
+# Subtest: host row: horizontal, contentMargin 0, spacing, spacingBefore, subclasses
+ok 189 - host row: horizontal, contentMargin 0, spacing, spacingBefore, subclasses
+  ---
+  duration_ms: 0.5753
+  type: 'test'
+  ...
+# Subtest: add, remove, reorder; hidden items leave no spacing
+ok 190 - add, remove, reorder; hidden items leave no spacing
+  ---
+  duration_ms: 0.669
+  type: 'test'
+  ...
+# Subtest: dividers: off by default; showsDividers puts one between every two visible items
+ok 191 - dividers: off by default; showsDividers puts one between every two visible items
+  ---
+  duration_ms: 0.9814
+  type: 'test'
+  ...
+# Subtest: dividers: setDividerAfter on / off overrides the gap, undefined clears it
+ok 192 - dividers: setDividerAfter on / off overrides the gap, undefined clears it
+  ---
+  duration_ms: 0.3532
+  type: 'test'
+  ...
+# Subtest: dividers: hidden neighbours leave no divider or spacing
+ok 193 - dividers: hidden neighbours leave no divider or spacing
+  ---
+  duration_ms: 0.3045
+  type: 'test'
+  ...
+# Subtest: dividers follow append, remove and reorder by themselves
+ok 194 - dividers follow append, remove and reorder by themselves
+  ---
+  duration_ms: 0.2798
+  type: 'test'
+  ...
+# Subtest: stack divider color: derived from the stack icon color at 0.6, else built-in, light and dark
+ok 195 - stack divider color: derived from the stack icon color at 0.6, else built-in, light and dark
+  ---
+  duration_ms: 0.3585
+  type: 'test'
+  ...
+# Subtest: dividerLength: default 20, never negative
+ok 196 - dividerLength: default 20, never negative
+  ---
+  duration_ms: 0.1227
+  type: 'test'
+  ...
+# Subtest: gap math: worked example: spacing 12, divider(8, 8)
+ok 197 - gap math: worked example: spacing 12, divider(8, 8)
+  ---
+  duration_ms: 0.4081
+  type: 'test'
+  ...
+# Subtest: gap math: nothing set: spacing both sides
+ok 198 - gap math: nothing set: spacing both sides
+  ---
+  duration_ms: 0.1509
+  type: 'test'
+  ...
+# Subtest: gap math: after falls back to the next item spacingBefore
+ok 199 - gap math: after falls back to the next item spacingBefore
+  ---
+  duration_ms: 0.1078
+  type: 'test'
+  ...
+# Subtest: gap math: stack defaults
+ok 200 - gap math: stack defaults
+  ---
+  duration_ms: 0.0947
+  type: 'test'
+  ...
+# Subtest: gap math: own values win over the stack defaults
+ok 201 - gap math: own values win over the stack defaults
+  ---
+  duration_ms: 0.1083
+  type: 'test'
+  ...
+# Subtest: gap math: own after wins over stack and next
+ok 202 - gap math: own after wins over stack and next
+  ---
+  duration_ms: 0.1005
+  type: 'test'
+  ...
+# Subtest: gap math: zero is a value, not unset
+ok 203 - gap math: zero is a value, not unset
+  ---
+  duration_ms: 0.085
+  type: 'test'
+  ...
+# Subtest: gap math: no divider; thickness is 1; no gap after the last or a hidden item
+ok 204 - gap math: no divider; thickness is 1; no gap after the last or a hidden item
+  ---
+  duration_ms: 0.208
+  type: 'test'
+  ...
+# Subtest: appendDivider: no-op on an empty stack; attaches to the current last item (append flow)
+ok 205 - appendDivider: no-op on an empty stack; attaches to the current last item (append flow)
+  ---
+  duration_ms: 0.2679
+  type: 'test'
+  ...
+# Subtest: removeDivider turns one gap off even with showsDividers; hasDivider; setDivider replaces
+ok 206 - removeDivider turns one gap off even with showsDividers; hasDivider; setDivider replaces
+  ---
+  duration_ms: 0.1713
+  type: 'test'
+  ...
+# Subtest: the divider moves with its owner and is deleted with it
+ok 207 - the divider moves with its owner and is deleted with it
+  ---
+  duration_ms: 0.1934
+  type: 'test'
+  ...
+# Subtest: hidden owner and hidden next item; accessibility
+ok 208 - hidden owner and hidden next item; accessibility
+  ---
+  duration_ms: 0.2365
+  type: 'test'
+  ...
+# (node:43516) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylanimateditem/src/main/ets/CYLAnimatedItemTypes.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: built-in types by extension, a trailing .bin skipped
+ok 209 - built-in types by extension, a trailing .bin skipped
+  ---
+  duration_ms: 2.832
+  type: 'test'
+  ...
+# Subtest: an app registers its own type with its extensions
+ok 210 - an app registers its own type with its extensions
+  ---
+  duration_ms: 0.7762
+  type: 'test'
+  ...
+# Subtest: extensions added to a known type, without duplicates
+ok 211 - extensions added to a known type, without duplicates
+  ---
+  duration_ms: 0.3842
+  type: 'test'
+  ...
+# Subtest: unregister: an added type is forgotten, a built-in type stays known
+ok 212 - unregister: an added type is forgotten, a built-in type stays known
+  ---
+  duration_ms: 0.3608
+  type: 'test'
+  ...
+# Subtest: registering a known type without extensions just turns it on; an empty name is ignored
+ok 213 - registering a known type without extensions just turns it on; an empty name is ignored
+  ---
+  duration_ms: 29.634
+  type: 'test'
+  ...
+# Subtest: PAG and Rive need arm64-v8a: on an x86_64 device they do not play, with a reason (x86_64 emulator)
+ok 214 - PAG and Rive need arm64-v8a: on an x86_64 device they do not play, with a reason (x86_64 emulator)
+  ---
+  duration_ms: 3.6767
+  type: 'test'
+  ...
+# Subtest: an app overrides the ABIs an engine needs, at registration or later; unregister forgets it
+ok 215 - an app overrides the ABIs an engine needs, at registration or later; unregister forgets it
+  ---
+  duration_ms: 1.2179
+  type: 'test'
+  ...
+# Subtest: registering an engine keeps an ABI list set earlier (the x86_64 debug kit)
+ok 216 - registering an engine keeps an ABI list set earlier (the x86_64 debug kit)
+  ---
+  duration_ms: 0.4328
+  type: 'test'
+  ...
+1..216
+# tests 216
+# suites 0
+# pass 216
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1716.782

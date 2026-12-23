@@ -1,0 +1,9 @@
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g34p/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 39 s 341 ms 
+> hvigor BUILD SUCCESSFUL in 16 s 939 ms 
+> hvigor BUILD SUCCESSFUL in 9 s 993 ms 
+<OUT>/b-r34p/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r34p/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 28 s 588 ms 
+<OUT>/b-r34p/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+EXIT 0

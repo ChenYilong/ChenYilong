@@ -1,0 +1,28 @@
+CYLTagListFirstMeasure | lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0 and its first tag
+ParityBatch2 | animationFailed is true for a file that does not exist, and that item is not ready
+ParityBatch2 | animationReady is true once the Lottie file is loaded, and that item is not failed
+ParityBatch2 | resetCountdown() reads idle again after a countdown was running
+ParityBatch2 | restartAnimation() raises animationRestartCount by exactly one
+ParityBatch2 | startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+ParityBatch3 | alignment Leading puts the title against the leading edge, Center does not
+ParityBatch3 | an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset
+ParityBatch3 | contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom
+ParityBatch3 | dragMovesView false (control): the drag is reported but the title does not move
+ParityBatch3 | dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+ParityBatch3 | iconHidden keeps the size of the item and hides the icon
+ParityBatch3 | iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+ParityBatch3 | the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+ParityBatch3 | vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+ParityBatch4 | a drag with no veto begins, moves and ends with cancelled false
+ParityBatch4 | a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+ParityBatch4 | a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+ParityBatch4 | a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+ParityBatch4 | dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the item is back where it was afterwards, while a swipe of an enabled item without a veto on the same page does start one
+ParityBatch5 | both items play and their engine players report a progress between 0 and 1
+ParityBatch5 | restartAnimation() plays again after a hold of its own: the progress moves between two reads
+ParityBatch5 | showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+ParityBatch5 | showAnimationLastFrame() shows progress 1 without playing
+ParityBatch5 | stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+ParityBatch5 | stopAnimation() stops an item without a resting progress on 0
+ParityBatch5 | stopAnimation() stops the item on the resting progress 0.5

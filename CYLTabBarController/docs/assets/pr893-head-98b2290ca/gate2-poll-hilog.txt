@@ -1,0 +1,50 @@
+12-22 12:57:24.189 15696 15696 I A03d00/JSAPP: [a92ab10333cf186, ab6583, 3133053] [Hypium]parameters:{"class":"CYLCountdownPoll","timeout":"15000"}
+12-22 12:57:24.564 15696 15696 I A03d00/JSAPP: [Hypium] rootSuite:{"description":"","childSuites":[{"description":"CYLCountdownPoll","childSuites":[],"specs":[{"description":"countdownRemainingSeconds polled every 200 ms after startCountdown(5) never rises and ends finished at 0","fi":0,"duration":0,"startTime":0,"isExecuted":false,"isSkip":false,"skipReason":"","expectMsg":""}],"beforeAll":[],"afterAll":[],"beforeItSpecified":{},"afterItSpecified":{},"beforeEach":[],"afterEach":[],"duration":0,"hookError":null,"isSkip":false,"skipReason":""}],"specs":[],"beforeAll":[],"afterAll":[],"beforeItSpecified":{},"afterItSpecified":{},"beforeEach":[],"afterEach":[],"duration":0,"hookError":null,"isSkip":false,"skipReason":""}
+12-22 12:57:24.564 15696 15696 I A03d00/JSAPP: [Hypium][suite start]CYLCountdownPoll
+12-22 12:57:24.564 15696 15696 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:24.564 15696 15696 I C01330/Delegator: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:24.564 15696 15696 I A03d00/JSAPP: [Hypium]CYLCountdownPoll suiteStart print success
+12-22 12:57:24.564 15858 15861 I C01303/AATool: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:24.566 15696 15696 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:24.566 15696 15696 I C01330/Delegator: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:24.567 15858 15861 I C01303/AATool: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:28.156 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=0 state=1 remaining=5 ceilOfTimeLeft=5
+12-22 12:57:28.358 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=202 state=1 remaining=5 ceilOfTimeLeft=5
+12-22 12:57:28.559 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=403 state=1 remaining=5 ceilOfTimeLeft=5
+12-22 12:57:28.760 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=604 state=1 remaining=5 ceilOfTimeLeft=5
+12-22 12:57:28.961 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=805 state=1 remaining=5 ceilOfTimeLeft=5
+12-22 12:57:29.162 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=1006 state=1 remaining=4 ceilOfTimeLeft=4
+12-22 12:57:29.364 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=1208 state=1 remaining=4 ceilOfTimeLeft=4
+12-22 12:57:29.566 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=1410 state=1 remaining=4 ceilOfTimeLeft=4
+12-22 12:57:29.767 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=1611 state=1 remaining=4 ceilOfTimeLeft=4
+12-22 12:57:29.969 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=1813 state=1 remaining=4 ceilOfTimeLeft=4
+12-22 12:57:30.171 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=2015 state=1 remaining=3 ceilOfTimeLeft=3
+12-22 12:57:30.372 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=2216 state=1 remaining=3 ceilOfTimeLeft=3
+12-22 12:57:30.574 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=2418 state=1 remaining=3 ceilOfTimeLeft=3
+12-22 12:57:30.776 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=2620 state=1 remaining=3 ceilOfTimeLeft=3
+12-22 12:57:30.978 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=2822 state=1 remaining=3 ceilOfTimeLeft=3
+12-22 12:57:31.179 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=3023 state=1 remaining=2 ceilOfTimeLeft=2
+12-22 12:57:31.381 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=3225 state=1 remaining=2 ceilOfTimeLeft=2
+12-22 12:57:31.582 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=3426 state=1 remaining=2 ceilOfTimeLeft=2
+12-22 12:57:31.784 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=3628 state=1 remaining=2 ceilOfTimeLeft=2
+12-22 12:57:31.984 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=3828 state=1 remaining=2 ceilOfTimeLeft=2
+12-22 12:57:32.186 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=4030 state=1 remaining=1 ceilOfTimeLeft=1
+12-22 12:57:32.388 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=4232 state=1 remaining=1 ceilOfTimeLeft=1
+12-22 12:57:32.589 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=4433 state=1 remaining=1 ceilOfTimeLeft=1
+12-22 12:57:32.792 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=4636 state=1 remaining=1 ceilOfTimeLeft=1
+12-22 12:57:32.993 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=4837 state=1 remaining=1 ceilOfTimeLeft=1
+12-22 12:57:33.194 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=5038 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:33.397 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=5241 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:33.599 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=5443 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:33.802 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=5646 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:34.004 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=5848 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:34.205 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] t=6049 state=2 remaining=0 ceilOfTimeLeft=0
+12-22 12:57:34.407 15696 15696 I A03d00/JSAPP: [CYLCountdownPoll] readings 31, rises 0, first state 1, last state 2, last remaining 0
+12-22 12:57:34.408 15696 15696 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:34.408 15696 15696 I C01330/Delegator: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:34.408 15858 15861 I C01303/AATool: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:34.408 15696 15696 I A03d00/JSAPP: [suite end] CYLCountdownPoll consuming 9843 ms
+12-22 12:57:34.408 15696 15696 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:34.408 15696 15696 I C01330/Delegator: OHOS_REPORT_STATUS: class=CYLCountdownPoll
+12-22 12:57:34.408 15696 15696 I A03d00/JSAPP: [Hypium]CYLCountdownPoll suiteDone print success
+12-22 12:57:34.408 15858 15861 I C01303/AATool: OHOS_REPORT_STATUS: class=CYLCountdownPoll

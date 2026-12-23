@@ -1,0 +1,4 @@
+12-22 13:10:21.565   258  1374 I C02699/MM: OnProcessDied uid=20020057, pid=31771, procName=com.cyl.tabbar.harmony, bundle=com.cyl.tabbar.ha
+12-22 13:10:23.897 32071 32372 I C01317/AppKit: [MAINTHD814]ScheduleLaunchAbility called, ability EntryAbility, type is 1.
+12-22 13:11:13.410   258   267 I C02699/MM: OnProcessDied uid=20020057, pid=32071, procName=com.cyl.tabbar.harmony, bundle=com.cyl.tabbar.ha
+12-22 13:11:15.625 32370  1184 I C01317/AppKit: [MAINTHD814]ScheduleLaunchAbility called, ability EntryAbility, type is 1.

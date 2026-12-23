@@ -1,0 +1,62 @@
+TAP version 13
+# (node:50988) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/cylbadge/src/main/ets/CYLBadgeAttributeParser.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the keys are the iOS strings
+ok 1 - the keys are the iOS strings
+  ---
+  duration_ms: 1.8707
+  type: 'test'
+  ...
+# Subtest: the animation: the ten names in any letter case, numbers 0 to 9, anything else is none
+ok 2 - the animation: the ten names in any letter case, numbers 0 to 9, anything else is none
+  ---
+  duration_ms: 0.2989
+  type: 'test'
+  ...
+# Subtest: strings and native values are read
+ok 3 - strings and native values are read
+  ---
+  duration_ms: 1.4932
+  type: 'test'
+  ...
+# Subtest: null, unknown keys and unknown types are ignored
+ok 4 - null, unknown keys and unknown types are ignored
+  ---
+  duration_ms: 1.7232
+  type: 'test'
+  ...
+# Subtest: minimumSize, contentInsets and accessibilityDescription: exact number lists or {…} strings
+ok 5 - minimumSize, contentInsets and accessibilityDescription: exact number lists or {…} strings
+  ---
+  duration_ms: 0.9574
+  type: 'test'
+  ...
+# Subtest: the text badge box: unset keeps the old size
+ok 6 - the text badge box: unset keeps the old size
+  ---
+  duration_ms: 1.3824
+  type: 'test'
+  ...
+# Subtest: the text badge box: insets replace the margin, the minimum size is a floor, the width is at least the height
+ok 7 - the text badge box: insets replace the margin, the minimum size is a floor, the width is at least the height
+  ---
+  duration_ms: 0.6267
+  type: 'test'
+  ...
+# Subtest: removed keys: those applied before that the new record lacks or sets to null
+ok 8 - removed keys: those applied before that the new record lacks or sets to null
+  ---
+  duration_ms: 1.1764
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 387.8314

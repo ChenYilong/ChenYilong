@@ -1,0 +1,150 @@
+TAP version 13
+# Subtest: every target that lists resource directories lists ./src/shared/resources
+ok 1 - every target that lists resource directories lists ./src/shared/resources
+  ---
+  duration_ms: 2.7549
+  type: 'test'
+  ...
+# Subtest: green_lottie_tab_home.json exists once, under src/shared/resources, and is JSON
+ok 2 - green_lottie_tab_home.json exists once, under src/shared/resources, and is JSON
+  ---
+  duration_ms: 103.1972
+  type: 'test'
+  ...
+# Subtest: startIcon.png exists under src/shared/resources/base/media and starts with the PNG signature
+ok 3 - startIcon.png exists under src/shared/resources/base/media and starts with the PNG signature
+  ---
+  duration_ms: 7.6998
+  type: 'test'
+  ...
+# (node:31484) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/remoteconfig/CYLFirebaseRest.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the settings need the three values and a Web app id
+ok 4 - the settings need the three values and a Web app id
+  ---
+  duration_ms: 2.5233
+  type: 'test'
+  ...
+# Subtest: the request is the SDKs' fetch call, with the key in a header
+ok 5 - the request is the SDKs' fetch call, with the key in a header
+  ---
+  duration_ms: 0.8349
+  type: 'test'
+  ...
+# Subtest: an answer becomes the skin overlay; nothing published or an HTTP error keeps the defaults
+ok 6 - an answer becomes the skin overlay; nothing published or an HTTP error keeps the defaults
+  ---
+  duration_ms: 4.1924
+  type: 'test'
+  ...
+# (node:19764) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///<SRC>/g33wt/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/demo/remoteconfig/CYLRemoteConfigSkinLogic.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <SRC>\\g33wt\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the bundled template publishes campaign, its colors, and the two badges
+ok 7 - the bundled template publishes campaign, its colors, and the two badges
+  ---
+  duration_ms: 3.1143
+  type: 'test'
+  ...
+# Subtest: a publish changes the skin (and follow system) only
+ok 8 - a publish changes the skin (and follow system) only
+  ---
+  duration_ms: 3.4558
+  type: 'test'
+  ...
+# Subtest: a badge publish changes one tab only; "" clears it
+ok 9 - a badge publish changes one tab only; "" clears it
+  ---
+  duration_ms: 1.4595
+  type: 'test'
+  ...
+# Subtest: the overlay keeps the skin keys and the badge keys by identifier, and survives JSON
+ok 10 - the overlay keeps the skin keys and the badge keys by identifier, and survives JSON
+  ---
+  duration_ms: 0.8402
+  type: 'test'
+  ...
+# Subtest: the chosen skin: unknown is Default, follow system picks Dark in dark mode
+ok 11 - the chosen skin: unknown is Default, follow system picks Dark in dark mode
+  ---
+  duration_ms: 1.2464
+  type: 'test'
+  ...
+# Subtest: the throttle refuses a button fetch within 3 s, never a real-time one
+ok 12 - the throttle refuses a button fetch within 3 s, never a real-time one
+  ---
+  duration_ms: 0.2223
+  type: 'test'
+  ...
+# Subtest: the result and badge lines read as on Android
+ok 13 - the result and badge lines read as on Android
+  ---
+  duration_ms: 0.3876
+  type: 'test'
+  ...
+# Subtest: the plate goes from the bar toward the tint, and the text reads on it
+ok 14 - the plate goes from the bar toward the tint, and the text reads on it
+  ---
+  duration_ms: 0.5889
+  type: 'test'
+  ...
+# Subtest: every app.media resource used in the pages and the demo content exists as a file
+ok 15 - every app.media resource used in the pages and the demo content exists as a file
+  ---
+  duration_ms: 636.289
+  type: 'test'
+  ...
+# Subtest: every app.color resource used in the pages and the demo content is defined in the base and in the dark color.json
+ok 16 - every app.color resource used in the pages and the demo content is defined in the base and in the dark color.json
+  ---
+  duration_ms: 31.0203
+  type: 'test'
+  ...
+# Subtest: GalleryScene: eight titles, eight different normal icons and eight different selected icons, entry i of both lists is the same icon
+ok 17 - GalleryScene: eight titles, eight different normal icons and eight different selected icons, entry i of both lists is the same icon
+  ---
+  duration_ms: 1.8849
+  type: 'test'
+  ...
+# Subtest: the page is registered and reachable
+ok 18 - the page is registered and reachable
+  ---
+  duration_ms: 1.6184
+  type: 'test'
+  ...
+# Subtest: the page code uses every member of batches 2 to 5
+ok 19 - the page code uses every member of batches 2 to 5
+  ---
+  duration_ms: 0.8734
+  type: 'test'
+  ...
+# Subtest: the page sets exactly the expected ids with .id(), each once, and cyl-all-back separately
+ok 20 - the page sets exactly the expected ids with .id(), each once, and cyl-all-back separately
+  ---
+  duration_ms: 1.5084
+  type: 'test'
+  ...
+# Subtest: no string literal (any quote kind) with the cyl-all-pN- prefix in the code is outside the .id() calls
+ok 21 - no string literal (any quote kind) with the cyl-all-pN- prefix in the code is outside the .id() calls
+  ---
+  duration_ms: 0.4693
+  type: 'test'
+  ...
+# Subtest: no id of the page is used by a per-batch Content page
+ok 22 - no id of the page is used by a per-batch Content page
+  ---
+  duration_ms: 73.855
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 888.2528

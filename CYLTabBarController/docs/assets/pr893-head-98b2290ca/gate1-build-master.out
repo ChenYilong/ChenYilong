@@ -1,0 +1,10 @@
+PAG sample not fetched (python: py -3)
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g33m/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 42 s 175 ms 
+> hvigor BUILD SUCCESSFUL in 17 s 370 ms 
+> hvigor BUILD SUCCESSFUL in 12 s 477 ms 
+<OUT>/b-r33m/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r33m/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 33 s 537 ms 
+<OUT>/b-r33m/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+EXIT 0

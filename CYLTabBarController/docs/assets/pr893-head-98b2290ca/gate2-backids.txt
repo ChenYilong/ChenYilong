@@ -1,0 +1,12 @@
+parity-batch-2-5: id cyl-all-back present in the layout dump, text '‹ Back', type Text, bounds (42, 180, 200, 246); ids of the page: ['cyl-all-back', 'cyl-all-p2-cd-read', 'cyl-all-p2-cd-readout', 'cyl-all-p2-cd-reset', 'cyl-all-p2-cd-start', 'cyl-all-p2-countdown']
+  uitest uiInput click 121 213
+  after the tap: cyl-all-back still present: False; entry list rows visible: 0 e.g. []; tabs: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']
+parity-batch-3: id cyl-p3-back present in the layout dump, text '‹ Back', type Text, bounds (42, 180, 200, 246); ids of the page: ['cyl-p3-back', 'cyl-p3-drag', 'cyl-p3-drag-after', 'cyl-p3-drag-count', 'cyl-p3-drag-dx', 'cyl-p3-drag-shift']
+  uitest uiInput click 121 213
+  after the tap: cyl-p3-back still present: False; entry list rows visible: 0 e.g. []; tabs: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']
+parity-batch-4: id cyl-p4-back present in the layout dump, text '‹ Back', type Text, bounds (42, 180, 200, 246); ids of the page: ['cyl-p4-allow', 'cyl-p4-allow-item', 'cyl-p4-back', 'cyl-p4-deny', 'cyl-p4-deny-item', 'cyl-p4-nodrag']
+  uitest uiInput click 121 213
+  after the tap: cyl-p4-back still present: False; entry list rows visible: 0 e.g. []; tabs: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']
+parity-batch-5: id cyl-p5-back present in the layout dump, text '‹ Back', type Text, bounds (42, 180, 200, 246); ids of the page: ['cyl-p5-back', 'cyl-p5-item', 'cyl-p5-last', 'cyl-p5-log', 'cyl-p5-once', 'cyl-p5-once-icon']
+  uitest uiInput click 121 213
+  after the tap: cyl-p5-back still present: False; entry list rows visible: 0 e.g. []; tabs: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']

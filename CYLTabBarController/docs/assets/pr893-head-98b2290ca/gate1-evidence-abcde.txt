@@ -1,0 +1,5 @@
+play-once item, button stop: onAnimationEnd calls 1 -> 2 before the press
+play-once item, button last: onAnimationEnd calls 2 -> 3 before the press
+countdown readout after 5 s: 'state 2, left 0'
+eighth tab text (en): 'Reading'
+eighth tab text (zh-Hans): '阅读'

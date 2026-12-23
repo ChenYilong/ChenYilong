@@ -1,0 +1,27 @@
+cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets Function may throw exceptions. Special handling is required.
+cylbadge/src/main/ets/CYLBadge.ets 'animateTo' has been deprecated.
+cylclassifymenu/src/main/ets/components/CYLTagListView.ets The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets 'getMediaContentSync' has been deprecated.
+cylclassifymenu/src/main/ets/core/CYLTagListCache.ets Function may throw exceptions. Special handling is required.
+cylclassifymenu/src/main/ets/core/CYLUIContext.ets 'getContext' has been deprecated.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets The (at)Prop property 'tagHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets The (at)Prop property 'tagWidth' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets The (at)Prop property 'cellHeight' cannot be an optional parameter.
+cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets The (at)Prop property 'cellWidth' cannot be an optional parameter.
+cyltabbar/src/main/ets/CYLBadgeSamples.ets Classes cannot be used as objects (arkts-no-classes-as-obj)
+cyltabbar/src/main/ets/CYLLocalization.ets 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets 'getStringSync' has been deprecated.
+cyltabbar/src/main/ets/CYLLocalization.ets Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarController.ets 'animateTo' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets 'back' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets 'getContext' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets 'getStateByUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets 'pushUrl' has been deprecated.
+cyltabbar/src/main/ets/CYLTabBarController.ets Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLTabBarManifest.ets Function may throw exceptions. Special handling is required.
+cyltabbar/src/main/ets/CYLThemeManager.ets Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/CYLAnimatedItemFallback.test.ets 'createModuleContext' has been deprecated.
+entry/src/ohosTest/ets/test/CYLTabSlotWidths.test.ets Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/test/ParityBatch2.test.ets Function may throw exceptions. Special handling is required.
+entry/src/ohosTest/ets/testability/pages/Index.ets 'createModuleContext' has been deprecated.
+entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ets Function may throw exceptions. Special handling is required.
