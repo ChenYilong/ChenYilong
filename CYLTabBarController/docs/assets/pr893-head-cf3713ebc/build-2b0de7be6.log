@@ -1,0 +1,38 @@
+build start: 2026-12-23T18:10:12+13:00
+archive command: git -c core.autocrlf=false -c core.eol=lf archive --format=tar <sha> (the repository on this host has core.autocrlf=true, which would turn the archive into CRLF files)
+host: MINGW64_NT-10.0-22631 git git version 2.51.1.windows.1
+archived commit (git rev-parse of the commit that is archived): 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+archive file: 8eee67831cd41df20677d158f3ef1908a198fe661782ad90057c15faf6d8bfd4  117022720 bytes
+commit id stored in the tar header (git get-tar-commit-id < archive.tar): 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+tar extract exit code 2; error lines: 2 (symlinks cannot be created on this Windows host without Developer Mode)
+extracted into an empty directory: 11013 files
+tree check of the archive (py -3 tree-from-tar.py on the archive file whose sha256 is above; run after the build, the same file; it reads the tar headers and contents, no working copy):
+entries read from the tar headers: regular 100644 4962, executable 100755 521, symlink 120000 92 (commit has 5575 entries, tar has 5575)
+tree hash computed from the tar file, bytes as archived: 4c3ec800e4f2514dcd203285683854bb2c702f22
+entries whose archived bytes differ from the commit blob only by CRLF added by git archive: 3 ['CrossPlatform/react-native-cyltabbar/example-pag/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example-rive/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example/android/gradlew.bat']
+entries whose archived bytes differ in any other way: 0 []; commit entries missing in the tar: 0
+tree hash computed from the tar file, those CRLF entries read with LF: 478ebc71e76a220457cf97761883a8a9fbb5b64f
+tree hash of the commit (git rev-parse 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc^{tree}): 478ebc71e76a220457cf97761883a8a9fbb5b64f
+tree match: yes
+tree of the reference commit cf3713ebcc32d3e16928f55b30bbf92f9fed21bb (git rev-parse ...^{tree}): 43565e48fb1cf3c60403c7dcbf5d1ecfab1b8432
+tree of a0e0407768835210f96bf75671c9fee301a8be99 (git rev-parse ...^{tree}): 5f869b61efbd0a8baf3b213cd5ee1d0ed0182003
+note: the first version of this script compared git write-tree over the extracted files with the commit tree and printed NO: a false mismatch on this Windows host (executable bits are not extracted, 3 .bat files get CRLF from git archive); the raw first log is build-2b0de7be6-raw.out; the check above replaced it.
+head=2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+build command: PYTHON=<LOGS>/py3 bash scripts/harmonyos-build.sh <OUT>/b-r39-2b0de7be6 --ohos-test (cwd = the extracted archive)
+NO heavy lock for this build (it is held by another project's worker since 17:26; compile only: no emulator, no hdc, no test run)
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g39-2b0de7be6/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 3 min 43 s 657 ms 
+> hvigor BUILD SUCCESSFUL in 1 min 53 s 452 ms 
+> hvigor BUILD SUCCESSFUL in 1 min 39 s 930 ms 
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 2 min 49 s 912 ms 
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+hvigor run 1 (assembleHap): BUILD SUCCESSFUL in 3 min 43 s 657 ms; run 2 (assembleHar): BUILD SUCCESSFUL in 1 min 53 s 452 ms; run 3 (assembleHar): BUILD SUCCESSFUL in 1 min 39 s 930 ms; run 4 (ohosTest build): BUILD SUCCESSFUL in 2 min 49 s 912 ms
+hvigor BUILD SUCCESSFUL lines: 4 (3 in build-hvigor-all-2b0de7be6.log, 1 in build-hvigor-ohosTest-2b0de7be6.log)
+ArkTS error count: 0 (runs 1-3: 0, run 4: 0)  ArkTS warning count: 318 (runs 1-3: 251, run 4: 67)  hvigor ERROR lines: 0  hvigor WARN lines: 31 (28 + 3)
+sha256 ed3747a54971bfeddcfe04d2d2c599c436ce6ede07fb245e40a8f49ebed64373  entry-emulator-unsigned.hap  (29009540 bytes)
+sha256 68951e42454b34fa65c75a11afd49eb66863dd05e3113e7dee8e6a9f284ffc4f  entry-ohosTest-unsigned.hap  (33363788 bytes)
+sha256 6ca0a656b389b6edc09680dd3c4ecdfbeff0516aa2d7ac8c5667a1d2ea6e42bd  entry-default-unsigned.hap  (39177465 bytes)
+(for comparison, the cf3713ebc build logs: entry-emulator 973d438e690e1b045808e0288351f8848db7b8345a0871eb64d05a60477f304c, 29010073 bytes; ohosTest 20e3daaa0fc9c9af1af668af062a3f6912c2c924a13d83209c51ca22b016e439, 33364325 bytes)
+build finished: 2026-12-23T18:32:55+13:00 (the script's own final lines were lost because the script file was edited while it ran; the summary lines above were computed after the build with grep and sha256sum on the build outputs)

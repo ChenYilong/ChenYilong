@@ -1,0 +1,7 @@
+entries read from the tar headers: regular 100644 4962, executable 100755 521, symlink 120000 92 (commit has 5575 entries, tar has 5575)
+tree hash computed from the tar file, bytes as archived: 4c3ec800e4f2514dcd203285683854bb2c702f22
+entries whose archived bytes differ from the commit blob only by CRLF added by git archive: 3 ['CrossPlatform/react-native-cyltabbar/example-pag/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example-rive/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example/android/gradlew.bat']
+entries whose archived bytes differ in any other way: 0 []; commit entries missing in the tar: 0
+tree hash computed from the tar file, those CRLF entries read with LF: 478ebc71e76a220457cf97761883a8a9fbb5b64f
+tree hash of the commit (git rev-parse 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc^{tree}): 478ebc71e76a220457cf97761883a8a9fbb5b64f
+tree match: yes

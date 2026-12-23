@@ -1,0 +1,24 @@
+build start: 2026-12-23T18:10:12+13:00
+archive command: git -c core.autocrlf=false -c core.eol=lf archive --format=tar <sha> (the repository on this host has core.autocrlf=true, which would turn the archive into CRLF files)
+host: MINGW64_NT-10.0-22631 git git version 2.51.1.windows.1
+archived commit (git rev-parse of the commit that is archived): 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+archive file: 8eee67831cd41df20677d158f3ef1908a198fe661782ad90057c15faf6d8bfd4  117022720 bytes
+commit id stored in the tar header (git get-tar-commit-id < archive.tar): 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+tar extract exit code 2; error lines: 2 (symlinks cannot be created on this Windows host without Developer Mode)
+extracted into an empty directory: 11013 files
+symlink entries added from the commit's tree because tar cannot create them here: 92
+tree of the extracted files (git write-tree over the extracted archive): 9fa681f76e0fa019d1b4263da5bf1bb9e1301117
+tree of the commit (git rev-parse 2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc^{tree}): 478ebc71e76a220457cf97761883a8a9fbb5b64f
+tree of the reference commit (git rev-parse a0e0407768835210f96bf75671c9fee301a8be99^{tree}): 5f869b61efbd0a8baf3b213cd5ee1d0ed0182003
+tree match (extracted files equal the commit's tree): NO
+head=2b0de7be611ea3aae4ee6a7042feb47ad18ccbdc
+build command: PYTHON=<LOGS>/py3 bash scripts/harmonyos-build.sh <OUT>/b-r39-2b0de7be6 --ohos-test (cwd = the extracted archive)
+NO heavy lock for this build (it is held by another project's worker since 17:26; compile only: no emulator, no hdc, no test run)
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g39-2b0de7be6/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 3 min 43 s 657 ms 
+> hvigor BUILD SUCCESSFUL in 1 min 53 s 452 ms 
+> hvigor BUILD SUCCESSFUL in 1 min 39 s 930 ms 
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 2 min 49 s 912 ms 
+<OUT>/b-r39-2b0de7be6/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
