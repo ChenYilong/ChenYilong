@@ -1,0 +1,347 @@
+
+OHOS_REPORT_SUM: 17
+OHOS_REPORT_STATUS: class=ParityBatch4
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6891
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6447
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6275
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6410
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6409
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a vetoed vertical swipe that starts on an item scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:213:7)
+OHOS_REPORT_STATUS: stream=Error in a vetoed vertical swipe that starts on an item scrolls the parent Scroll, expect vetoed: the page scrolls: the label went up 0 px equals ok
+OHOS_REPORT_STATUS: test=a vetoed vertical swipe that starts on an item scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=4512
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a vertical swipe that starts on an item with drag off scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:221:7)
+OHOS_REPORT_STATUS: stream=Error in a vertical swipe that starts on an item with drag off scrolls the parent Scroll, expect drag off: the page scrolls: the label went up 0 px equals ok
+OHOS_REPORT_STATUS: test=a vertical swipe that starts on an item with drag off scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=4419
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4473
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a mouse wheel over a draggable item scrolls the page and begins no drag
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a mouse wheel over a draggable item scrolls the page and begins no drag
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3532
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that ends inside the item reports no tap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that ends inside the item reports no tap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3945
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tap, a long press and an accessory tap each call their own callback once and no other
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tap, a long press and an accessory tap each call their own callback once and no other
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9998
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that starts on the accessory reports no accessory tap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that starts on the accessory reports no accessory tap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8049
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=after a handled long press the same touch begins no drag
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=after a handled long press the same touch begins no drag
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10504
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a countdown reports start once, ticks, and finish once
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a countdown reports start once, ticks, and finish once
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11052
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isDragEnabled turned false during a drag ends it at once with cancelled true and springs back
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isDragEnabled turned false during a drag ends it at once with cancelled true and springs back
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9167
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched on during a drag: the item follows from then on
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched on during a drag: the item follows from then on
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6865
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched off during a drag: the item stays where it was, as on iOS
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=17
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched off during a drag: the item stays where it was, as on iOS
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8512
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: suiteconsuming=117460
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 17, Failure: 2, Error: 0, Pass: 15, Ignore: 0
+OHOS_REPORT_CODE: -1
+OHOS_REPORT_STATUS: taskconsuming=117460
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

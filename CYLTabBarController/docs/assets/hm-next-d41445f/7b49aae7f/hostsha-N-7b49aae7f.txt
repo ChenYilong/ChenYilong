@@ -1,0 +1,2 @@
+9b2b175fcf29d5c75a5d4ab9f8ef53bbc7602eecbb81768fcade949349828ac4 entry-emulator-unsigned.hap 29619046 bytes
+83330d6df687124c91468e7338195aba3314da20edec5fed92addeda46510601 entry-ohosTest-unsigned.hap 34126532 bytes

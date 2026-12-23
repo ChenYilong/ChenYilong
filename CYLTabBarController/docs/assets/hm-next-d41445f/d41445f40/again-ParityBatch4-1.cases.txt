@@ -1,0 +1,17 @@
+ParityBatch4 | a drag with no veto begins, moves and ends with cancelled false PASS 6891
+ParityBatch4 | a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px PASS 6447
+ParityBatch4 | a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end PASS 6275
+ParityBatch4 | a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards PASS 6410
+ParityBatch4 | dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one PASS 6409
+ParityBatch4 | a vetoed vertical swipe that starts on an item scrolls the parent Scroll FAIL 4512
+ParityBatch4 | a vertical swipe that starts on an item with drag off scrolls the parent Scroll FAIL 4419
+ParityBatch4 | control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll PASS 4473
+ParityBatch4 | a mouse wheel over a draggable item scrolls the page and begins no drag PASS 3532
+ParityBatch4 | a drag that ends inside the item reports no tap PASS 3945
+ParityBatch4 | a tap, a long press and an accessory tap each call their own callback once and no other PASS 9998
+ParityBatch4 | a drag that starts on the accessory reports no accessory tap PASS 8049
+ParityBatch4 | after a handled long press the same touch begins no drag PASS 10504
+ParityBatch4 | a countdown reports start once, ticks, and finish once PASS 11052
+ParityBatch4 | isDragEnabled turned false during a drag ends it at once with cancelled true and springs back PASS 9167
+ParityBatch4 | dragMovesView switched on during a drag: the item follows from then on PASS 6865
+ParityBatch4 | dragMovesView switched off during a drag: the item stays where it was, as on iOS PASS 8512

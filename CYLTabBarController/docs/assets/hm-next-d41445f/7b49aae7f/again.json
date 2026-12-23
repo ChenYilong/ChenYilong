@@ -1,0 +1,42 @@
+{
+ "ParityBatch4": [
+  {
+   "start": "2026-12-24T08:28:49+13:00",
+   "run": 17,
+   "failed": [
+    "a vetoed vertical swipe that starts on an item scrolls the parent Scroll",
+    "a vertical swipe that starts on an item with drag off scrolls the parent Scroll"
+   ],
+   "failed_before": {
+    "a vertical swipe that starts on an item with drag off scrolls the parent Scroll": [
+     "FAIL",
+     4413
+    ],
+    "a vetoed vertical swipe that starts on an item scrolls the parent Scroll": [
+     "FAIL",
+     4409
+    ]
+   }
+  }
+ ],
+ "ParityBatch5": [
+  {
+   "start": "2026-12-24T08:30:51+13:00",
+   "run": 26,
+   "failed": [
+    "stopAnimation() shows an own builder's animation again after it ended",
+    "showAnimationLastFrame() shows an own builder's animation again after it ended"
+   ],
+   "failed_before": {
+    "showAnimationLastFrame() shows an own builder's animation again after it ended": [
+     "FAIL",
+     2338
+    ],
+    "stopAnimation() shows an own builder's animation again after it ended": [
+     "FAIL",
+     2324
+    ]
+   }
+  }
+ ]
+}

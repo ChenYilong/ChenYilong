@@ -1,0 +1,20 @@
+--- /data/app/el1/bundle/public/com.cyl.tabbar.harmony
+ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory
+sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory
+find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony': No such file or directory
+--- /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap
+ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap: No such file or directory
+sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap: No such file or directory
+find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap': No such file or directory
+--- /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry/resources.index
+ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry/resources.index: No such file or directory
+sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry/resources.index: No such file or directory
+find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry/resources.index': No such file or directory
+--- /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test.hap
+ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test.hap: No such file or directory
+sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test.hap: No such file or directory
+find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test.hap': No such file or directory
+--- /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test/resources.index
+ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test/resources.index: No such file or directory
+sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test/resources.index: No such file or directory
+find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry_test/resources.index': No such file or directory

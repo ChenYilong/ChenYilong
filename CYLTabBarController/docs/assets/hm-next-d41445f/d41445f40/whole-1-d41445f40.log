@@ -1,0 +1,3312 @@
+# commit d41445f40396fd8e6639791dca891835818b01e6 tree 58935a16f5667a2915eef82270082c097a88e0d5 attempt whole-1 (this line is written by the host script)
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads the device ABIs from deviceInfo
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads the device ABIs from deviceInfo
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=15
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=PAG and Rive need arm64-v8a, Lottie SVGA and GIF need no native library
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=PAG and Rive need arm64-v8a, Lottie SVGA and GIF need no native library
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=34
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=this device: PAG and Rive are supported on arm64-v8a, and on x86_64 with the debug engine kit
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=this device: PAG and Rive are supported on arm64-v8a, and on x86_64 with the debug engine kit
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=32
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the x86_64 debug engine kit only ever adds x86_64, and only to the engines it ships
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the x86_64 debug engine kit only ever adds x86_64, and only to the engines it ships
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=33
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a simulated x86_64 device: Rive does not play and says why; arm64 plays it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a simulated x86_64 device: Rive does not play and says why; arm64 plays it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=18
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an app engine with a native library follows the same rule
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an app engine with a native library follows the same rule
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=18
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2157
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFallback
+OHOS_REPORT_STATUS: suiteconsuming=2307
+
+
+OHOS_REPORT_SUM: 4
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=re-exports what moved out of cyltabbar
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=re-exports what moved out of cyltabbar
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default policy is the tab one: loops only while selected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default policy is the tab one: loops only while selected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=loop while playing schedules the next pass without a selection
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=loop while playing schedules the next pass without a selection
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=cylRegisterRiveEngine registers Rive and keeps its ABIs (the x86_64 debug kit included)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=cylRegisterRiveEngine registers Rive and keeps its ABIs (the x86_64 debug kit included)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLRiveLoopPolicy
+OHOS_REPORT_STATUS: suiteconsuming=4
+
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "?"
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "?"
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "#", percent-decoded
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads options after "#", percent-decoded
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads both when "?" and "#" are present
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=reads both when "?" and "#" are present
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=keeps an unencoded color value whole
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=keeps an unencoded color value whole
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a path without options is the file
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a path without options is the file
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=writes the options into the fragment, sorted and percent-encoded
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=writes the options into the fragment, sorted and percent-encoded
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=replaces a fragment the URL had; no options gives the file
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=replaces a fragment the URL had; no options gives the file
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLRiveOptions
+OHOS_REPORT_STATUS: suiteconsuming=6
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=CYLTabBarDefaultHeight is 56 vp
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=CYLTabBarDefaultHeight is 56 vp
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the system tab bar on this device is CYLTabBarDefaultHeight tall
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the system tab bar on this device is CYLTabBarDefaultHeight tall
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1040
+
+
+OHOS_REPORT_STATUS: class=CYLTabBarHeight
+OHOS_REPORT_STATUS: suiteconsuming=1041
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=DemoTeardown
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=counts the callbacks that ran and listeners hear them
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=counts the callbacks that ran and listeners hear them
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the status line follows the countdown
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the status line follows the countdown
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=DemoTeardown
+OHOS_REPORT_STATUS: suiteconsuming=2
+
+
+OHOS_REPORT_SUM: 8
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rim is the Android bright hairline, the same on every edge, in light and dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rim is the Android bright hairline, the same on every edge, in light and dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the sheen is bright at the top and clear in the middle, in both modes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the sheen is bright at the top and clear in the middle, in both modes
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the tab bar capsule reads the same rim and sheen as a tag, in light and dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the tab bar capsule reads the same rim and sheen as a tag, in light and dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint alphas are 0.10 light and 0.04 dark, the colours carry them
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint alphas are 0.10 light and 0.04 dark, the colours carry them
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=27
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint follows the mode: frosted 10 percent light, white 4 percent in dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=27
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the default glass tint follows the mode: frosted 10 percent light, white 4 percent in dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=28
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the mode comes from AppStorage cyl_colorMode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=28
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the mode comes from AppStorage cyl_colorMode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=29
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with cyl_colorMode unset the system dark / light mode decides; an explicit key wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=29
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with cyl_colorMode unset the system dark / light mode decides; an explicit key wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=30
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the background effect is the Android/web glass values and only a drawn Liquid Glass gets it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: current=30
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the background effect is the Android/web glass values and only a drawn Liquid Glass gets it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLGlassHighlight
+OHOS_REPORT_STATUS: suiteconsuming=16
+
+
+OHOS_REPORT_SUM: 14
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=31
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the constants are the ClassifyMenu rule
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=31
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the constants are the ClassifyMenu rule
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=32
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dark text on the default dark glass becomes lighter and passes 4.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=32
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dark text on the default dark glass becomes lighter and passes 4.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=33
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark icon reaches 3:1 with its hue kept and alpha kept
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=33
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark icon reaches 3:1 with its hue kept and alpha kept
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=34
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=black is lifted to a gray and never above white
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=34
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=black is lifted to a gray and never above white
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=35
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light colour, white and a passing colour are returned unchanged
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=35
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light colour, white and a passing colour are returned unchanged
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=36
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit glass tint raises the reference and the colour still passes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=36
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit glass tint raises the reference and the colour still passes
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=37
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=unset, a resource and a Color constant style input are returned as they are
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=37
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=unset, a resource and a Color constant style input are returned as they are
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=38
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a number colour stays a number and is lightened
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=38
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a number colour stays a number and is lightened
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=39
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the pure function gives the same output for the same input
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=39
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the pure function gives the same output for the same input
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=40
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass lifts dark text and an icon on the drawn dark glass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=40
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass lifts dark text and an icon on the drawn dark glass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=41
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone in light mode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=41
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone in light mode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=42
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone on the flat style even in dark mode
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=42
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass leaves the colour alone on the flat style even in dark mode
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=43
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass picks 3 for an icon and 4.5 for a text
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=43
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass picks 3 for an icon and 4.5 for a text
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=44
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass returns a resource, an unset and a Color constant colour as they are
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: current=44
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlass returns a resource, an unset and a Color constant colour as they are
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemContrast
+OHOS_REPORT_STATUS: suiteconsuming=21
+
+
+OHOS_REPORT_SUM: 14
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=45
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rendered reference is max(model, floor) and the model is unchanged
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=45
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the rendered reference is max(model, floor) and the model is unchanged
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=46
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit #3C3C43 title on drawn dark glass reaches 4.5 against the rendered glass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=46
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an explicit #3C3C43 title on drawn dark glass reaches 4.5 against the rendered glass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=47
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlassState follows the drawn glass and the mode only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=47
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=adaptedOnGlassState follows the drawn glass and the mode only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=48
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=own beats subclass-explicit beats stack beats subclass built-in beats the component built-in (flat: nothing adapted)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=48
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=own beats subclass-explicit beats stack beats subclass built-in beats the component built-in (flat: nothing adapted)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=49
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=every level is adapted on drawn dark glass: title 4.5, icon 3
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=49
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=every level is adapted on drawn dark glass: title 4.5, icon 3
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=50
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a missing selected subclass value falls back to the normal one, the disabled one does not
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=50
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a missing selected subclass value falls back to the normal one, the disabled one does not
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=51
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass built-in level has a selected value that falls back to the normal one, and is not used while disabled
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=51
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass built-in level has a selected value that falls back to the normal one, and is not used while disabled
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=52
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look is not adapted on drawn dark glass, an explicit disabled colour is
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=52
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look is not adapted on drawn dark glass, an explicit disabled colour is
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=53
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=component built-in colours: normal white keeps its resource, selected blue is adapted on drawn dark glass only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=53
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=component built-in colours: normal white keeps its resource, selected blue is adapted on drawn dark glass only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=54
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dynamic colour (a resource) is never adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=54
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dynamic colour (a resource) is never adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=55
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isSet treats undefined and blank text as not set
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=55
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isSet treats undefined and blank text as not set
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=56
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resolvedContentHorizontalInset and isAnimationEngineAvailable forward to what exists
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=56
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resolvedContentHorizontalInset and isAnimationEngineAvailable forward to what exists
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=57
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a selected item rests on the last frame with showsLastFrameWhenSelected, and a restart still plays
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=57
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a selected item rests on the last frame with showsLastFrameWhenSelected, and a restart still plays
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=58
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=without the option a selected item plays, and turning the option on or off while selected follows
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: current=58
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=without the option a selected item plays, and turning the option on or off while selected follows
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemColorResolver
+OHOS_REPORT_STATUS: suiteconsuming=21
+
+
+OHOS_REPORT_SUM: 8
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=59
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normalizes the mode: case-insensitive, unknown is automatic
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=59
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=normalizes the mode: case-insensitive, unknown is automatic
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=60
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template without icon colors: the selected icon is the selected tint, the unselected one the unselected tint
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=60
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template without icon colors: the selected icon is the selected tint, the unselected one the unselected tint
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=61
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template with an explicit icon color: the explicit color wins
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=61
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=template with an explicit icon color: the explicit color wins
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=62
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=original: never tinted, even with an explicit icon color
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=62
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=original: never tinted, even with an explicit icon color
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=63
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=automatic (and unset): tinted only by an explicit icon color
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=63
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=automatic (and unset): tinted only by an explicit icon color
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=64
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=FlatDesign unselected (D2): an unset mode without an icon color takes the unselected tint; original and an explicit color still win
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=64
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=FlatDesign unselected (D2): an unset mode without an icon color takes the unselected tint; original and an explicit color still win
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=65
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=classic bar background (D3): unset follows the color mode, a set color is kept
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=65
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=classic bar background (D3): unset follows the color mode, a set color is kept
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=66
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=fill color: the tint for a tinted icon (SVG fill art), none for an untinted one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: current=66
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=fill color: the tint for a tinted icon (SVG fill art), none for an untinted one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLIconRenderingMode
+OHOS_REPORT_STATUS: suiteconsuming=6
+
+
+OHOS_REPORT_SUM: 11
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=67
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the flat reference is the fill over black; clear and resource fills have none
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=67
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the flat reference is the fill over black; clear and resource fills have none
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=68
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark title on the dark flat fill reaches 4.5 in dark mode only
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=68
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a dark title on the dark flat fill reaches 4.5 in dark mode only
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=69
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=flat without a fill is not adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=69
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=flat without a fill is not adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=70
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a half-alpha white fill caps at white; a half-alpha dark fill reaches 4.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=70
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a half-alpha white fill caps at white; a half-alpha dark fill reaches 4.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=71
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light fill never turns a mid-grey title white
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=71
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a light fill never turns a mid-grey title white
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=72
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an icon is lifted to 3
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=72
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an icon is lifted to 3
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=73
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look of a built-in is not adapted on a flat fill
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=73
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the disabled look of a built-in is not adapted on a flat fill
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=74
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a host role: explicit > subclass built-in > component built-in, adapted by its kind; the disabled built-in is not adapted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=74
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a host role: explicit > subclass built-in > component built-in, adapted by its kind; the disabled built-in is not adapted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=75
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass disabled built-in replaces the component disabled colour of the item title
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=75
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the subclass disabled built-in replaces the component disabled colour of the item title
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=76
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a lifted colour meets the floor after rounding to bytes (no slack)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=76
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a lifted colour meets the floor after rounding to bytes (no slack)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=77
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=glass keeps the glass reference (the flat fill is ignored)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: current=77
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=glass keeps the glass reference (the flat fill is ignored)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemFlatContrast
+OHOS_REPORT_STATUS: suiteconsuming=11
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=78
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge sits on the title top right corner
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=78
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge sits on the title top right corner
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1509
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=79
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge is drawn on the trailing half of the title
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: current=79
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=with no icon the badge is drawn on the trailing half of the title
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=554
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemBadgeAnchor
+OHOS_REPORT_STATUS: suiteconsuming=2063
+
+
+OHOS_REPORT_SUM: 1
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: current=80
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the badge moves when the anchor width changes
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: current=80
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the badge moves when the anchor width changes
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2318
+
+
+OHOS_REPORT_STATUS: class=CYLBadgeAnchorWidth
+OHOS_REPORT_STATUS: suiteconsuming=2318
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=81
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a title-only plus button draws its badge on the title top right corner
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=81
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a title-only plus button draws its badge on the title top right corner
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1545
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=82
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tab title too long for its slot stays on one line
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: current=82
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tab title too long for its slot stays on one line
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=509
+
+
+OHOS_REPORT_STATUS: class=CYLPlusButtonTitleBadgeAnchor
+OHOS_REPORT_STATUS: suiteconsuming=2054
+
+
+OHOS_REPORT_SUM: 3
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=83
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the skin value wins, in any case of letters
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=83
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the skin value wins, in any case of letters
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=84
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a separate dark theme skin without a value is dark
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=84
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a separate dark theme skin without a value is dark
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=85
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=one skin for both modes is not dark by that alone
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: current=85
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=one skin for both modes is not dark by that alone
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=CYLSkinUserInterfaceStyle
+OHOS_REPORT_STATUS: suiteconsuming=2
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=86
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=86
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=slots stay equal for short titles and follow a long one, with the lens on it
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3008
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=87
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: current=87
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8818
+
+
+OHOS_REPORT_STATUS: class=CYLTabSlotWidths
+OHOS_REPORT_STATUS: suiteconsuming=11826
+
+
+OHOS_REPORT_SUM: 7
+OHOS_REPORT_STATUS: class=ParityBatch2
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=88
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a controller that is not attached reads idle, not ready, not failed
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=88
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a controller that is not attached reads idle, not ready, not failed
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=89
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationReady is true once the Lottie file is loaded, and that item is not failed
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=89
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationReady is true once the Lottie file is loaded, and that item is not failed
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2183
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=90
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationFailed is true for a file that does not exist, and that item is not ready
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=90
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationFailed is true for a file that does not exist, and that item is not ready
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=96
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=91
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationReady is true while the file is still loading
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=91
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=animationReady is true while the file is still loading
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=90
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=92
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() raises animationRestartCount by exactly one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=92
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() raises animationRestartCount by exactly one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1030
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=93
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=93
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7052
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=94
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resetCountdown() reads idle again after a countdown was running
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: current=94
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=resetCountdown() reads idle again after a countdown was running
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2007
+
+
+OHOS_REPORT_STATUS: class=ParityBatch2
+OHOS_REPORT_STATUS: suiteconsuming=12459
+
+
+OHOS_REPORT_SUM: 18
+OHOS_REPORT_STATUS: class=ParityBatch3
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=95
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=95
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6115
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=96
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=96
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8100
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=97
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=97
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3262
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=98
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=98
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4775
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=99
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an inset on one side only: the other sides are 0, so the item is the content plus that inset
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=99
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an inset on one side only: the other sides are 0, so the item is the content plus that inset
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7127
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=100
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=100
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11831
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=101
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=101
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3969
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=102
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=102
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2650
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=103
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=103
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5539
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=104
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=104
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2652
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=105
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=105
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9235
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=106
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an accessory of 0 x 0 draws no picture and no spacing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=106
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an accessory of 0 x 0 draws no picture and no spacing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9961
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=107
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=content insets of 2 and of 0 are the whole margin, with no minimum height
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=107
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=content insets of 2 and of 0 are the whole margin, with no minimum height
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=13481
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=108
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets replace the countdown button's 8 / 12 margin
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=108
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets replace the countdown button's 8 / 12 margin
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10834
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=109
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets add to a bare icon's size
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=109
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets add to a bare icon's size
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11803
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=110
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=110
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=12473
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=111
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=111
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylText entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:119:33)
+OHOS_REPORT_STATUS: stream=Error in vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all, expect cyl-p3-row-plain on screen equals cyl-p3-row-plain missing
+OHOS_REPORT_STATUS: test=vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=12338
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=112
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: Leading is the right edge on both axes and the content insets stay left and right
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=112
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: Leading is the right edge on both axes and the content insets stay left and right
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4244
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: suiteconsuming=140389
+
+
+OHOS_REPORT_SUM: 17
+OHOS_REPORT_STATUS: class=ParityBatch4
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=113
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=113
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag with no veto begins, moves and ends with cancelled false
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6710
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=114
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=114
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6574
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=115
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=115
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6327
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=116
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=116
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6487
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=117
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=117
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6507
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=118
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a vetoed vertical swipe that starts on an item scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=118
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:213:7)
+OHOS_REPORT_STATUS: stream=Error in a vetoed vertical swipe that starts on an item scrolls the parent Scroll, expect vetoed: the page scrolls: the label went up 0 px equals ok
+OHOS_REPORT_STATUS: test=a vetoed vertical swipe that starts on an item scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=4573
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=119
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a vertical swipe that starts on an item with drag off scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=119
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+    at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch4.test.ets:221:7)
+OHOS_REPORT_STATUS: stream=Error in a vertical swipe that starts on an item with drag off scrolls the parent Scroll, expect drag off: the page scrolls: the label went up 0 px equals ok
+OHOS_REPORT_STATUS: test=a vertical swipe that starts on an item with drag off scrolls the parent Scroll
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=4522
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=120
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=120
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4654
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=121
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a mouse wheel over a draggable item scrolls the page and begins no drag
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=121
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a mouse wheel over a draggable item scrolls the page and begins no drag
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3552
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=122
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that ends inside the item reports no tap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=122
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that ends inside the item reports no tap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3989
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=123
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tap, a long press and an accessory tap each call their own callback once and no other
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=123
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a tap, a long press and an accessory tap each call their own callback once and no other
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10126
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=124
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that starts on the accessory reports no accessory tap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=124
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a drag that starts on the accessory reports no accessory tap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8086
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=125
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=after a handled long press the same touch begins no drag
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=125
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=after a handled long press the same touch begins no drag
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10359
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=126
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a countdown reports start once, ticks, and finish once
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=126
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a countdown reports start once, ticks, and finish once
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10990
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=127
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isDragEnabled turned false during a drag ends it at once with cancelled true and springs back
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=127
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=isDragEnabled turned false during a drag ends it at once with cancelled true and springs back
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9269
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=128
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched on during a drag: the item follows from then on
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=128
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched on during a drag: the item follows from then on
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6894
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=129
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched off during a drag: the item stays where it was, as on iOS
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: current=129
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView switched off during a drag: the item stays where it was, as on iOS
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8688
+
+
+OHOS_REPORT_STATUS: class=ParityBatch4
+OHOS_REPORT_STATUS: suiteconsuming=118307
+
+
+OHOS_REPORT_SUM: 26
+OHOS_REPORT_STATUS: class=ParityBatch5
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=130
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=130
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3668
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=131
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=131
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1797
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=132
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=132
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1803
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=133
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=133
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1040
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=134
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=134
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1756
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=135
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=135
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4636
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=136
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=136
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6013
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=137
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() posts didStop once while playing and not again
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=137
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() posts didStop once while playing and not again
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7108
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=138
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows looping turned on after an ended pass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=138
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows looping turned on after an ended pass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4390
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=139
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned on while playing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=139
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned on while playing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5364
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=140
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned off
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=140
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned off
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4319
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=141
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stop kept until the item appears stops it and posts no didStop
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=141
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stop kept until the item appears stops it and posts no didStop
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4433
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=142
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops a host-driven player on its first frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=142
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops a host-driven player on its first frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3171
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=143
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven player's last frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=143
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven player's last frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3212
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=144
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAtProgress(1) and stopAtProgress(0) on the handed-out player show the last and the first frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=144
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAtProgress(1) and stopAtProgress(0) on the handed-out player show the last and the first frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4164
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=145
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() before the file is ready still stops the item
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=145
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() before the file is ready still stops the item
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2227
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=146
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() before the file is ready still shows the last frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=146
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() before the file is ready still shows the last frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2240
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=147
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() on a controller before its item is on screen is kept for that item
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=147
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() on a controller before its item is on screen is kept for that item
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2244
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=148
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stopped item stays stopped when looping is turned on
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=148
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stopped item stays stopped when looping is turned on
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4225
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=149
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=149
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6045
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=150
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=150
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6059
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=151
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=151
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6491
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=152
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=152
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6538
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=153
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a GIF item shows its last frame and stops on 0
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=153
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a GIF item shows its last frame and stops on 0
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5130
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=154
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a SVGA item shows its last frame and stops on its resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=154
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a SVGA item shows its last frame and stops on its resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5163
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=155
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a resting progress outside 0...1 is limited
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=155
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a resting progress outside 0...1 is limited
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: suiteconsuming=103236
+
+
+OHOS_REPORT_SUM: 6
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=156
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dispatchesItemTaps true: an item with an action runs only that action, a tap elsewhere runs the background action
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=156
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dispatchesItemTaps true: an item with an action runs only that action, a tap elsewhere runs the background action
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4560
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=157
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dispatchesItemTaps false without a background action: the host row gets the tap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=157
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dispatchesItemTaps false without a background action: the host row gets the tap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1798
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=158
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=turning dispatchesItemTaps off while the stack is on screen hands the taps to the host row
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=158
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=turning dispatchesItemTaps off while the stack is on screen hands the taps to the host row
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1572
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=159
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=axis horizontal set while the stack is on screen puts the second item beside the first
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=159
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=axis horizontal set while the stack is on screen puts the second item beside the first
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=997
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=160
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stack created with dispatchesItemTaps false leaves the tap to the host row
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=160
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stack created with dispatchesItemTaps false leaves the tap to the host row
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=702
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=161
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: the gap of a horizontal stack stays between the two items
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: current=161
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: the gap of a horizontal stack stays between the two items
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3541
+
+
+OHOS_REPORT_STATUS: class=CYLAnimatedItemStackTaps
+OHOS_REPORT_STATUS: suiteconsuming=13170
+
+
+OHOS_REPORT_SUM: 2
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+
+
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+OHOS_REPORT_STATUS: current=162
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the seconds left are rounded up
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+OHOS_REPORT_STATUS: current=162
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the seconds left are rounded up
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3033
+
+
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+OHOS_REPORT_STATUS: current=163
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the seconds left are read from the clock
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+OHOS_REPORT_STATUS: current=163
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the seconds left are read from the clock
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=15
+
+
+OHOS_REPORT_STATUS: class=CYLCountdownRoundUp
+OHOS_REPORT_STATUS: suiteconsuming=3048
+
+
+OHOS_REPORT_SUM: 1
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: current=164
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0, its first tag and the first tag of its last section
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: current=164
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=164
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0, its first tag and the first tag of its last section
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2565
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: suiteconsuming=2565
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 164, Failure: 3, Error: 0, Pass: 161, Ignore: 0
+OHOS_REPORT_CODE: -1
+OHOS_REPORT_STATUS: taskconsuming=414872
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

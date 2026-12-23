@@ -1,0 +1,96 @@
+prepare start: 2026-12-24T04:51:54+13:00
+host: MINGW64_NT-10.0-22631, git version 2.51.1.windows.1
+archived commit (git rev-parse): b3119516cedb4980e3c90af4601304d7dcbb30a1
+archive (git -c core.autocrlf=false -c core.eol=lf archive --format=tar): sha256 8e3423a74a7ad4271f37462b8e258a395e41b442da36780a2cdede76c88803f1, 117872640 bytes
+commit id stored in the tar header (git get-tar-commit-id): b3119516cedb4980e3c90af4601304d7dcbb30a1
+tree check of the archive (tree-from-tar.py, reads the tar file itself):
+entries read from the tar headers: regular 100644 4976, executable 100755 521, symlink 120000 92 (commit has 5589 entries, tar has 5589)
+tree hash computed from the tar file, bytes as archived: 93d54a22836e833a0ed6223f919ac9560bfa7a30
+entries whose archived bytes differ from the commit blob only by CRLF added by git archive: 3 ['CrossPlatform/react-native-cyltabbar/example-pag/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example-rive/android/gradlew.bat', 'CrossPlatform/react-native-cyltabbar/example/android/gradlew.bat']
+entries whose archived bytes differ in any other way: 0 []; commit entries missing in the tar: 0
+tree hash computed from the tar file, those CRLF entries read with LF: 96ba07dfa39d39b9b604e863db4e07bd05d7344a
+tree hash of the commit (git rev-parse b3119516cedb4980e3c90af4601304d7dcbb30a1^{tree}): 96ba07dfa39d39b9b604e863db4e07bd05d7344a
+tree match: yes
+tree of the reference commit eea4517520efafdce77709638e6d1b4013fbd603: 98ad69ad159c7115bdd66007b51251795a2c3f30
+tar extract exit code 2; error lines: 2
+files on disk after the extraction: 11041. Entries of the commit: 5497 regular files + 92 symlinks = 5589
+what tar wrote for the 92 symlinks (this host cannot create symlinks, MSYS writes a copy of the target): 2 folders copied with 5454 files, 90 single files copied, 0 not written
+5497 regular + 5454 in copied folders + 90 copied files = 11041; difference to the files on disk: 0
+  largest copied folder:  5050 files  Example-Swift/LocalPackages/CYLTabBarController-Swift
+  largest copied folder:   404 files  .claude/skills
+blob check of the extracted files, before the build (git hash-object --no-filters against git ls-tree):
+extracted: CrossPlatform/harmonyos-cyltabbar and scripts in the commit: 661 files; on disk: 661 files
+extracted: compared 661, equal 661, different 0; in the commit but not on disk 0; on disk but not in the commit 0
+prepare end: 2026-12-24T04:52:17+13:00
+heavy lock held by this build: r65-hm
+blob check again, directly before the build:
+extracted: CrossPlatform/harmonyos-cyltabbar and scripts in the commit: 661 files; on disk: 661 files
+extracted: compared 661, equal 661, different 0; in the commit but not on disk 0; on disk but not in the commit 0
+build start: 2026-12-24T05:03:37+13:00
+build command: PYTHON=<LOGS>/py3 bash scripts/harmonyos-build.sh <OUT>/b-r39-b3119516c --ohos-test (cwd = the extracted archive)
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g39-b3119516c/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 48 s 319 ms 
+> hvigor BUILD SUCCESSFUL in 16 s 531 ms 
+> hvigor BUILD SUCCESSFUL in 13 s 189 ms 
+<OUT>/b-r39-b3119516c/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r39-b3119516c/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 34 s 175 ms 
+<OUT>/b-r39-b3119516c/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+build exit=0 end: 2026-12-24T05:07:03+13:00
+blob check of the copy that hvigor compiled (the build script copies the module folders to the build folder), after the build:
+staged: CrossPlatform/harmonyos-cyltabbar in the commit: 564 files; on disk: 664 files
+staged: compared 561, equal 557, different 4; in the commit but not on disk 3; on disk but not in the commit 103
+  different: cylanimateditem_lottie/oh-package-lock.json5  85a650e740876fa3d55c43d71bfa386e1f447934
+  different: cylanimateditem_pag/oh-package-lock.json5  9a17670615ef197cfa60b41b43d7948df21f0bc8
+  different: cylanimateditem_rive/oh-package-lock.json5  e6030cc066458dcce044b197b38b524d95d4729e
+  different: entry/oh-package-lock.json5  3cbf7ee4cf20f9079e38a2a72bd9d32d1fc66812
+  not on disk: .gitignore
+  not on disk: README.md
+  not on disk: classifymenu.pin
+  not in the commit: build-ohostest.log  0763966fbe5358976bb1086ea6b5184ee8408d58
+  not in the commit: build.log  01dd685afc4420aa2f49d85f6f8c3a6a59566401
+  not in the commit: cylanimateditem/BuildProfile.ets  e1ef1de726730c846bdabcb3e340f76b00aa4d01
+  not in the commit: cylanimateditem/oh-package-lock.json5  8f2f0646c22e9714c7d843cf6df59abcacc99ba6
+  not in the commit: cylanimateditem_lottie/BuildProfile.ets  e1ef1de726730c846bdabcb3e340f76b00aa4d01
+  not in the commit: cylanimateditem_pag/BuildProfile.ets  e1ef1de726730c846bdabcb3e340f76b00aa4d01
+  not in the commit: cylanimateditem_rive/BuildProfile.ets  e1ef1de726730c846bdabcb3e340f76b00aa4d01
+  not in the commit: cylanimateditemrive/BuildProfile.ets  e1ef1de726730c846bdabcb3e340f76b00aa4d01
+  not in the commit: cylanimateditemrive/oh-package-lock.json5  49d3af9e9ced52eb10c943030ed5cf0dd56b19aa
+  not in the commit: cylbadge/BuildProfile.ets  4c50b1d56dce028a6567a8d489336500643d9975
+  not in the commit: cylbadge/oh-package-lock.json5  369f61097845e4b6c540b902a594b0407b658334
+  not in the commit: cylclassifymenu/.pinned-sha  9e43f8d12121a4bf3475c2b227add77daa9bb466
+  not in the commit: cylclassifymenu/BuildProfile.ets  a4e5c93277f2dbcf7da0b6be24c921cb798e6fa1
+  not in the commit: cylclassifymenu/Index.ets  4b10bc741e8da95727171a9973f9582d9399adc2
+  not in the commit: cylclassifymenu/LICENSE  985a27d26c2aeb3da5ef8efa07925eccd57d0897
+  not in the commit: cylclassifymenu/build-profile.json5  89cf2e8bd0c256199c7b86758d64dc505613fb7e
+  not in the commit: cylclassifymenu/hvigorfile.ts  3bd9703d0c474134cd007c08917aa9dc192b241b
+  not in the commit: cylclassifymenu/oh-package-lock.json5  ad5da806b47b94b4fbc853f2138c8fb3a420d26c
+  not in the commit: cylclassifymenu/oh-package.json5  1c0c1794e9b3efdf107a730bd22339e680337fa6
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLClassifyMenuViewController.ets  6b790619872c056d51764d1427ab7db2d2caaa51
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLClassifyMenuWindow.ets  7f1b13809aa87559e4beafd1cf197c911857fede
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLCollectionViewCell.ets  447179561a293156dec202ae09045484e1a7278a
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLCollectionViewLeftAlignedLayout.ets  4adf6f0b94f37351a6e8de3e3945cf5952f4d4ab
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLFilterBaseController.ets  74a850289ea6bf4789b5eb54f688efc222991c09
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLFilterCollectionCell.ets  eb062aedf71d78102a09e9c5eed26fb4b4edf59e
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLFilterHeaderView.ets  3e560318755ef340739a5ca7078ff93359afcfd7
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLFilterParamsTool.ets  cdf1b9122dd195d8e061b216ac44ef5172a56488
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLIndexPathButton.ets  d978dbeb7c65fcd7d3a955f47b332f4befe35527
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLLog.ets  717c097e71470c8babb79f855a60d7b6510e68cc
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLMultipleFilterController.ets  5af6f5c2041372f8f4094ddfe23101729848c088
+  not in the commit: cylclassifymenu/src/main/ets/classify/CYLRightImageButton.ets  4c4cc4b23dba054fb45459d3940f696ea7bc7ac6
+  not in the commit: cylclassifymenu/src/main/ets/classify/ClassifyIndex.ets  799c7d93cd8ad8a03728c7ef57762e90ae306135
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLAnimationPlayer.ets  1f634c7e61560f106d2012adf3952f8ac7cbb0df
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagAnimatedIcon.ets  e3d7cbb654b28587562fc6e4dca334433b709efd
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagListAddItemView.ets  1da7a500e43453e74282d61bbfd365c10afd3e42
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagListModel.ets  8585180212ede573a0e6877644351a47afe75025
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagListState.ets  dfdc5b8e45341384d137fe1bb881ebbed8263e01
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagListSupplementaryView.ets  a42cc6f4c2cf16100fdf44e537d87260728d2a7a
+  not in the commit: cylclassifymenu/src/main/ets/components/CYLTagListView.ets  b32a98a3ebc29234e4f37aa3b03fd8b3b7725c1e
+  not in the commit: cylclassifymenu/src/main/ets/core/CYLAccessibilitySelected.ets  2351e8d1d20342b1d6a258fd417d1fd737a63500
+  not in the commit: ... and 63 more
+hvigor BUILD SUCCESSFUL lines: 4; BUILD FAILED lines: 0
+raw hvigor logs: ArkTS:ERROR 0; ArkTS:WARN app 249 + ohosTest 67
+sha256 96981ce99804af09ad70cc0284355396ba7de390e2ad0ae33ac66123075648f4  entry-emulator-unsigned.hap  (29605622 bytes)
+sha256 c9e38a89f0751e9c28d268db7f0d4a8278e0c648fd930e2a40140f604385bfe2  entry-ohosTest-unsigned.hap  (34101704 bytes)
+sha256 8fbdca510de32d3793fb91d26bae545e3e3366e88fb458da466f3ab692ba73aa  entry-default-unsigned.hap  (39773547 bytes)
+done: 2026-12-24T05:07:04+13:00

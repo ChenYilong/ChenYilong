@@ -1,0 +1,20 @@
+commit b3119516cedb4980e3c90af4601304d7dcbb30a1 tree 96ba07dfa39d39b9b604e863db4e07bd05d7344a
+attempt whole-1 mode=full host start 2026-12-24T05:07:49+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-24 00:08:00
+aa test exit code: 0 (124 = the host timeout of 900 s ended it)  seconds: 338  host end 2026-12-24T05:13:38+13:00
+device clock after: 2026-12-24 00:13:38
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+whole-1-b3119516c.log 162 cases 133 PASS 29 FAIL; over 15000 ms: [('ParityBatch5', 'didStop follows looping turned on after an ended pass and the last-frame flag turned on', 15003)]
+slowest 5:
+   15003 ParityBatch5 | didStop follows looping turned on after an ended pass and the last-frame flag turned on
+   13581 ParityBatch3 | content insets of 2 and of 0 are the whole margin, with no minimum height
+   13574 ParityBatch3 | vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+   12626 ParityBatch3 | iconHidden also hides the badge on a title without an icon
+   12263 ParityBatch5 | stopAnimation() posts didStop once while playing and not again
+OHOS_REPORT_RESULT: stream=Tests run: 162, Failure: 5, Error: 24, Pass: 133, Ignore: 0
+OHOS_REPORT_CODE: -1
+host done 2026-12-24T05:13:39+13:00

@@ -1,0 +1,20 @@
+commit 7b49aae7f7cfb804a226160ae459bba913608c49 tree 8d41fea6f82e874475183c7a7d8505d024ce5d92
+attempt whole-1 mode=full host start 2026-12-24T08:23:17+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-24 03:23:28
+aa test exit code: 0 (124 = the host timeout of 900 s ended it)  seconds: 314  host end 2026-12-24T08:28:42+13:00
+device clock after: 2026-12-24 03:28:42
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+whole-1-7b49aae7f.log 164 cases 160 PASS 4 FAIL; over 15000 ms: []
+slowest 5:
+   10987 ParityBatch4 | a countdown reports start once, ticks, and finish once
+   10528 ParityBatch4 | after a handled long press the same touch begins no drag
+   10111 ParityBatch4 | a tap, a long press and an accessory tap each call their own callback once and no other
+   9115 ParityBatch4 | isDragEnabled turned false during a drag ends it at once with cancelled true and springs back
+   8854 CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering
+OHOS_REPORT_RESULT: stream=Tests run: 164, Failure: 4, Error: 0, Pass: 160, Ignore: 0
+OHOS_REPORT_CODE: -1
+host done 2026-12-24T08:28:44+13:00

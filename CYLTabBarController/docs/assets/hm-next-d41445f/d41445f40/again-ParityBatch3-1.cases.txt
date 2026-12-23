@@ -1,0 +1,18 @@
+ParityBatch3 | alignment Leading puts the title against the leading edge, Center does not PASS 7465
+ParityBatch3 | contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom PASS 7825
+ParityBatch3 | the four insets together: the gaps to the left and right, top and bottom differ by the inset difference PASS 3075
+ParityBatch3 | vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge PASS 4703
+ParityBatch3 | an inset on one side only: the other sides are 0, so the item is the content plus that inset PASS 7046
+ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box PASS 11626
+ParityBatch3 | iconHidden keeps the size of the item and hides the icon PASS 4103
+ParityBatch3 | iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable PASS 2610
+ParityBatch3 | dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end PASS 5364
+ParityBatch3 | dragMovesView false (control): the drag is reported but the title does not move PASS 2595
+ParityBatch3 | vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres PASS 8986
+ParityBatch3 | an accessory of 0 x 0 draws no picture and no spacing PASS 9767
+ParityBatch3 | content insets of 2 and of 0 are the whole margin, with no minimum height PASS 12288
+ParityBatch3 | the content insets replace the countdown button's 8 / 12 margin PASS 10664
+ParityBatch3 | the content insets add to a bare icon's size PASS 11375
+ParityBatch3 | iconHidden also hides the badge on a title without an icon PASS 12448
+ParityBatch3 | vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all FAIL 13696
+ParityBatch3 | right to left: Leading is the right edge on both axes and the content insets stay left and right PASS 4156

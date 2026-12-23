@@ -1,0 +1,85 @@
+== 2026-12-24T05:27:06+13:00 sha d41445f40396fd8e6639791dca891835818b01e6 tree 58935a16f5667a2915eef82270082c097a88e0d5; waiting for the lock
+GOT r68-hm 2026-12-24T05:36:53+13:00
+build rc=0 2026-12-24T05:40:15+13:00
+  not in the commit: cylclassifymenu/src/main/ets/core/CYLAccessibilitySelected.ets  2351e8d1d20342b1d6a258fd417d1fd737a63500
+  not in the commit: ... and 63 more
+hvigor BUILD SUCCESSFUL lines: 4; BUILD FAILED lines: 0
+raw hvigor logs: ArkTS:ERROR 0; ArkTS:WARN app 249 + ohosTest 67
+sha256 5bc5b7e42a3c5492ee79cae65df1c94e7d0319028bd2c2a758977c245511d38e  entry-emulator-unsigned.hap  (29605797 bytes)
+sha256 ebee0e6e6480541a51a780e0bc0ea2e69cedc54de84533dda78ad7dfd5725ea6  entry-ohosTest-unsigned.hap  (34104089 bytes)
+sha256 8a52a7dc26549ad67da4714110dca036676c97a668cdcffc8bb1ecfa98275184  entry-default-unsigned.hap  (39773722 bytes)
+done: 2026-12-24T05:40:15+13:00
+2026-12-24T05:40:15+13:00 HAP check against <LOGS>/r39/build-d41445f40.out
+EQUAL  entry-emulator-unsigned.hap file 5bc5b7e42a3c5492ee79cae65df1c94e7d0319028bd2c2a758977c245511d38e 29605797 bytes | build output 5bc5b7e42a3c5492ee79cae65df1c94e7d0319028bd2c2a758977c245511d38e 29605797 bytes
+EQUAL  entry-ohosTest-unsigned.hap file ebee0e6e6480541a51a780e0bc0ea2e69cedc54de84533dda78ad7dfd5725ea6 34104089 bytes | build output ebee0e6e6480541a51a780e0bc0ea2e69cedc54de84533dda78ad7dfd5725ea6 34104089 bytes
+RESULT OK, same files as the build output
+faultlog files at the start of block N: 24
+2026-12-24T05:40:22.737+13:00 cpu=17.7 top5=python:4.6,MsMpEng:3.4,claude:1.8,explorer:1.2,InstallMonitor:1.1 freeMB=20500 emu=0.7 dt=5.0 me=0.0
+2026-12-24T05:40:27.735+13:00 cpu=18.3 top5=python:7.7,MsMpEng:3.1,bun:1.3,WmiPrvSE:1.0,MSPCManagerCore:0.9 freeMB=20609 emu=0.8 dt=5.0 me=0.0
+device information for block N, host time 2026-12-24T05:40:28+13:00, sha d41445f40396fd8e6639791dca891835818b01e6
+
+[host] deployed config.ini of the Mate 70 Pro (path not written)
+  name = Mate 70 Pro
+  hmShowVersion = HarmonyOS 6.0.1(21)
+  guest.version = HarmonyOS 6.0.0.112(SP3)
+  image.sysdir.1 = system-image/HarmonyOS-6.0.1/phone_all_x86/
+  hw.cpu.arch = x86_64
+  hmApiVersion = 21
+  hw.lcd.width = 1316
+  hw.lcd.height = 2832
+[host] running Huawei Emulator.exe (command line with -hvd; paths not written)
+  -hvd "Mate 70 Pro"  process start time 2026-12-23T15:17:04.0319430+13:00
+[device] param get
+  const.product.name = emulator
+  const.product.model = emulator
+  const.ohos.apiversion = 21
+  const.ohos.fullname = OpenHarmony-6.0.1.112
+  const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11)
+
+device line for the pictures:
+Mate 70 Pro emulator, HarmonyOS 6.0.1(21) (guest HarmonyOS 6.0.0.112(SP3)), x86_64, API 21 (device 21), 1316x2832, device OpenHarmony-6.0.1.112, software emulator 6.0.0.112(SP3DEVC00E112R4P11), product emulator / emulator, entry HAP built from a clean git archive of this sha
+== verdict (device sha256 against the host sha256 taken before each install)
+NOT VERIFIED: no sha256 of an installed file could be read on the device. The device shell answered: ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony': No such file or directory; ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap: No such file or directory
+NOT VERIFIED: host entry-emulator-unsigned.hap (sha256 5bc5b7e42a3c5492ee79cae65df1c94e7d0319028bd2c2a758977c245511d38e): no file on the device has this sha256 - the installed copy is not called verified
+NOT VERIFIED: host entry-ohosTest-unsigned.hap (sha256 ebee0e6e6480541a51a780e0bc0ea2e69cedc54de84533dda78ad7dfd5725ea6): no file on the device has this sha256 - the installed copy is not called verified
+== end of install output, host time 2026-12-24T05:41:05+13:00
+commit d41445f40396fd8e6639791dca891835818b01e6 tree 58935a16f5667a2915eef82270082c097a88e0d5
+attempt whole-1 mode=full host start 2026-12-24T05:41:05+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-24 00:41:16
+aa test exit code: 0 (124 = the host timeout of 900 s ended it)  seconds: 417  host end 2026-12-24T05:48:14+13:00
+device clock after: 2026-12-24 00:48:14
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+whole-1-d41445f40.log 164 cases 161 PASS 3 FAIL; over 15000 ms: []
+slowest 5:
+   13481 ParityBatch3 | content insets of 2 and of 0 are the whole margin, with no minimum height
+   12473 ParityBatch3 | iconHidden also hides the badge on a title without an icon
+   12338 ParityBatch3 | vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+   11831 ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+   11803 ParityBatch3 | the content insets add to a bare icon's size
+OHOS_REPORT_RESULT: stream=Tests run: 164, Failure: 3, Error: 0, Pass: 161, Ignore: 0
+OHOS_REPORT_CODE: -1
+host done 2026-12-24T05:48:16+13:00
+suites with a failed case: ['ParityBatch3', 'ParityBatch4']
+ParityBatch3 1 {"start": "2026-12-24T05:48:20+13:00", "run": 18, "failed": ["vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all"], "failed_before": {"vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all": ["FAIL", 13696]}}
+ParityBatch4 1 {"start": "2026-12-24T05:50:46+13:00", "run": 17, "failed": ["a vetoed vertical swipe that starts on an item scrolls the parent Scroll", "a vertical swipe that starts on an item with drag off scrolls the parent Scroll"], "failed_before": {"a vertical swipe that starts on an item with drag off scrolls the parent Scroll": ["FAIL", 4419], "a vetoed vertical swipe that starts on an item scrolls the parent Scroll": ["FAIL", 4512]}}
+persist.global.language = 
+const.global.language = Get parameter "const.global.language" fail! errNum is:1002!
+persist.global.locale = 
+const.global.locale = Get parameter "const.global.locale" fail! errNum is:1002!
+start ability successfully.
+DumpLayout saved to:/data/local/tmp/lang.json
+ScreenCap saved to /data/local/tmp/lang.png
+texts 75 with Chinese 54 with Arabic 0
+['扁平样式', '扁平样式', '液态玻璃', '首页', '换肤', 'CYLBadge 角标  ›', '通用', 'TabBar 外观', '滚动隐藏：模拟意外情况（issue #13）', '原地更新 Tab', '🌐 语言：🇨🇳 简体中文', '🌐 语言：🇨🇳 简体中文', '🌐 语言：🇨🇳 简体中文', '模拟内存警告', '模拟内存警告', '模拟内存警告', '标题偏移', '标题偏移', '标题偏移', 'standardAppearance 主题', 'standardAppearance 主题', 'standardAppearance 主题', '显示 / 隐藏 CYLFlatDesignTabBar', '显示 / 隐藏 CYLFlatDesignTabBar', '显示 / 隐藏 CYLFlatDesignTabBar', '换肤', '换肤', '换肤', '滚动时缩小 / 隐藏 TabBar', '滚动时缩小 / 隐藏 TabBar', '滚动时缩小 / 隐藏 TabBar', '显示全部标签', '1. AlertDialog', '1. AlertDialog', '1. AlertDialog', '2. Action menu', '2. Action menu', '2. Action menu', '3. A full screen page, then back', '3. A full screen page, then back']
+<LOGS>/r68/out-d41445f40/faultlist-after-d41445f40.txt 24 files
+force stop process successfully.
+uninstall bundle successfully.
+== done 2026-12-24T05:53:07+13:00
+faultlog files at the end of block N: 24, new: 0
+ended 77344
+ended 69916
+RELEASED

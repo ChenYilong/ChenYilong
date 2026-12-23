@@ -1,0 +1,518 @@
+
+OHOS_REPORT_SUM: 26
+OHOS_REPORT_STATUS: class=ParityBatch5
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=both items play and their engine players report a progress between 0 and 1
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4983
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops the item on the resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1784
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops an item without a resting progress on 0
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1733
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows progress 1 without playing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1001
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=restartAnimation() plays again after a hold of its own: the progress moves between two reads
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1723
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4529
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6614
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() posts didStop once while playing and not again
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() posts didStop once while playing and not again
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7020
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows looping turned on after an ended pass
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows looping turned on after an ended pass
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4278
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned on while playing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned on while playing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5249
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned off
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=didStop follows the last-frame flag turned off
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4283
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stop kept until the item appears stops it and posts no didStop
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stop kept until the item appears stops it and posts no didStop
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4412
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops a host-driven player on its first frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() stops a host-driven player on its first frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3178
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven player's last frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven player's last frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3167
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAtProgress(1) and stopAtProgress(0) on the handed-out player show the last and the first frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAtProgress(1) and stopAtProgress(0) on the handed-out player show the last and the first frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4175
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() before the file is ready still stops the item
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() before the file is ready still stops the item
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2232
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() before the file is ready still shows the last frame
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() before the file is ready still shows the last frame
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2227
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() on a controller before its item is on screen is kept for that item
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() on a controller before its item is on screen is kept for that item
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2240
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stopped item stays stopped when looping is turned on
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a stopped item stays stopped when looping is turned on
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4182
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6060
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows a host-driven play-once animation again after it ended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=6072
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=stopAnimation() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:99:51)
+    at cylShownAgain entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:146:5)
+OHOS_REPORT_STATUS: stream=Error in stopAnimation() shows an own builder's animation again after it ended, expect own: the still image is hidden while the pass runs: opacity 1 equals ok
+OHOS_REPORT_STATUS: test=stopAnimation() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=2324
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:99:51)
+    at cylShownAgain entry (entry/src/ohosTest/ets/test/ParityBatch5.test.ets:146:5)
+OHOS_REPORT_STATUS: stream=Error in showAnimationLastFrame() shows an own builder's animation again after it ended, expect own: the still image is hidden while the pass runs: opacity 1 equals ok
+OHOS_REPORT_STATUS: test=showAnimationLastFrame() shows an own builder's animation again after it ended
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=2338
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a GIF item shows its last frame and stops on 0
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a GIF item shows its last frame and stops on 0
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5085
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a SVGA item shows its last frame and stops on its resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=25
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a SVGA item shows its last frame and stops on its resting progress 0.5
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5157
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a resting progress outside 0...1 is limited
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: current=26
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=26
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=a resting progress outside 0...1 is limited
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch5
+OHOS_REPORT_STATUS: suiteconsuming=96047
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 26, Failure: 2, Error: 0, Pass: 24, Ignore: 0
+OHOS_REPORT_CODE: -1
+OHOS_REPORT_STATUS: taskconsuming=96047
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

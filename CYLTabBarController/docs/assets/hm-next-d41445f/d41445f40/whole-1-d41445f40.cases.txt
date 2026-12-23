@@ -1,0 +1,164 @@
+CYLAnimatedItemFallback | reads the device ABIs from deviceInfo PASS 15
+CYLAnimatedItemFallback | PAG and Rive need arm64-v8a, Lottie SVGA and GIF need no native library PASS 34
+CYLAnimatedItemFallback | this device: PAG and Rive are supported on arm64-v8a, and on x86_64 with the debug engine kit PASS 32
+CYLAnimatedItemFallback | the x86_64 debug engine kit only ever adds x86_64, and only to the engines it ships PASS 33
+CYLAnimatedItemFallback | a simulated x86_64 device: Rive does not play and says why; arm64 plays it PASS 18
+CYLAnimatedItemFallback | an app engine with a native library follows the same rule PASS 18
+CYLAnimatedItemFallback | UI: the Rive item builds no engine view without arm64-v8a and shows its still image; Lottie builds one PASS 2157
+CYLRiveLoopPolicy | re-exports what moved out of cyltabbar PASS 0
+CYLRiveLoopPolicy | the default policy is the tab one: loops only while selected PASS 1
+CYLRiveLoopPolicy | loop while playing schedules the next pass without a selection PASS 1
+CYLRiveLoopPolicy | cylRegisterRiveEngine registers Rive and keeps its ABIs (the x86_64 debug kit included) PASS 2
+CYLRiveOptions | reads options after "?" PASS 1
+CYLRiveOptions | reads options after "#", percent-decoded PASS 1
+CYLRiveOptions | reads both when "?" and "#" are present PASS 1
+CYLRiveOptions | keeps an unencoded color value whole PASS 0
+CYLRiveOptions | a path without options is the file PASS 1
+CYLRiveOptions | writes the options into the fragment, sorted and percent-encoded PASS 1
+CYLRiveOptions | replaces a fragment the URL had; no options gives the file PASS 1
+CYLTabBarHeight | CYLTabBarDefaultHeight is 56 vp PASS 1
+CYLTabBarHeight | the system tab bar on this device is CYLTabBarDefaultHeight tall PASS 1040
+DemoTeardown | counts the callbacks that ran and listeners hear them PASS 1
+DemoTeardown | the status line follows the countdown PASS 1
+CYLGlassHighlight | the rim is the Android bright hairline, the same on every edge, in light and dark PASS 1
+CYLGlassHighlight | the sheen is bright at the top and clear in the middle, in both modes PASS 2
+CYLGlassHighlight | the tab bar capsule reads the same rim and sheen as a tag, in light and dark PASS 3
+CYLGlassHighlight | the default glass tint alphas are 0.10 light and 0.04 dark, the colours carry them PASS 1
+CYLGlassHighlight | the default glass tint follows the mode: frosted 10 percent light, white 4 percent in dark PASS 2
+CYLGlassHighlight | the mode comes from AppStorage cyl_colorMode PASS 1
+CYLGlassHighlight | with cyl_colorMode unset the system dark / light mode decides; an explicit key wins PASS 5
+CYLGlassHighlight | the background effect is the Android/web glass values and only a drawn Liquid Glass gets it PASS 1
+CYLAnimatedItemContrast | the constants are the ClassifyMenu rule PASS 1
+CYLAnimatedItemContrast | dark text on the default dark glass becomes lighter and passes 4.5 PASS 1
+CYLAnimatedItemContrast | a dark icon reaches 3:1 with its hue kept and alpha kept PASS 1
+CYLAnimatedItemContrast | black is lifted to a gray and never above white PASS 1
+CYLAnimatedItemContrast | a light colour, white and a passing colour are returned unchanged PASS 1
+CYLAnimatedItemContrast | an explicit glass tint raises the reference and the colour still passes PASS 2
+CYLAnimatedItemContrast | unset, a resource and a Color constant style input are returned as they are PASS 1
+CYLAnimatedItemContrast | a number colour stays a number and is lightened PASS 1
+CYLAnimatedItemContrast | the pure function gives the same output for the same input PASS 1
+CYLAnimatedItemContrast | adaptedOnGlass lifts dark text and an icon on the drawn dark glass PASS 3
+CYLAnimatedItemContrast | adaptedOnGlass leaves the colour alone in light mode PASS 2
+CYLAnimatedItemContrast | adaptedOnGlass leaves the colour alone on the flat style even in dark mode PASS 2
+CYLAnimatedItemContrast | adaptedOnGlass picks 3 for an icon and 4.5 for a text PASS 2
+CYLAnimatedItemContrast | adaptedOnGlass returns a resource, an unset and a Color constant colour as they are PASS 2
+CYLAnimatedItemColorResolver | the rendered reference is max(model, floor) and the model is unchanged PASS 0
+CYLAnimatedItemColorResolver | an explicit #3C3C43 title on drawn dark glass reaches 4.5 against the rendered glass PASS 1
+CYLAnimatedItemColorResolver | adaptedOnGlassState follows the drawn glass and the mode only PASS 1
+CYLAnimatedItemColorResolver | own beats subclass-explicit beats stack beats subclass built-in beats the component built-in (flat: nothing adapted) PASS 2
+CYLAnimatedItemColorResolver | every level is adapted on drawn dark glass: title 4.5, icon 3 PASS 6
+CYLAnimatedItemColorResolver | a missing selected subclass value falls back to the normal one, the disabled one does not PASS 1
+CYLAnimatedItemColorResolver | the subclass built-in level has a selected value that falls back to the normal one, and is not used while disabled PASS 2
+CYLAnimatedItemColorResolver | the disabled look is not adapted on drawn dark glass, an explicit disabled colour is PASS 1
+CYLAnimatedItemColorResolver | component built-in colours: normal white keeps its resource, selected blue is adapted on drawn dark glass only PASS 2
+CYLAnimatedItemColorResolver | a dynamic colour (a resource) is never adapted PASS 1
+CYLAnimatedItemColorResolver | isSet treats undefined and blank text as not set PASS 1
+CYLAnimatedItemColorResolver | resolvedContentHorizontalInset and isAnimationEngineAvailable forward to what exists PASS 1
+CYLAnimatedItemColorResolver | a selected item rests on the last frame with showsLastFrameWhenSelected, and a restart still plays PASS 1
+CYLAnimatedItemColorResolver | without the option a selected item plays, and turning the option on or off while selected follows PASS 1
+CYLIconRenderingMode | normalizes the mode: case-insensitive, unknown is automatic PASS 1
+CYLIconRenderingMode | template without icon colors: the selected icon is the selected tint, the unselected one the unselected tint PASS 1
+CYLIconRenderingMode | template with an explicit icon color: the explicit color wins PASS 0
+CYLIconRenderingMode | original: never tinted, even with an explicit icon color PASS 1
+CYLIconRenderingMode | automatic (and unset): tinted only by an explicit icon color PASS 0
+CYLIconRenderingMode | FlatDesign unselected (D2): an unset mode without an icon color takes the unselected tint; original and an explicit color still win PASS 1
+CYLIconRenderingMode | classic bar background (D3): unset follows the color mode, a set color is kept PASS 1
+CYLIconRenderingMode | fill color: the tint for a tinted icon (SVG fill art), none for an untinted one PASS 1
+CYLAnimatedItemFlatContrast | the flat reference is the fill over black; clear and resource fills have none PASS 1
+CYLAnimatedItemFlatContrast | a dark title on the dark flat fill reaches 4.5 in dark mode only PASS 2
+CYLAnimatedItemFlatContrast | flat without a fill is not adapted PASS 0
+CYLAnimatedItemFlatContrast | a half-alpha white fill caps at white; a half-alpha dark fill reaches 4.5 PASS 0
+CYLAnimatedItemFlatContrast | a light fill never turns a mid-grey title white PASS 0
+CYLAnimatedItemFlatContrast | an icon is lifted to 3 PASS 1
+CYLAnimatedItemFlatContrast | the disabled look of a built-in is not adapted on a flat fill PASS 0
+CYLAnimatedItemFlatContrast | a host role: explicit > subclass built-in > component built-in, adapted by its kind; the disabled built-in is not adapted PASS 2
+CYLAnimatedItemFlatContrast | the subclass disabled built-in replaces the component disabled colour of the item title PASS 1
+CYLAnimatedItemFlatContrast | a lifted colour meets the floor after rounding to bytes (no slack) PASS 3
+CYLAnimatedItemFlatContrast | glass keeps the glass reference (the flat fill is ignored) PASS 1
+CYLAnimatedItemBadgeAnchor | with no icon the badge sits on the title top right corner PASS 1509
+CYLAnimatedItemBadgeAnchor | with no icon the badge is drawn on the trailing half of the title PASS 554
+CYLBadgeAnchorWidth | the badge moves when the anchor width changes PASS 2318
+CYLPlusButtonTitleBadgeAnchor | a title-only plus button draws its badge on the title top right corner PASS 1545
+CYLPlusButtonTitleBadgeAnchor | a tab title too long for its slot stays on one line PASS 509
+CYLSkinUserInterfaceStyle | the skin value wins, in any case of letters PASS 1
+CYLSkinUserInterfaceStyle | a separate dark theme skin without a value is dark PASS 1
+CYLSkinUserInterfaceStyle | one skin for both modes is not dark by that alone PASS 0
+CYLTabSlotWidths | slots stay equal for short titles and follow a long one, with the lens on it PASS 3008
+CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering PASS 8818
+ParityBatch2 | a controller that is not attached reads idle, not ready, not failed PASS 1
+ParityBatch2 | animationReady is true once the Lottie file is loaded, and that item is not failed PASS 2183
+ParityBatch2 | animationFailed is true for a file that does not exist, and that item is not ready PASS 96
+ParityBatch2 | animationReady is true while the file is still loading PASS 90
+ParityBatch2 | restartAnimation() raises animationRestartCount by exactly one PASS 1030
+ParityBatch2 | startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none PASS 7052
+ParityBatch2 | resetCountdown() reads idle again after a countdown was running PASS 2007
+ParityBatch3 | alignment Leading puts the title against the leading edge, Center does not PASS 6115
+ParityBatch3 | contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom PASS 8100
+ParityBatch3 | the four insets together: the gaps to the left and right, top and bottom differ by the inset difference PASS 3262
+ParityBatch3 | vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge PASS 4775
+ParityBatch3 | an inset on one side only: the other sides are 0, so the item is the content plus that inset PASS 7127
+ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box PASS 11831
+ParityBatch3 | iconHidden keeps the size of the item and hides the icon PASS 3969
+ParityBatch3 | iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable PASS 2650
+ParityBatch3 | dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end PASS 5539
+ParityBatch3 | dragMovesView false (control): the drag is reported but the title does not move PASS 2652
+ParityBatch3 | vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres PASS 9235
+ParityBatch3 | an accessory of 0 x 0 draws no picture and no spacing PASS 9961
+ParityBatch3 | content insets of 2 and of 0 are the whole margin, with no minimum height PASS 13481
+ParityBatch3 | the content insets replace the countdown button's 8 / 12 margin PASS 10834
+ParityBatch3 | the content insets add to a bare icon's size PASS 11803
+ParityBatch3 | iconHidden also hides the badge on a title without an icon PASS 12473
+ParityBatch3 | vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all FAIL 12338
+ParityBatch3 | right to left: Leading is the right edge on both axes and the content insets stay left and right PASS 4244
+ParityBatch4 | a drag with no veto begins, moves and ends with cancelled false PASS 6710
+ParityBatch4 | a veto that answers true lets each of two drags begin, move and end, is asked once per drag, and the last drag reports cancelled false and a delta of about 200 x 60 px PASS 6574
+ParityBatch4 | a veto that answers false stops each of two drags: asked once per drag, no start, no move, no end PASS 6327
+ParityBatch4 | a veto that throws stops the drag too, and a drag of an item without a veto still works afterwards PASS 6487
+ParityBatch4 | dragMovesView true without isDragEnabled: the swipe reaches the item (one touch-down) and starts no drag, and the title does not move during it, while a swipe of an enabled item without a veto on the same page does start one PASS 6507
+ParityBatch4 | a vetoed vertical swipe that starts on an item scrolls the parent Scroll FAIL 4573
+ParityBatch4 | a vertical swipe that starts on an item with drag off scrolls the parent Scroll FAIL 4522
+ParityBatch4 | control: a vertical swipe on an item whose drag begins does not scroll the parent Scroll PASS 4654
+ParityBatch4 | a mouse wheel over a draggable item scrolls the page and begins no drag PASS 3552
+ParityBatch4 | a drag that ends inside the item reports no tap PASS 3989
+ParityBatch4 | a tap, a long press and an accessory tap each call their own callback once and no other PASS 10126
+ParityBatch4 | a drag that starts on the accessory reports no accessory tap PASS 8086
+ParityBatch4 | after a handled long press the same touch begins no drag PASS 10359
+ParityBatch4 | a countdown reports start once, ticks, and finish once PASS 10990
+ParityBatch4 | isDragEnabled turned false during a drag ends it at once with cancelled true and springs back PASS 9269
+ParityBatch4 | dragMovesView switched on during a drag: the item follows from then on PASS 6894
+ParityBatch4 | dragMovesView switched off during a drag: the item stays where it was, as on iOS PASS 8688
+ParityBatch5 | both items play and their engine players report a progress between 0 and 1 PASS 3668
+ParityBatch5 | stopAnimation() stops the item on the resting progress 0.5 PASS 1797
+ParityBatch5 | stopAnimation() stops an item without a resting progress on 0 PASS 1803
+ParityBatch5 | showAnimationLastFrame() shows progress 1 without playing PASS 1040
+ParityBatch5 | restartAnimation() plays again after a hold of its own: the progress moves between two reads PASS 1756
+ParityBatch5 | showAnimationLastFrame() after a play-once pass ended on its still image shows the animation again (still image hidden) PASS 4636
+ParityBatch5 | stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden) PASS 6013
+ParityBatch5 | stopAnimation() posts didStop once while playing and not again PASS 7108
+ParityBatch5 | didStop follows looping turned on after an ended pass PASS 4390
+ParityBatch5 | didStop follows the last-frame flag turned on while playing PASS 5364
+ParityBatch5 | didStop follows the last-frame flag turned off PASS 4319
+ParityBatch5 | a stop kept until the item appears stops it and posts no didStop PASS 4433
+ParityBatch5 | stopAnimation() stops a host-driven player on its first frame PASS 3171
+ParityBatch5 | showAnimationLastFrame() shows a host-driven player's last frame PASS 3212
+ParityBatch5 | stopAtProgress(1) and stopAtProgress(0) on the handed-out player show the last and the first frame PASS 4164
+ParityBatch5 | stopAnimation() before the file is ready still stops the item PASS 2227
+ParityBatch5 | showAnimationLastFrame() before the file is ready still shows the last frame PASS 2240
+ParityBatch5 | showAnimationLastFrame() on a controller before its item is on screen is kept for that item PASS 2244
+ParityBatch5 | a stopped item stays stopped when looping is turned on PASS 4225
+ParityBatch5 | stopAnimation() shows a host-driven play-once animation again after it ended PASS 6045
+ParityBatch5 | showAnimationLastFrame() shows a host-driven play-once animation again after it ended PASS 6059
+ParityBatch5 | stopAnimation() shows an own builder's animation again after it ended PASS 6491
+ParityBatch5 | showAnimationLastFrame() shows an own builder's animation again after it ended PASS 6538
+ParityBatch5 | a GIF item shows its last frame and stops on 0 PASS 5130
+ParityBatch5 | a SVGA item shows its last frame and stops on its resting progress 0.5 PASS 5163
+ParityBatch5 | a resting progress outside 0...1 is limited PASS 0
+CYLAnimatedItemStackTaps | dispatchesItemTaps true: an item with an action runs only that action, a tap elsewhere runs the background action PASS 4560
+CYLAnimatedItemStackTaps | dispatchesItemTaps false without a background action: the host row gets the tap PASS 1798
+CYLAnimatedItemStackTaps | turning dispatchesItemTaps off while the stack is on screen hands the taps to the host row PASS 1572
+CYLAnimatedItemStackTaps | axis horizontal set while the stack is on screen puts the second item beside the first PASS 997
+CYLAnimatedItemStackTaps | a stack created with dispatchesItemTaps false leaves the tap to the host row PASS 702
+CYLAnimatedItemStackTaps | right to left: the gap of a horizontal stack stays between the two items PASS 3541
+CYLCountdownRoundUp | the seconds left are rounded up PASS 3033
+CYLCountdownRoundUp | the seconds left are read from the clock PASS 15
+CYLTagListFirstMeasure | lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0, its first tag and the first tag of its last section PASS 2565

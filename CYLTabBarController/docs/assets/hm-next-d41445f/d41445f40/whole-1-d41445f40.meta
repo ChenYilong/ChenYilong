@@ -1,0 +1,20 @@
+commit d41445f40396fd8e6639791dca891835818b01e6 tree 58935a16f5667a2915eef82270082c097a88e0d5
+attempt whole-1 mode=full host start 2026-12-24T05:41:05+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-24 00:41:16
+aa test exit code: 0 (124 = the host timeout of 900 s ended it)  seconds: 417  host end 2026-12-24T05:48:14+13:00
+device clock after: 2026-12-24 00:48:14
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+whole-1-d41445f40.log 164 cases 161 PASS 3 FAIL; over 15000 ms: []
+slowest 5:
+   13481 ParityBatch3 | content insets of 2 and of 0 are the whole margin, with no minimum height
+   12473 ParityBatch3 | iconHidden also hides the badge on a title without an icon
+   12338 ParityBatch3 | vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+   11831 ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+   11803 ParityBatch3 | the content insets add to a bare icon's size
+OHOS_REPORT_RESULT: stream=Tests run: 164, Failure: 3, Error: 0, Pass: 161, Ignore: 0
+OHOS_REPORT_CODE: -1
+host done 2026-12-24T05:48:16+13:00

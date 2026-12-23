@@ -1,0 +1,361 @@
+
+OHOS_REPORT_SUM: 18
+OHOS_REPORT_STATUS: class=ParityBatch3
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=alignment Leading puts the title against the leading edge, Center does not
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7465
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=contentInset replaces the fixed padding: the width differs from the plain item by left + right - 8, and the height is content + top + bottom
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7825
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the four insets together: the gaps to the left and right, top and bottom differ by the inset difference
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3075
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis: Center keeps the group centered, Leading moves its left edge (the icon group) to the leading edge
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4703
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an inset on one side only: the other sides are 0, so the item is the content plus that inset
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an inset on one side only: the other sides are 0, so the item is the content plus that inset
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=7046
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11626
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden keeps the size of the item and hides the icon
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4103
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden: a host view stacked at the hidden icon's rect lies in its item where the shown twin's icon group lies in its item (within 2 vp) and is readable
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2610
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView: in each of two swipes the title follows the finger (dx in vp, shift in px) and is back at 0 after the end
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=5364
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=dragMovesView false (control): the drag is reported but the title does not move
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2595
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical axis, an icon wider than the title: Leading lines up their left edges, Center their centres
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8986
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an accessory of 0 x 0 draws no picture and no spacing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=an accessory of 0 x 0 draws no picture and no spacing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=9767
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=content insets of 2 and of 0 are the whole margin, with no minimum height
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=content insets of 2 and of 0 are the whole margin, with no minimum height
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=12288
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets replace the countdown button's 8 / 12 margin
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets replace the countdown button's 8 / 12 margin
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=10664
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets add to a bare icon's size
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=the content insets add to a bare icon's size
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=11375
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=12448
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+    at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+    at cylText entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:119:33)
+OHOS_REPORT_STATUS: stream=Error in vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all, expect cyl-p3-row-plain on screen equals cyl-p3-row-plain missing
+OHOS_REPORT_STATUS: test=vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+OHOS_REPORT_STATUS_CODE: -2
+OHOS_REPORT_STATUS: consuming=13696
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: Leading is the right edge on both axes and the content insets stay left and right
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=18
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=right to left: Leading is the right edge on both axes and the content insets stay left and right
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=4156
+
+
+OHOS_REPORT_STATUS: class=ParityBatch3
+OHOS_REPORT_STATUS: suiteconsuming=139792
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 18, Failure: 1, Error: 0, Pass: 17, Ignore: 0
+OHOS_REPORT_CODE: -1
+OHOS_REPORT_STATUS: taskconsuming=139792
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

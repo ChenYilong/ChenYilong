@@ -1,0 +1,99 @@
+12-24 00:10:21.062  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-bare-inset-sizes"]'
+12-24 00:10:21.063  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#166"]'
+12-24 00:10:21.732  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.getText', '[]'
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: [Hypium][pass]the content insets add to a bare icon's size ; consuming 11371ms
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=ParityBatch3
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: current=109
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: id=JS
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: numtests=162
+12-24 00:10:21.763  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: stream=
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: test=the content insets add to a bare icon's size
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS_CODE: 0
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: consuming=11371
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]the content insets add to a bare icon's size specDone end print success
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]start running case 'iconHidden also hides the badge on a title without an icon'
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=ParityBatch3
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: current=110
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: id=JS
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: numtests=162
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: stream=
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS_CODE: 1
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:21.764  3247  3247 I A03d00/JSAPP: [Hypium]iconHidden also hides the badge on a title without an icon specStart start print success
+12-24 00:10:21.764  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.create', '[]'
+12-24 00:10:21.765  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-measure"]'
+12-24 00:10:21.766  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#167"]'
+12-24 00:10:23.026  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] StageManager FrameNode notNeedSoftKeyboard.
+12-24 00:10:23.027  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] StageManager FrameNode notNeedSoftKeyboard.
+12-24 00:10:23.161  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[2000]'
+12-24 00:10:23.235  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] FrameNode(Column/7693) notNeedSoftKeyboard.
+12-24 00:10:25.163  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-measure"]'
+12-24 00:10:25.163  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#168"]'
+12-24 00:10:25.191  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.click', '[]'
+12-24 00:10:25.395  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[500]'
+12-24 00:10:25.897  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-badge-hidden-box"]'
+12-24 00:10:25.898  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#169"]'
+12-24 00:10:25.927  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.getDisplaySize', '[]'
+12-24 00:10:25.928  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.swipe', '[1277,2124,1277,708,1800]'
+12-24 00:10:27.080  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-badge-hidden-box"]'
+12-24 00:10:27.080  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#170"]'
+12-24 00:10:27.744  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.swipe', '[1277,2124,1277,708,1800]'
+12-24 00:10:28.919  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-badge-hidden-box"]'
+12-24 00:10:28.919  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#171"]'
+12-24 00:10:29.586  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.swipe', '[1277,2124,1277,708,1800]'
+12-24 00:10:30.782  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-badge-hidden-box"]'
+12-24 00:10:30.783  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#172"]'
+12-24 00:10:31.445  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.swipe', '[1277,2124,1277,708,1800]'
+12-24 00:10:32.663  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-badge-hidden-box"]'
+12-24 00:10:32.666  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#173"]'
+12-24 00:10:33.314  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.getBounds', '[]'
+12-24 00:10:33.343  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[1000]'
+12-24 00:10:34.344  3247  3247 I C03907/AceComponentSnapshot: [(100000:100000:scope)] Get ComponentSnapshot options={1.000000, false, {Localized, -1.000000, -1.000000, -1.000000, -1.000000}} Id=secure_field Depth=10 Tag=Column imageCount=0 checkImage=1 RsNodeId=13945758813513
+12-24 00:10:34.352  3247  4149 I C03907/AceComponentSnapshot: [(-1:100000:singleton)] ComponentSnapshot successful! pixelMap.width=315 pixelMap.height=266
+12-24 00:10:34.365  3247  3247 I C03907/AceComponentSnapshot: [(100000:100000:scope)] Get ComponentSnapshot options={1.000000, false, {Localized, -1.000000, -1.000000, -1.000000, -1.000000}} Id=secure_field Depth=10 Tag=Column imageCount=0 checkImage=1 RsNodeId=13945758813514
+12-24 00:10:34.369  3247  4149 I C03907/AceComponentSnapshot: [(-1:100000:singleton)] ComponentSnapshot successful! pixelMap.width=315 pixelMap.height=266
+12-24 00:10:34.383  3247  3247 I A03d00/JSAPP: [ParityBatch3] badge red pixels: shown 3132, iconHidden 3132
+12-24 00:10:34.390  3247  3247 E A03d00/JSAPP: [Hypium]stack:    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+12-24 00:10:34.390  3247  3247 E A03d00/JSAPP:     at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+12-24 00:10:34.390  3247  3247 E A03d00/JSAPP:     at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+12-24 00:10:34.390  3247  3247 E A03d00/JSAPP:     at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:431:7)
+12-24 00:10:34.390  3247  3247 E A03d00/JSAPP: [Hypium]stack end
+12-24 00:10:34.390  3247  3247 I A03d00/JSAPP: [Hypium][fail]iconHidden also hides the badge on a title without an icon ; consuming 12626ms
+12-24 00:10:34.390  3247  3247 I A03d00/JSAPP: [Hypium][failDetail]expect no badge with iconHidden: 3132 pixels equals ok
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=ParityBatch3
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: current=110
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: id=JS
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: numtests=162
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: stack=    at AssertException (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:72:9)
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP:     at anonymous (at)ohos/hypium (oh_modules/.ohpm/(at)ohos+hypium(at)1.0.21/oh_modules/(at)ohos/hypium/src/main/service.js:1107:37)
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP:     at cylExpect entry (entry/src/ohosTest/ets/test/ParityTestSupport.ets:81:51)
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP:     at anonymous entry (entry/src/ohosTest/ets/test/ParityBatch3.test.ets:431:7)
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: stream=Error in iconHidden also hides the badge on a title without an icon, expect no badge with iconHidden: 3132 pixels equals ok
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: test=iconHidden also hides the badge on a title without an icon
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS_CODE: -2
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: consuming=12626
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:34.391  3247  3247 I A03d00/JSAPP: [Hypium]iconHidden also hides the badge on a title without an icon specDone end print success
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: [Hypium]start running case 'vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all'
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: class=ParityBatch3
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: current=111
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: id=JS
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: numtests=162
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: stream=
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS: test=vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: OHOS_REPORT_STATUS_CODE: 1
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: [Hypium]printSync called ...
+12-24 00:10:34.392  3247  3247 I A03d00/JSAPP: [Hypium]vertical items in a row: weights share it, sizesToContent hugs, without a size the first takes it all specStart start print success
+12-24 00:10:34.392  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.create', '[]'
+12-24 00:10:34.393  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p3-measure"]'
+12-24 00:10:34.394  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#174"]'
+12-24 00:10:34.733  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] StageManager FrameNode notNeedSoftKeyboard.
+12-24 00:10:34.733  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] StageManager FrameNode notNeedSoftKeyboard.
+12-24 00:10:34.803  4034  4105 I C03100/UiTestKit_Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[2000]'
+12-24 00:10:34.856  3247  3247 I C03933/AceKeyboard: [(100000:100000:scope)] FrameNode(Column/8428) notNeedSoftKeyboard.

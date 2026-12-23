@@ -1,0 +1,8 @@
+2026-12-24T05:03:37+13:00 HAP check against <LOGS>/r39/build-b3119516c.out
+MISSING line for entry-emulator-unsigned.hap in the build output (build not finished?)
+MISSING line for entry-ohosTest-unsigned.hap in the build output (build not finished?)
+RESULT STOP: line or file missing
+2026-12-24T05:07:04+13:00 HAP check against <LOGS>/r39/build-b3119516c.out
+EQUAL  entry-emulator-unsigned.hap file 96981ce99804af09ad70cc0284355396ba7de390e2ad0ae33ac66123075648f4 29605622 bytes | build output 96981ce99804af09ad70cc0284355396ba7de390e2ad0ae33ac66123075648f4 29605622 bytes
+EQUAL  entry-ohosTest-unsigned.hap file c9e38a89f0751e9c28d268db7f0d4a8278e0c648fd930e2a40140f604385bfe2 34101704 bytes | build output c9e38a89f0751e9c28d268db7f0d4a8278e0c648fd930e2a40140f604385bfe2 34101704 bytes
+RESULT OK, same files as the build output

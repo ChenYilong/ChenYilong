@@ -1,0 +1,85 @@
+===== <LOGS>/r74/hilog/*.gz
+03:28:09.726 I pium]start running case 'showAnimationLastFrame() shows an own builder's animation again after it ended' 
+03:28:09.726 I pium]showAnimationLastFrame() shows an own builder's animation again after it ended specStart start print success 
+03:28:09.727 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.create', '[]' 
+03:28:09.727 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-show-own"]' 
+03:28:09.728 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#422"]' 
+03:28:09.747 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-show-own"]' 
+03:28:09.747 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#423"]' 
+03:28:09.764 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.click', '[]' 
+03:28:09.778 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:1, location:591, 1733 
+03:28:09.778 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:1, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:28:09.779 I ow: [P:D:201694][DispatchPointerEventInner:561] SendMsg:10164 
+03:28:09.779 I ow: [][OnPointerEvent:242] ac: down: 201694 
+03:28:09.779 I ow: [P:D:201694][OnPointerEvent:645] recv 
+03:28:09.781 I acking: [(100000:100000:scope)] Consumed id:201694, last id:201611 
+03:28:09.781 I ow: ConsumePointerEventInner: InputId:201694,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:28:09.880 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:0, location:591, 1733 
+03:28:09.880 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:0, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:28:09.880 I ow: [P:U:201695][DispatchPointerEventInner:561] SendMsg:10164 
+03:28:09.880 I ow: [][OnPointerEvent:242] ac: up: 201695 
+03:28:09.880 I ow: [P:U:201695][OnPointerEvent:645] recv 
+03:28:09.883 I acking: [(100000:100000:scope)] Consumed id:201695, last id:201611 
+03:28:09.883 I ow: ConsumePointerEventInner: InputId:201695,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:28:09.883 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[2000]' 
+03:28:11.885 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-own-restart"]' 
+03:28:11.885 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#424"]' 
+03:28:11.898 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.click', '[]' 
+03:28:11.909 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:1, location:940, 2364 
+03:28:11.909 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:1, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:28:11.909 I ow: [P:D:201696][DispatchPointerEventInner:561] SendMsg:10164 
+03:28:11.910 I ow: [][OnPointerEvent:242] ac: down: 201696 
+03:28:11.910 I ow: [P:D:201696][OnPointerEvent:645] recv 
+03:28:11.911 I acking: [(100000:100000:scope)] Consumed id:201696, last id:201611 
+03:28:11.911 I ow: ConsumePointerEventInner: InputId:201696,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:28:12.010 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:0, location:940, 2364 
+03:28:12.010 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:0, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:28:12.011 I ow: [P:U:201697][DispatchPointerEventInner:561] SendMsg:10164 
+03:28:12.011 I ow: [][OnPointerEvent:242] ac: up: 201697 
+03:28:12.011 I ow: [P:U:201697][OnPointerEvent:645] recv 
+03:28:12.013 I acking: [(100000:100000:scope)] Consumed id:201697, last id:201611 
+03:28:12.013 I ow: ConsumePointerEventInner: InputId:201697,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:28:12.027 I rityBatch5] once icon subtree: {"$type":"Stack","$ID":4632,"type":"build-in","$rect":"[436.00, 1916.00],[772.00,2252.00]","$debugLine":"","$attrs":{"opacity":1,"id":"cyl-p5-own-ico OPS 1,1,0,1,1
+03:28:12.028 I pium][fail]showAnimationLastFrame() shows an own builder's animation again after it ended ; consuming 2302ms 
+03:32:15.323 I pium]start running case 'showAnimationLastFrame() shows an own builder's animation again after it ended' 
+03:32:15.323 I pium]showAnimationLastFrame() shows an own builder's animation again after it ended specStart start print success 
+03:32:15.323 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.create', '[]' 
+03:32:15.324 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-show-own"]' 
+03:32:15.324 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#160"]' 
+03:32:15.342 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-show-own"]' 
+03:32:15.342 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#161"]' 
+03:32:15.366 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.click', '[]' 
+03:32:15.392 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:1, location:591, 1823 
+03:32:15.392 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:1, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:32:15.393 I ow: [P:D:208100][DispatchPointerEventInner:561] SendMsg:15650 
+03:32:15.393 I ow: [][OnPointerEvent:242] ac: down: 208100 
+03:32:15.393 I ow: [P:D:208100][OnPointerEvent:645] recv 
+03:32:15.398 I acking: [(100000:100000:scope)] Consumed id:208100, last id:208016 
+03:32:15.398 I ow: ConsumePointerEventInner: InputId:208100,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:32:15.495 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:0, location:591, 1823 
+03:32:15.495 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:0, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:32:15.496 I ow: [P:U:208101][DispatchPointerEventInner:561] SendMsg:15650 
+03:32:15.496 I ow: [][OnPointerEvent:242] ac: up: 208101 
+03:32:15.496 I ow: [P:U:208101][OnPointerEvent:645] recv 
+03:32:15.498 I acking: [(100000:100000:scope)] Consumed id:208101, last id:208016 
+03:32:15.498 I ow: ConsumePointerEventInner: InputId:208101,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:32:15.509 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.delayMs', '[2000]' 
+03:32:17.510 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'On.id', '["cyl-p5-own-restart"]' 
+03:32:17.511 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Driver.findComponent', '["On#162"]' 
+03:32:17.528 I Base: [frontend_api_handler.cpp:(Call)] Begin to invoke api 'Component.click', '[]' 
+03:32:17.543 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:1, location:940, 2454 
+03:32:17.543 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:1, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:32:17.544 I ow: [P:D:208102][DispatchPointerEventInner:561] SendMsg:15650 
+03:32:17.544 I ow: [][OnPointerEvent:242] ac: down: 208102 
+03:32:17.544 I ow: [P:D:208102][OnPointerEvent:645] recv 
+03:32:17.545 I acking: [(100000:100000:scope)] Consumed id:208102, last id:208016 
+03:32:17.546 I ow: ConsumePointerEventInner: InputId:208102,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:32:17.645 I Server: [system_ui_controller.cpp:(AddPointerItems)] Add touchItem, finger:0, pressed:0, location:940, 2454 
+03:32:17.645 I EventHandler: [][InjectPointerEvent:240] PI:10000, IP:0, P:0.00, MF:-1, WI:-1, OPI:0, SI:true, A:0 
+03:32:17.646 I ow: [P:U:208103][DispatchPointerEventInner:561] SendMsg:15650 
+03:32:17.646 I ow: [][OnPointerEvent:242] ac: up: 208103 
+03:32:17.646 I ow: [P:U:208103][OnPointerEvent:645] recv 
+03:32:17.648 I acking: [(100000:100000:scope)] Consumed id:208103, last id:208016 
+03:32:17.648 I ow: ConsumePointerEventInner: InputId:208103,wid:113,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1 
+03:32:17.660 I rityBatch5] once icon subtree: {"$type":"Stack","$ID":1209,"type":"build-in","$rect":"[436.00, 2006.00],[772.00,2342.00]","$debugLine":"","$attrs":{"opacity":1,"id":"cyl-p5-own-ico OPS 1,1,0,1,1
+03:32:17.661 I pium][fail]showAnimationLastFrame() shows an own builder's animation again after it ended ; consuming 2338ms 
