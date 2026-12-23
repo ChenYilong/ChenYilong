@@ -1,0 +1,23 @@
+[
+ {
+  "tab": "city",
+  "run": 1,
+  "start": "03:05:46",
+  "pid": "24107",
+  "first_page_s": 3.7,
+  "page_visible_before_tap": false,
+  "switch_s": 1.9,
+  "untouched_s": 22.6,
+  "pid_after_25s": "24107",
+  "page_after_25s": true,
+  "answer_s": 1.3,
+  "pid_end": "24107",
+  "cpu_mean": 39.4,
+  "cpu_max": 56.9,
+  "cpu_samples": 6,
+  "new_fault_files": [],
+  "freeze_lines_before": "0",
+  "freeze_lines_after": "0",
+  "verdict": "PASS"
+ }
+]

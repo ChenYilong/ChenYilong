@@ -1,0 +1,104 @@
+== block E 2026-12-24T03:02:20+13:00 sha eea4517520efafdce77709638e6d1b4013fbd603 tree 98ad69ad159c7115bdd66007b51251795a2c3f30
+2026-12-24T03:02:20+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+GOT r43-E 2026-12-24T03:04:46+13:00
+head of the pull request: eea4517520efafdce77709638e6d1b4013fbd603
+faultlog files at the start of block E: 24
+2026-12-24T03:04:56.070+13:00 cpu=40.1 top5=qemu-system-x86_64:6.9,MsMpEng:6.3,python:5.3,微信开发者工具:5.1,claude:3.4 freeMB=10491 emu=6.9 dt=5.1 me=0.0
+2026-12-24T03:05:01.025+13:00 cpu=26.5 top5=python:9.1,qemu-system-x86_64:4.3,微信开发者工具:3.6,MsMpEng:2.5,bun:1.8 freeMB=10635 emu=4.3 dt=5.0 me=0.1
+key flood 0, 5 s later 0
+device information for block E, host time 2026-12-24T03:05:07+13:00, sha eea4517520efafdce77709638e6d1b4013fbd603
+
+[host] deployed config.ini of the Mate 70 Pro (path not written)
+  name = Mate 70 Pro
+  hmShowVersion = HarmonyOS 6.0.1(21)
+  guest.version = HarmonyOS 6.0.0.112(SP3)
+  image.sysdir.1 = system-image/HarmonyOS-6.0.1/phone_all_x86/
+  hw.cpu.arch = x86_64
+  hmApiVersion = 21
+  hw.lcd.width = 1316
+  hw.lcd.height = 2832
+[host] running Huawei Emulator.exe (command line with -hvd; paths not written)
+  -hvd "Mate 70 Pro"  process start time 2026-12-23T15:17:04.0319430+13:00
+[device] param get
+  const.product.name = emulator
+  const.product.model = emulator
+  const.ohos.apiversion = 21
+  const.ohos.fullname = OpenHarmony-6.0.1.112
+  const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11)
+
+device line for the pictures:
+Mate 70 Pro emulator, HarmonyOS 6.0.1(21) (guest HarmonyOS 6.0.0.112(SP3)), x86_64, API 21 (device 21), 1316x2832, device OpenHarmony-6.0.1.112, software emulator 6.0.0.112(SP3DEVC00E112R4P11), product emulator / emulator, entry HAP built from a clean git archive of this sha
+== block E install, host time 2026-12-24T03:05:09+13:00
+== bm uninstall
+error: failed to uninstall bundle.
+code:9568386
+error: uninstall missing installed bundle.
+== host sha256 before install app
+b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 entry-emulator-unsigned.hap 29009635 bytes
+== install app <OUT>\b-r39-eea451752\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap
+[Info]App install path:<OUT>\b-r39-eea451752\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+== host sha256 before install test
+75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 entry-ohosTest-unsigned.hap 33363887 bytes
+== install test <OUT>\b-r39-eea451752\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap
+[Info]App install path:<OUT>\b-r39-eea451752\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+INSTALL CHECK: PASS (two success lines, one per HAP path)
+== aa start (cold start, then a wait of 25 s)
+start ability successfully.
+== bm dump -n com.cyl.tabbar.harmony
+== installed files on the device (ls, sha256sum, find)
+== verdict (device sha256 against the host sha256 taken before each install)
+NOT VERIFIED: no sha256 of an installed file could be read on the device. The device shell answered: ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony': No such file or directory; ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap: No such file or directory
+NOT VERIFIED: host entry-emulator-unsigned.hap (sha256 b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741): no file on the device has this sha256 - the installed copy is not called verified
+NOT VERIFIED: host entry-ohosTest-unsigned.hap (sha256 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8): no file on the device has this sha256 - the installed copy is not called verified
+== end of install output, host time 2026-12-24T03:05:42+13:00
+-- one trial start, not part of the series
+tab run start pid first_page_s switch_s | at 25 s after the tap: pid page | answer_s | cpu mean/max (samples) | new fault files | verdict
+city 1 03:05:46 24107 3.7 1.9 | same shown | 1.3 | 39.4/56.9 (6) | 0  | PASS
+1 starts, 1 PASS, 0 FAIL
+-- the series
+tab run start pid first_page_s switch_s | at 25 s after the tap: pid page | answer_s | cpu mean/max (samples) | new fault files | verdict
+city 1 03:06:23 24743 2.8 2.7 | same shown | 1.3 | 37.1/54.3 (7) | 0  | PASS
+city 2 03:06:59 25403 3.8 2.7 | same shown | 1.5 | 61.9/75.6 (7) | 0  | PASS
+city 3 03:07:37 26077 3.7 2.4 | same shown | 1.5 | 57.6/66.7 (7) | 0  | PASS
+city 4 03:08:15 26773 3.1 2.6 | same shown | 1.4 | 40.9/58.8 (7) | 0  | PASS
+city 5 03:08:51 27420 3.6 2.6 | same shown | 1.4 | 40.1/62.0 (7) | 0  | PASS
+city 6 03:09:29 28091 3.3 3.0 | same shown | 1.1 | 45.4/56.4 (7) | 0  | PASS
+city 7 03:10:07 28787 3.6 2.6 | same shown | 1.7 | 48.0/57.6 (7) | 0  | PASS
+city 8 03:10:44 29459 2.9 1.9 | same shown | 1.4 | 52.2/65.5 (7) | 0  | PASS
+city 9 03:11:20 30117 4.0 1.9 | same shown | 1.3 | 49.2/72.4 (7) | 0  | PASS
+city 10 03:11:58 30752 2.4 1.7 | same shown | 1.2 | 36.7/46.2 (7) | 0  | PASS
+message 1 03:12:33 31415 3.4 2.5 | same shown | 1.4 | 44.4/51.3 (7) | 0  | PASS
+message 2 03:13:10 32057 3.8 1.6 | same shown | 1.2 | 43.4/69.1 (7) | 0  | PASS
+message 3 03:13:47 32742 2.2 1.6 | same shown | 1.4 | 37.3/58.4 (6) | 0  | PASS
+message 4 03:14:23 1509 3.3 3.1 | same shown | 1.4 | 35.7/47.9 (7) | 0  | PASS
+message 5 03:14:59 2365 2.6 2.0 | same shown | 1.9 | 54.0/76.3 (7) | 0  | PASS
+message 6 03:15:36 3075 6.6 4.2 | same shown | 1.2 | 65.1/96.9 (7) | 0  | PASS
+message 7 03:16:15 3685 6.1 1.6 | same shown | 1.3 | 38.8/46.9 (8) | 0  | PASS
+message 8 03:16:55 4291 3.0 3.2 | same shown | 1.2 | 43.2/53.4 (7) | 0  | PASS
+message 9 03:17:32 4962 2.9 3.4 | same shown | 1.2 | 45.0/68.9 (6) | 0  | PASS
+message 10 03:18:08 5698 2.5 2.9 | same shown | 1.2 | 46.6/57.6 (7) | 0  | PASS
+me 1 03:18:44 6402 2.4 2.7 | same shown | 1.2 | 45.3/61.1 (7) | 0  | PASS
+me 2 03:19:20 7068 3.4 2.7 | same shown | 1.4 | 41.3/51.6 (7) | 0  | PASS
+me 3 03:19:57 7715 3.2 1.4 | same shown | 1.5 | 44.7/68.3 (7) | 0  | PASS
+me 4 03:20:36 8374 3.4 2.5 | same shown | 1.2 | 53.3/63.3 (6) | 0  | PASS
+me 5 03:21:13 9035 3.6 1.7 | same shown | 1.2 | 54.2/69.9 (7) | 0  | PASS
+me 6 03:21:50 9672 3.4 1.8 | same shown | 1.6 | 64.5/90.0 (8) | 0  | PASS
+me 7 03:22:30 10327 3.6 3.6 | same shown | 1.3 | 46.1/66.0 (7) | 0  | PASS
+me 8 03:23:07 10961 3.1 1.3 | same shown | 1.4 | 65.8/94.5 (7) | 0  | PASS
+me 9 03:23:45 11628 2.5 1.7 | same shown | 1.7 | 41.3/52.8 (7) | 0  | PASS
+me 10 03:24:20 12200 3.5 2.4 | same shown | 1.3 | 35.3/44.2 (7) | 0  | PASS
+30 starts, 30 PASS, 0 FAIL
+key flood at the end 0
+<LOGS>/r43/out-E-eea451752/faultlist-E-after-eea451752.txt 24 files
+force stop process successfully.
+uninstall bundle successfully.
+== block E done 2026-12-24T03:25:02+13:00
+faultlog files at the end of block E: 24, new: 0
+ended 34664
+ended 82444
+RELEASED

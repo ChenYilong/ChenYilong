@@ -301,3 +301,26 @@ a42baa98e0ce49ea7d9bb2e86e25c5836a03e13720c978eeeced082fec1c4fe5  host/cpu-sampl
 6e829274b7b5380154f85d6e1ea137d52feeded18dcee89953c72a40c464d0b0  build/build-hvigor-all-eea451752.log  published with replaced words
 3cd556a68ea2d09d86bf45587f99d65e6c6e576016ef55105f5db19e2172188e  build/build-hvigor-ohosTest-eea451752.log  published with replaced words
 adae9181810bc0c3cf2837dd067bf8d1ebe3d2748a0411c635bf1588473b6685  build/tar-errors-eea451752.txt  published unchanged
+60562ff3d4a47e3365fdc5eb4e2c175b7d2b578f03cb89b277dfd8e53ad14ce6  E/block-E-eea451752.log  published with replaced words
+93b8b7477f15de55560f4deb3f11d3699fe0ecc61b18c16f14174db9b84925d1  E/cold25-trial.json  published unchanged
+d209918becf2f7230b2be203bf135311644d000eaa7177cb9f8c18b1dab12548  E/cold25.json  published unchanged
+683ce397a8cab0f32148ebb04254a384a08396878cd518d7e6f3427f31d14228  E/device-E-eea451752.txt  published unchanged
+e4f451019491515b4d2b8c57510a257d74a938521f529d2fa363535a46f8cea0  E/devsha-raw-E-eea451752.txt  published unchanged
+4ef443b73406cabbb42396ec97d4907bb7074d6dfe26be1442c05bd89909b4c4  E/devsha-raw-E-eea451752.txt.dump  published with replaced words
+da4952d161f324c7c2020a6ae2fe14a0fe074bb3fc24891c06e07ed48c090857  E/devsha-raw-E-eea451752.txt.paths  published unchanged
+66c490ad4e8a66c3d93ce481619f0703d6bfbf8594ef694fcca26f510d9a7060  E/faultdir-E-end-eea451752.txt  published unchanged
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  E/faultdir-E-new-eea451752.txt  published unchanged
+66c490ad4e8a66c3d93ce481619f0703d6bfbf8594ef694fcca26f510d9a7060  E/faultdir-E-start-eea451752.txt  published unchanged
+495ab9525664986ef425ed826f5513fbd3567d7297494cdf86f4c8cce1a43e8f  E/faultlist-E-after-eea451752.txt  published with replaced words
+63b0896893581305a63b3559e682732869bed71352b4fd2864b11ec2f85e3b91  E/hostsha-E-eea451752.txt  published unchanged
+ec4f554a0b99dabdce1943b5f9ed71d4f7c2dd448c49a10a4b305c4d39b3072b  E/install-E-eea451752.txt  published with replaced words
+8c7c42e82c1cafee359a060a4f1db677ec09c50b3496c91e09c835fd86e6ab2f  E/uninstall-after-E-eea451752.txt  published unchanged
+9f1d17df305a492f508b142cb63dd9766d61b3dfcf1f6c352f8c6acad59703d9  host/cpu-sampler-E-eea451752.txt  published unchanged
+3cf8fa87f7e068d68c99881d27ae53ff1c4786a0ff129357a63f631fe91b90ee  host/wait-e.out  published with replaced words
+c34637b28c299c67db6dd311e05f6ce8e13f49f128d9356c7f2091e7b19da50b  scripts/cold25.py  published with replaced words
+7c672a1e2ab27cdc3b224f8519a9fdf7245f190c44152775ac38fb8bd01e63b3  scripts/block-e.sh  published with replaced words
+d98d9e421a50a42b72821473e4c76d288d54966c3f7ec5ce673e5cda81586aba  scripts/wait-e.sh  published with replaced words
+2168c5736d24b203c2ae9e4a72e8df6772df44acbc3eaccaf3a08d6c5f0818ab  scripts/sampler-E.ps1  published with replaced words
+d282be6efbe25ed211ac028672033d44cd724241630e905e92bb2fba521af1b8  scripts/sampler-E-start.sh  published with replaced words
+d23385b2f99cae7e69b99d9116ea393b70873d10bb5fa8fb5d9aea31cac0158e  scripts/sampler-E-stop.sh  published with replaced words
+2ddb5e50271665a58ea5e937386cc29dbb2a23433c6efac90142176461b4cc04  scripts/sampler-E-supervisor.ps1  published with replaced words
