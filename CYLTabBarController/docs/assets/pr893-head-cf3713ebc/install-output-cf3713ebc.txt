@@ -1,0 +1,26 @@
+Install output of the runs on cf3713ebc, 23 Dec 2026, NZDT. The run scripts did not save it to a file; these lines are copied from the
+session record of the worker that ran them (its console output). The commands cut the output with `tail`, so some lines were never kept.
+
+Run I, 13:09:21 to 13:09:32, `run.sh r37-block1 <build folder> install x | tail -5`: complete for both HAPs
+   [Info]App install path:<OUT>\b-r37\entry/build/default/outputs/emulator/entry-emulator-unsigned.hap msg:install bundle successfully.
+   AppMod finish
+   [Info]App install path:<OUT>\b-r37\entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap msg:install bundle successfully.
+   AppMod finish
+   start ability successfully.
+
+Run D, 13:22:36 to 13:22:55, the same command with `tail -3`: the line of the app HAP was cut off
+   error: uninstall missing installed bundle.        (the app had been removed after run I)
+   [Info]App install path:<OUT>\b-r37\entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap msg:install bundle successfully.
+   AppMod finish
+   start ability successfully.
+
+Frames, 13:51:08 to 13:51:27, with `tail -2`: both "install bundle successfully" lines were cut off
+   AppMod finish
+   start ability successfully.
+
+Poll, 13:59:09 to 13:59:29, with `tail -1`: only the last line was kept
+   start ability successfully.
+
+So the success line of the app HAP is kept for run I only. For run D it is indirect: the bundle was not installed before the command, and
+EntryAbility started after it. The sha256 of the installed files on the device was not read in any run; the sha256 values in
+build-cf3713ebc.out are those of the host files at the install path.

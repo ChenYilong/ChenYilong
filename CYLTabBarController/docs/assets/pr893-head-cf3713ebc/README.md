@@ -1,7 +1,7 @@
 # PR 893, Windows runs on the head cf3713ebc: reading guide and corrections
 
 This folder holds the scrubbed files of the Windows runs on the head `cf3713ebcc32d3e16928f55b30bbf92f9fed21bb`
-(one HarmonyOS x86_64 emulator, API 21, OpenHarmony 6.0.1). They are our own runs, not an independent check.
+(one HarmonyOS x86_64 emulator, "Mate 70 Pro", API 21, OpenHarmony 6.0.1, 1316x2832; see section 7). They are our own runs, not an independent check.
 The PR comment that describes them is comment 7974532861 on PR 893.
 `SHA256SUMS-cf3713ebc.txt` has the sha256 of every other file in this folder.
 
@@ -85,6 +85,15 @@ no cold starts. Files, all with the suffix `2b0de7be6`:
   CRLF text files (not checked). Do not read the difference as a code change.
 - The script's own closing lines were lost because the script file was edited while it ran; the summary lines at the end of the
   log were computed afterwards with `grep` and `sha256sum` on the build outputs, and the log says so.
-- Scrubbing of these files: the user name, home and local paths and the computer name are replaced by placeholders (USER, HOME, CLOUD,
+- Scrubbing of these files: the user name, home and local paths and the computer name are replaced by words (USER, HOME, CLOUD,
   OUT, SRC and LOGS in angle brackets), the at sign is written (at), and in the hvigor logs the task name that ends in NativeLibs
   has an underscore after "Cache", so that a word of the case-insensitive deny list does not match inside it.
+
+## 7. Added later: emulator name and install output
+
+- `emulator-identity-cf3713ebc.txt`: the emulator was "Mate 70 Pro", the only HarmonyOS emulator on the host. It shows the emulator's
+  configuration, the lines of its own log for the one instance that ran from 11:25 to 14:03 (all runs lie in that time), and the values
+  read from the device the day before. During the runs themselves no device name was read or logged.
+- `install-output-cf3713ebc.txt`: the "install bundle successfully" lines that were kept. Run I has both. Run D has only the line of
+  the ohosTest HAP; the frames and poll blocks have none, because the commands cut their output. The sha256 of the installed files on
+  the device was not read in any run.

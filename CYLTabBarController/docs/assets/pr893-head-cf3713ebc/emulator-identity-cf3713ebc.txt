@@ -1,0 +1,42 @@
+Which emulator the runs on cf3713ebc used (runs I and D, frames, poll; 23 Dec 2026, 13:06 to 14:02 NZDT). Collected at 20:14 the same day.
+
+1. The host has one HarmonyOS emulator only: lists.json of the Huawei emulator folder has one entry. Its config.ini (last changed 2026-11-16):
+   name=Mate 70 Pro
+   hw.lcd.density=560
+   hw.lcd.height=2832
+   hw.lcd.width=1316
+   hw.cpu.ncore=4
+   hw.ramSize=4096
+   deviceType=phone
+   hmApiVersion=21
+   hmAbi=x86
+   hmVersion=6.0.0.112
+   hw.cpu.arch=x86_64
+   image.sysdir.1=system-image/HarmonyOS-6.0.1/phone_all_x86/
+   hmShowVersion=HarmonyOS 6.0.1(21)
+   harmonyOSVersion=HarmonyOS-6.0.1
+   guest.version=HarmonyOS 6.0.0.112(SP3)
+   devModel=PHEMU-FD00
+   model=Mate 70 Pro、Mate 70 Pro+、Mate 70 RS
+
+2. The emulator's own log (Emulator.log in the folder "Mate 70 Pro") shows one instance over the whole time of the runs, started 11:25:38 and ended 14:03:27; the uuid in its start line is the uuid in config.ini (left out here):
+   2026-12-23 11:25:38.411 44020 [Warning] [LogUtil.cpp(OutputPath:243)]can not find file :  "<TMP>/<UUID of config.ini>"
+   2026-12-23 11:25:38.415 68728 [Info] [CheckImage.cpp(CheckSign:75)]start check image
+   2026-12-23 11:25:38.416 44020 [Info] [Skin.cpp(InitPhone:715)]Init Phone dpi =  560
+   2026-12-23 11:25:39.140 44020 [Info] [CrashClient.cpp(StartCrashDetect:146)]StartCrash Detect.
+   2026-12-23 14:03:27.800 44020 [Info] [EmulatorManager.cpp(void __cdecl QuitEmulator:35)]quit emulator
+   2026-12-23 14:03:27.971 44020 [Info] [CrashClient.cpp(DeleteDirectoryIfUnoccupied:687)]Directory deleted successfully: "<HOME>/AppData/Local/Huawei/Emulator/deployed/Mate 70 Pro\\hilog_tmp_2026-12-23T112539
+
+3. All commands of the runs went to the hdc target 127.0.0.1:5555 (run-cf3713ebc.sh, line 4).
+
+4. Read from the device the day before (22 Dec 16:04 NZDT, same target, same emulator; `param get` and `uname -m`, copied from the
+   session record of the worker that also did the runs on cf3713ebc):
+   const.ohos.fullname      OpenHarmony-6.0.1.112
+   const.product.model      emulator
+   const.ohos.apiversion    21
+   uname -m                 x86_64
+   So "OpenHarmony 6.0.1" and "HarmonyOS 6.0.1(21)" are two names of the same system: the first is what the device reports, the second is
+   in the emulator's configuration. The device reports its model only as "emulator"; the name "Mate 70 Pro" comes from the host (1 and 2).
+
+What this does not show: these values were not read again during the runs on cf3713ebc. The device line in the pictures is a fixed text in
+the script with the values of 4.
