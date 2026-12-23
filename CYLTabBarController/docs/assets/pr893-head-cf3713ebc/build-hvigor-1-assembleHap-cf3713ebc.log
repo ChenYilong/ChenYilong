@@ -1,0 +1,881 @@
+head=cf3713ebcc32d3e16928f55b30bbf92f9fed21bb
+> hvigor [32mFinished :entry:clean... after 3 ms [39m
+> hvigor [32mFinished :cyltabbar:clean... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:clean... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:clean... after 1 ms [39m
+> hvigor [32mFinished :cylutils:clean... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:clean... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:clean... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:clean... after 1 ms [39m
+> hvigor [32mFinished :classifymenu:clean... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:clean... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:clean... after 1 ms [39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-tab-bar-controller,cyl-collection-view-classify-menu,cyl-animated-item,cyl-animated-item-rive,cyl-animated-item-pag,cyl-animated-item-lottie,cyl-animated-item-rive-engine,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :entry:default(at)PreBuild... after 140 ms [39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-tab-bar-controller,cyl-collection-view-classify-menu,cyl-animated-item,cyl-animated-item-rive,cyl-animated-item-pag,cyl-animated-item-lottie,cyl-animated-item-rive-engine,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :entry:emulator(at)PreBuild... after 18 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-tab-bar-controller' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-animated-item-lottie,cyl-animated-item-rive-engine,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cyltabbar:default(at)PreBuild... after 48 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylanimateditem:default(at)PreBuild... after 8 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-badge' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylbadge:default(at)PreBuild... after 7 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-utils' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylutils:default(at)PreBuild... after 5 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)PreBuild... after 8 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-lottie' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)PreBuild... after 8 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-rive-engine' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)PreBuild... after 6 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-collection-view-classify-menu' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :classifymenu:default(at)PreBuild... after 8 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-rive' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item-rive-engine,cyl-animated-item,cyl-utils,cyl-badge,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)PreBuild... after 6 ms [39m
+> hvigor [33mWARN: The version number of the 'cyl-animated-item-pag' module does not comply with the SemVer specification.
+               This will affect the installation and publication by ohpm.
+               Make sure the value of version in the oh-package.json5 file of the module complies with the SemVer specification.[39m
+> hvigor [33mWARN: Missing module info for local modules 'cyl-animated-item,cyl-badge,cyl-utils,cyl-dealloc-block-executor'. Check project-level build-profile.json5. [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)PreBuild... after 6 ms [39m
+> hvigor [32mFinished :entry:default(at)CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)GenerateMetadata... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)GeneratePkgContextInfo... after 20 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)GenerateMetadata... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)GeneratePkgContextInfo... after 10 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)CreateHarBuildProfile... after 2 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)MergeProfile... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessRouterMap... after 6 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessShareConfig... after 4 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessStartupConfig... after 5 ms [39m
+> hvigor [32mFinished :entry:emulator(at)SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessRouterMap... after 3 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessShareConfig... after 3 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessStartupConfig... after 3 ms [39m
+> hvigor [32mFinished :cylutils:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)MergeProfile... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)GenerateLoaderJson... after 24 ms [39m
+> hvigor [32mFinished :entry:emulator(at)GenerateLoaderJson... after 17 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)MergeProfile... after 2 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)MergeProfile... after 3 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)DoNativeStrip... after 6 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)MergeProfile... after 6 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)MergeProfile... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)MergeProfile... after 6 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)MergeProfile... after 3 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)CreateHarBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)MergeProfile... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)MergeProfile... after 4 ms [39m
+> hvigor [32mFinished :entry:default(at)CreateBuildProfile... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)CreateBuildProfile... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)ProcessLibs... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)MergeProfile... after 18 ms [39m
+> hvigor [32mFinished :entry:emulator(at)MergeProfile... after 22 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylutils:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)MakePackInfo... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessProfile... after 348 ms [39m
+> hvigor [32mFinished :entry:emulator(at)MakePackInfo... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessProfile... after 4 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessResource... after 4 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessResource... after 3 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :entry:default(at)CompileResource... after 1 s 919 ms [39m
+> hvigor [32mFinished :entry:emulator(at)CompileResource... after 555 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylbadge:default(at)DoNativeStrip... after 2 ms [39m
+> hvigor [32mFinished :entry:default(at)BuildJS... after 5 ms [39m
+> hvigor [32mFinished :entry:emulator(at)BuildJS... after 5 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :entry:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)ProcessLibs... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)ProcessLibs... after 3 ms [39m
+> hvigor [32mFinished :classifymenu:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_lottie:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_pag:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditemrive:default(at)DoNativeStrip... after 2 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)ProcessLibs... after 4 ms [39m
+> hvigor [32mFinished :cyltabbar:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :cylanimateditem_rive:default(at)DoNativeStrip... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessLibs... after 21 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessLibs... after 18 ms [39m
+> hvigor [32mFinished :entry:emulator(at)DoNativeStrip... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)Cache-NativeLibs... after 7 ms [39m
+> hvigor [32mFinished :entry:default(at)DoNativeStrip... after 342 ms [39m
+> hvigor [32mFinished :entry:default(at)Cache-NativeLibs... after 5 ms [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:166:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:178:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:215:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:215:10
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:224:24
+ 'getStateByUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:226:12
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:229:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:229:12
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:244:26
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:245:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:246:25
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:249:9
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/entryability/EntryAbility.ets:27:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/entryability/EntryAbility.ets:98:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81
+ 'getMediaContentSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1197:22
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:318:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:322:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:370:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:810:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:827:9
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:58:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:64:77
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:126:63
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:169:65
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:144:28
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:173:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:188:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:37:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:41:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:46:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:51:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:65:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:70:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:71:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:77:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:78:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:80:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:132:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:136:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:154:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:155:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:160:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:161:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:162:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:189:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:190:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:139:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:231:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:269:75
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:275:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:319:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:20:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:22:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:24:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/LiquidGlassDock.ets:73:35
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:68:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/SystemTabs.ets:48:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/AnotherTabBar.ets:90:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/PopPushDemo.ets:42:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:44:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/LiquidGlassDock.ets:70:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/GalleryScene.ets:134:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationFailures.ets:110:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/AnimatedItemEnd.ets:45:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/DefaultTint.ets:65:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RiveAndPag.ets:79:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ContentInset.ets:39:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RiveColors.ets:56:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ResourceMissing.ets:79:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/BadgeTags.ets:99:64
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ParityBatch1.ets:99:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ParityBatch2.ets:16:103
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9
+ The (at)Prop property 'tagWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9
+ The (at)Prop property 'tagHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33m[33m[39m [33mArkTS:WARN Property 'sourceMapsPath' not found in '(at)ohos/rive'.[39m [33m[39m[39m[39m
+[39m
+> hvigor [32mFinished :entry:default(at)CompileArkTS... after 23 s 97 ms [39m
+> hvigor [32mFinished :entry:default(at)GeneratePkgModuleJson... after 3 ms [39m
+> hvigor [32mFinished :entry:default(at)ProcessCompiledResources... after 1 ms [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLBadgeSamples.ets:30:11
+ Classes cannot be used as objects (arkts-no-classes-as-obj)
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:385:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:390:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:400:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:405:15
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylbadge/src/main/ets/CYLBadge.ets:425:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylanimateditem/src/main/ets/CYLAnimatedItemSVGA.ets:37:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:38:49
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:63:47
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:64:36
+ 'getStringSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLLocalization.ets:98:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:166:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:178:10
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:215:3
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:215:10
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:224:24
+ 'getStateByUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:226:12
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:229:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:229:12
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:244:26
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:245:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:246:25
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:249:9
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1107:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1111:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1115:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1119:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1123:9
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1313:7
+ 'animateTo' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:1397:45
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:2529:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarController.ets:2540:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLThemeManager.ets:164:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLThemeManager.ets:165:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:282:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:285:73
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:296:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:297:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:298:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:678:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:700:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:701:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:702:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:703:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cyltabbar/src/main/ets/CYLTabBarManifest.ets:714:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/entryability/EntryAbility.ets:27:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/entryability/EntryAbility.ets:98:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLUIContext.ets:45:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:270:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:279:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:280:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:328:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:329:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:330:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLTagListCache.ets:331:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/core/CYLImageOwnSize.ets:87:81
+ 'getMediaContentSync' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/components/CYLTagListView.ets:1197:22
+ The 'isVisible' API is supported since SDK version 18. However, the current compatible SDK version is 5.0.0(12).
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:318:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:322:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:370:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:810:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Index.ets:827:9
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:58:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:64:77
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:126:63
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationDemo.ets:169:65
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:144:28
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:173:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigDemo.ets:188:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:37:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:41:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:46:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:51:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:65:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:70:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:71:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:77:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:78:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:80:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:132:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:136:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:154:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:155:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:160:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:161:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:162:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:189:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/demo/remoteconfig/CYLFakeRemoteConfig.ets:190:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:139:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:231:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:269:75
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:275:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RemoteConfigSkinDemo.ets:319:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:20:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:22:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:24:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/LiquidGlassDock.ets:73:35
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:68:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/SystemTabs.ets:48:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/PopPushDemo.ets:42:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/AnotherTabBar.ets:90:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/Gallery.ets:44:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ConfigurationFailures.ets:110:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/GalleryScene.ets:134:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/LiquidGlassDock.ets:70:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/AnimatedItemEnd.ets:45:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ContentInset.ets:39:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/DefaultTint.ets:65:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RiveAndPag.ets:79:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/RiveColors.ets:56:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ParityBatch1.ets:99:14
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ResourceMissing.ets:79:12
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/BadgeTags.ets:99:64
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/entry/src/main/ets/pages/ParityBatch2.ets:16:103
+ The current component id "cyl-back" is duplicate with <OUT>/b-r37/entry/src/main/ets/pages/TextPage.ets:33:14.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:244:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:245:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:375:9
+ The (at)Prop property 'cellWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagListCell.ets:376:9
+ The (at)Prop property 'cellHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1522:9
+ The (at)Prop property 'tagWidth' cannot be an optional parameter.[39m[39m
+[33mWARN: [33mArkTS:WARN File: <OUT>/b-r37/cylclassifymenu/src/main/ets/tagviews/CYLTagButton.ets:1523:9
+ The (at)Prop property 'tagHeight' cannot be an optional parameter.[39m[39m
+[33mWARN: [33m[33m[39m [33mArkTS:WARN Property 'sourceMapsPath' not found in '(at)ohos/rive'.[39m [33m[39m[39m[39m
+[39m
+> hvigor [32mFinished :entry:emulator(at)CompileArkTS... after 23 s 124 ms [39m
+> hvigor [32mFinished :entry:emulator(at)GeneratePkgModuleJson... after 2 ms [39m
+> hvigor [32mFinished :entry:emulator(at)ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :entry:default(at)PackageHap... after 1 s 294 ms [39m
+> hvigor [32mFinished :entry:default(at)PackingCheck... after 23 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <OUT>\b-r37\build-profile.json5.[39m
+> hvigor [32mFinished :entry:default(at)SignHap... after 2 ms [39m
+> hvigor [32mFinished :entry:default(at)CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)PackageHap... after 1 s 300 ms [39m
+> hvigor [32mFinished :entry:emulator(at)PackingCheck... after 20 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <OUT>\b-r37\build-profile.json5.[39m
+> hvigor [32mFinished :entry:emulator(at)SignHap... after 1 ms [39m
+> hvigor [32mFinished :entry:emulator(at)CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 37 s 470 ms [39m
+sha256 973d438e690e1b045808e0288351f8848db7b8345a0871eb64d05a60477f304c  <OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap  (29010073 bytes)  [entry HAP, the one installed on the emulator]
+sha256 20e3daaa0fc9c9af1af668af062a3f6912c2c924a13d83209c51ca22b016e439  <OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap  (33364325 bytes)  [ohosTest HAP]
+sha256 dfd9989692e32e78ad42d7d41de01382a5083cffd0e2faedc09bf1f518716930  <OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap  (39177998 bytes)  [entry HAP, default target, not installed]

@@ -1,0 +1,328 @@
+# classification of the faultlog files (read from host copies of the device files, nothing was changed on the device)
+# device time = TIMESTAMP line of the file; device clock = host clock minus 5 h. "version / code" = Version and VersionCode lines of the file (the files carry no app hash and no build time; the only other build identifier is the OS build line).
+
+| file | kind | device time (TIMESTAMP) | bundle / process | version / code | reason line | libmeasure or MeasureTextSize in main-thread stack dump | libmeasure hits | MeasureTextSize hits (whole file) |
+|:---|:---|:---|:---|:---|:---|:---|---:|---:|
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222190805393.log | appfreeze | 2026/12/22-19:08:05:393 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 2 | 2 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222191734784.log | appfreeze | 2026/12/22-19:17:34:784 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 1 | 1 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222192349543.log | appfreeze | 2026/12/22-19:23:49:543 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | no | 0 | 0 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222193934248.log | appfreeze | 2026/12/22-19:39:34:248 | com.cyl.tabbar.harmony | - | THREAD_BLOCK_6S | yes | 1 | 0 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222200853416.log | appfreeze | 2026/12/22-20:08:53:416 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 1 | 0 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222204350009.log | appfreeze | 2026/12/22-20:43:50:9 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 1 | 0 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222223055547.log | appfreeze | 2026/12/22-22:30:55:547 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 2 | 1 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222231453168.log | appfreeze | 2026/12/22-23:14:53:168 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 1 | 1 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222231945612.log | appfreeze | 2026/12/22-23:19:45:612 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 2 | 1 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log | appfreeze | 2026/12/23-04:14:53:275 | com.cyl.tabbar.harmony | 1.0.0 / 1000000 | THREAD_BLOCK_6S | yes | 2 | 2 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261220133655579.log | cppcrash | 2026-12-20 13:36:55.579 | com.cyl.classifymenu.rn | 1.0.0 / 1000000 | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b67aa18 | elsewhere in the file | 5 | 0 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261220133700010.log | cppcrash | 2026-12-20 13:37:00.010 | com.cyl.classifymenu.rn | 1.0.0 / 1000000 | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b66f6e8 | elsewhere in the file | 5 | 0 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261221123432344.log | cppcrash | 2026-12-21 12:34:32.344 | com.cyl.classifymenu.rn | 1.0.0 / 1000000 | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f637fcbc398 | elsewhere in the file | 5 | 0 |
+| cppcrash-processdump-1202-20261220174701730.log | cppcrash | 2026-12-20 17:47:01.730 | processdump | - | SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010 | no | 0 | 0 |
+| cppcrash-processdump-1202-20261222192346643.log | cppcrash | 2026-12-22 19:23:46.643 | processdump | - | SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010 | no | 0 | 0 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261220195229546.log | sysfreeze | 2026/12/20-19:52:29:546 | com.cyl.tabbar.harmony | 1.0.0 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261221002224223.log | sysfreeze | 2026/12/21-00:22:24:223 | com.cyl.tabbar.harmony | 1.0.0 /  | LIFECYCLE_TIMEOUT | yes | 1 | 1 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261222113040458.log | sysfreeze | 2026/12/22-11:30:40:458 | com.cyl.tabbar.harmony | 1.0.0 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220184817671.log | sysfreeze | 2026/12/20-18:48:17:671 | com.ohos.sceneboard | 2.0.0.68 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220184836847.log | sysfreeze | 2026/12/20-18:48:36:847 | com.ohos.sceneboard | 2.0.0.68 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220194924452.log | sysfreeze | 2026/12/20-19:49:24:452 | com.ohos.sceneboard | 2.0.0.68 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261222131752727.log | sysfreeze | 2026/12/22-13:17:52:727 | com.ohos.sceneboard | 2.0.0.68 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261222192658905.log | sysfreeze | 2026/12/22-19:26:58:905 | com.ohos.sceneboard | 2.0.0.68 /  | LIFECYCLE_TIMEOUT | no | 0 | 0 |
+| sysfreeze-render_service-1003-20261222192055515.log | sysfreeze | 2026/12/22-19:20:55:515 | render_service | - | SERVICE_BLOCK | no | 0 | 0 |
+
+## per file: header lines and the top 8 frames of the first main-thread stack dump (cppcrash: of the fault thread)
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222190805393.log
+kind: appfreeze; device time: 2026/12/22-19:08:05:393; bundle/process: com.cyl.tabbar.harmony; pid: 3400; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 19:07:52.001: task ArkUIFrameNodeAppearEvent
+stack of: Tid:3400 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000cf7f3 /system/lib64/librosen_text.z.so
+  #01 pc 00000000000d1bc3 /system/lib64/librosen_text.z.so
+  #02 pc 000000000007b832 /system/lib64/librosen_text.z.so(OHOS::Rosen::SPText::ParagraphImpl::Layout(double)+274)
+  #03 pc 000000000006c10a /system/lib64/librosen_text.z.so(OHOS::Rosen::AdapterTxt::Typography::Layout(double)+298)
+  #04 pc 00000000015aec16 /system/lib64/platformsdk/libace_compatible.z.so
+  #05 pc 00000000015ae62b /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::MeasureUtil::MeasureTextSize(OHOS::Ace::MeasureContext const&)+25)
+  #06 pc 000000000000cfa0 /system/lib64/module/libmeasure.z.so
+  #07 pc 00000000000541f0 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 2 with libmeasure or MeasureTextSize); libmeasure hits in the file: 2; MeasureTextSize hits: 2
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222191734784.log
+kind: appfreeze; device time: 2026/12/22-19:17:34:784; bundle/process: com.cyl.tabbar.harmony; pid: 3488; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 19:17:20.117: task ArkUIFrameNodeAppearEvent
+stack of: Tid:3488 Name:.tabbar.harmony (main thread)
+  #00 pc 0000000000819570 /system/lib64/platformsdk/libark_jsruntime.so
+  #01 pc 0000000000812f1f /system/lib64/platformsdk/libark_jsruntime.so
+  #02 pc 0000000000818aea /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::ObjectFactory::NewJSObjectByConstructor(panda::ecmascript::JSHandle<panda::ecmascript::JSFunction> const&, panda::ecmascript::JSHandle<panda::ecmascript::JSTaggedValue> const&)+234)
+  #03 pc 00000000005e059e /system/lib64/platformsdk/libark_jsruntime.so
+  #04 pc 00000000005e0469 /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::JSArray::ArrayCreate(panda::ecmascript::JSThread*, panda::ecmascript::JSTaggedNumber, panda::ecmascript::ArrayMode)+105)
+  #05 pc 000000000036291a /system/lib64/platformsdk/libark_jsruntime.so
+  #06 pc 00000000002d66bc /system/lib64/platformsdk/libark_jsruntime.so
+  #07 pc 0000000001197e9d /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+29)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 1
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222192349543.log
+kind: appfreeze; device time: 2026/12/22-19:23:49:543; bundle/process: com.cyl.tabbar.harmony; pid: 3372; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 19:23:34.935: task ArkUIFrameNodeAppearEvent
+stack of: none found in the file (no Tid block for the pid)
+  (no frames)
+libmeasure/MeasureTextSize in a stack of the main thread: no (0 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222193934248.log
+kind: appfreeze; device time: 2026/12/22-19:39:34:248; bundle/process: com.cyl.tabbar.harmony; pid: 9512; Version: ; VersionCode: ; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 19:39:19.971: task ArkUIFrameNodeAppearEvent
+stack of: Tid:9512 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000c6954 /system/lib64/librosen_text.z.so
+  #01 pc 00000000000cc8af /system/lib64/librosen_text.z.so
+  #02 pc 00000000000cc43e /system/lib64/librosen_text.z.so
+  #03 pc 00000000000d212c /system/lib64/librosen_text.z.so
+  #04 pc 000000000007b832 /system/lib64/librosen_text.z.so(OHOS::Rosen::SPText::ParagraphImpl::Layout(double)+274)
+  #05 pc 000000000006c10a /system/lib64/librosen_text.z.so(OHOS::Rosen::AdapterTxt::Typography::Layout(double)+298)
+  #06 pc 00000000015ae3f8 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::MeasureUtil::MeasureText(OHOS::Ace::MeasureContext const&)+1112)
+  #07 pc 000000000000aa88 /system/lib64/module/libmeasure.z.so
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 0
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222200853416.log
+kind: appfreeze; device time: 2026/12/22-20:08:53:416; bundle/process: com.cyl.tabbar.harmony; pid: 5115; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 20:08:38.924: task ArkUIFrameNodeAppearEvent
+stack of: Tid:5115 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000d2060 /system/lib64/chipset-sdk-sp/libc++.so(std::__h::basic_string<char, std::__h::char_traits<char>, std::__h::allocator<char>>::operator=(std::__h::basic_string<char, std::__h::char_traits<char>, std::__h::allocator<char>> const&)+0)(8b1a5c0f7785a7a21f6b74ae09898ba8969dddcc)
+  #01 pc 000000000005d15e /system/lib64/librosen_text.z.so(OHOS::Rosen::AdapterTxt::Convert(OHOS::Rosen::TypographyStyle const&)+414)
+  #02 pc 000000000006fdac /system/lib64/librosen_text.z.so(OHOS::Rosen::AdapterTxt::TypographyCreate::TypographyCreate(OHOS::Rosen::TypographyStyle const&, std::__h::shared_ptr<OHOS::Rosen::FontCollection>)+92)
+  #03 pc 000000000006fcf6 /system/lib64/librosen_text.z.so(OHOS::Rosen::TypographyCreate::Create(OHOS::Rosen::TypographyStyle const&, std::__h::shared_ptr<OHOS::Rosen::FontCollection>)+86)
+  #04 pc 00000000015ae0e4 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::MeasureUtil::MeasureText(OHOS::Ace::MeasureContext const&)+324)
+  #05 pc 000000000000aa88 /system/lib64/module/libmeasure.z.so
+  #06 pc 00000000000541f0 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)
+  #07 pc 0000000001197e9d /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+29)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 0
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222204350009.log
+kind: appfreeze; device time: 2026/12/22-20:43:50:9; bundle/process: com.cyl.tabbar.harmony; pid: 11202; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 20:43:34.725: task ArkUIFrameNodeAppearEvent
+stack of: Tid:11202 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000005ee98b /system/lib64/module/arkcompiler/stub.an(BCStub_HandleStownbyindexImm8V8Imm16StwCopy+6683)
+  #01 pc 000000000000578b Not mapped
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 0
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222223055547.log
+kind: appfreeze; device time: 2026/12/22-22:30:55:547; bundle/process: com.cyl.tabbar.harmony; pid: 5388; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 22:30:40.557: task ArkUIFrameNodeAppearEvent
+stack of: Tid:5388 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000bc589 /system/lib/ld-musl-x86_64.so.1
+  #01 pc 00000000000bc2de /system/lib/ld-musl-x86_64.so.1
+  #02 pc 0000000000130b2d /system/lib/ld-musl-x86_64.so.1(malloc+61)
+  #03 pc 00000000000b5499 /system/lib64/chipset-sdk-sp/libc++.so(operator new(unsigned long)+25)(8b1a5c0f7785a7a21f6b74ae09898ba8969dddcc)
+  #04 pc 00000000000cdc42 /system/lib64/librosen_text.z.so
+  #05 pc 00000000000d1c81 /system/lib64/librosen_text.z.so
+  #06 pc 000000000007b832 /system/lib64/librosen_text.z.so(OHOS::Rosen::SPText::ParagraphImpl::Layout(double)+274)
+  #07 pc 000000000006c10a /system/lib64/librosen_text.z.so(OHOS::Rosen::AdapterTxt::Typography::Layout(double)+298)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 2 with libmeasure or MeasureTextSize); libmeasure hits in the file: 2; MeasureTextSize hits: 1
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222231453168.log
+kind: appfreeze; device time: 2026/12/22-23:14:53:168; bundle/process: com.cyl.tabbar.harmony; pid: 1434; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 23:14:37.338: task ArkUIFrameNodeAppearEvent
+stack of: Tid:1434 Name:.tabbar.harmony (main thread)
+  #00 pc 0000000003837b76 /system/lib64/platformsdk/libace_compatible.z.so
+  #01 pc 0000000003838386 /system/lib64/platformsdk/libace_compatible.z.so
+  #02 pc 00000000007a6552 /system/lib64/platformsdk/libark_jsruntime.so
+  #03 pc 0000000001197e9d /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+29)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 1
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261222231945612.log
+kind: appfreeze; device time: 2026/12/22-23:19:45:612; bundle/process: com.cyl.tabbar.harmony; pid: 6091; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-22 23:19:30.906: task ArkUIFrameNodeAppearEvent
+stack of: Tid:6091 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000007ad480 /system/lib64/platformsdk/libark_jsruntime.so(panda::JSValueRef::IsNativePointer(panda::ecmascript::EcmaVM const*)+0)
+  #01 pc 0000000000071908 /system/lib64/platformsdk/libace_napi.z.so(napi_typeof+248)
+  #02 pc 000000000000b36e /system/lib64/module/libmeasure.z.so
+  #03 pc 00000000000541f0 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)
+  #04 pc 0000000001197e9d /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+29)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 2 with libmeasure or MeasureTextSize); libmeasure hits in the file: 2; MeasureTextSize hits: 1
+
+### appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log
+kind: appfreeze; device time: 2026/12/23-04:14:53:275; bundle/process: com.cyl.tabbar.harmony; pid: 11746; Version: 1.0.0; VersionCode: 1000000; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: THREAD_BLOCK_6S; summary line: ; first event: THREAD_BLOCK_3S; message: App main thread is not response!; main handler Current Running since 2026-12-23 04:14:44.578: task vSyncTask
+stack of: Tid:11746 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000bbc23 /system/lib/ld-musl-x86_64.so.1
+  #01 pc 00000000000bc5e1 /system/lib/ld-musl-x86_64.so.1
+  #02 pc 00000000000bc2de /system/lib/ld-musl-x86_64.so.1
+  #03 pc 0000000000130b2d /system/lib/ld-musl-x86_64.so.1(malloc+61)
+  #04 pc 0000000000197f50 /system/lib64/platformsdk/libhmicuuc.z.so(icu_72::RuleBasedBreakIterator::clone() const+16)
+  #05 pc 000000000012766c /system/lib64/platformsdk/libhmicuuc.z.so(ubrk_clone_72+28)
+  #06 pc 00000000000aef49 /system/lib64/librosen_text.z.so
+  #07 pc 00000000000b0f14 /system/lib64/librosen_text.z.so
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 2 with libmeasure or MeasureTextSize); libmeasure hits in the file: 2; MeasureTextSize hits: 2
+
+### cppcrash-com.cyl.classifymenu.rn-20020061-20261220133655579.log
+kind: cppcrash; device time: 2026-12-20 13:36:55.579; bundle/process: com.cyl.classifymenu.rn; pid: 25222; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b67aa18; summary line: ; first event: ; message: 
+stack of: Tid:25222 Name:classifymenu.rn (main thread)
+  #00 pc 000000000202c994 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)
+  #01 pc 0000000002066e8c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+198)
+  #02 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #03 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #04 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #05 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #06 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #07 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+libmeasure/MeasureTextSize in a stack of the main thread: no (1 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 5; MeasureTextSize hits: 0
+
+### cppcrash-com.cyl.classifymenu.rn-20020061-20261220133700010.log
+kind: cppcrash; device time: 2026-12-20 13:37:00.010; bundle/process: com.cyl.classifymenu.rn; pid: 25532; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b66f6e8; summary line: ; first event: ; message: 
+stack of: Tid:25532 Name:classifymenu.rn (main thread)
+  #00 pc 000000000202c994 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)
+  #01 pc 0000000002066e8c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+198)
+  #02 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #03 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #04 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #05 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #06 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #07 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+libmeasure/MeasureTextSize in a stack of the main thread: no (1 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 5; MeasureTextSize hits: 0
+
+### cppcrash-com.cyl.classifymenu.rn-20020061-20261221123432344.log
+kind: cppcrash; device time: 2026-12-21 12:34:32.344; bundle/process: com.cyl.classifymenu.rn; pid: 26467; Version: 1.0.0; VersionCode: 1000000; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f637fcbc398; summary line: ; first event: ; message: 
+stack of: Tid:26467 Name:classifymenu.rn (main thread)
+  #00 pc 000000000202c994 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::OnAttachToMainTree(bool)+54)
+  #01 pc 0000000002066e8c /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+198)
+  #02 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #03 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #04 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #05 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #06 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+  #07 pc 0000000002066eee /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::UINode::AttachToMainTree(bool, OHOS::Ace::NG::PipelineContext*)+296)
+libmeasure/MeasureTextSize in a stack of the main thread: no (1 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 5; MeasureTextSize hits: 0
+
+### cppcrash-processdump-1202-20261220174701730.log
+kind: cppcrash; device time: 2026-12-20 17:47:01.730; bundle/process: processdump; pid: 24457; Version: ; VersionCode: ; Foreground: ; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010; summary line: ; first event: ; message: 
+stack of: Tid:24457 Name:processdump (main thread)
+  #00 pc 000000000001d20e /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #01 pc 000000000001e8e9 /system/lib64/chipset-sdk-sp/libunwinder.z.so(OHOS::HiviewDFX::DfxMap::GetElf(int)+137)
+  #02 pc 00000000000224fd /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #03 pc 000000000002dc21 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #04 pc 000000000002d2d7 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #05 pc 000000000002cea3 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #06 pc 000000000002add5 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #07 pc 000000000002aa46 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+libmeasure/MeasureTextSize in a stack of the main thread: no (1 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### cppcrash-processdump-1202-20261222192346643.log
+kind: cppcrash; device time: 2026-12-22 19:23:46.643; bundle/process: processdump; pid: 3620; Version: ; VersionCode: ; Foreground: ; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: SIGSEGV(SEGV_MAPERR)(at)0x0000000000000010; summary line: ; first event: ; message: 
+stack of: Tid:3620 Name:processdump (main thread)
+  #00 pc 000000000001d20e /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #01 pc 000000000001e8e9 /system/lib64/chipset-sdk-sp/libunwinder.z.so(OHOS::HiviewDFX::DfxMap::GetElf(int)+137)
+  #02 pc 00000000000224fd /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #03 pc 000000000002dc21 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #04 pc 000000000002d2d7 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #05 pc 000000000002cea3 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #06 pc 000000000002add5 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+  #07 pc 000000000002aa46 /system/lib64/chipset-sdk-sp/libunwinder.z.so
+libmeasure/MeasureTextSize in a stack of the main thread: no (1 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.cyl.tabbar.harmony-20020057-20261220195229546.log
+kind: sysfreeze; device time: 2026/12/20-19:52:29:546; bundle/process: com.cyl.tabbar.harmony; pid: 5024; Version: 1.0.0; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:TestAbility foreground timeout.
+stack of: Tid:5024 Name:.tabbar.harmony (main thread)
+  #00 pc 000000000011bda9 /system/lib/ld-musl-x86_64.so.1
+  #01 pc 0000000000120da7 /system/lib/ld-musl-x86_64.so.1
+  #02 pc 000000000011d8dd /system/lib/ld-musl-x86_64.so.1(pthread_cond_timedwait+653)
+  #03 pc 00000000000c7451 /system/lib64/chipset-sdk-sp/libc++.so(std::__h::condition_variable::wait(std::__h::unique_lock<std::__h::mutex>&)+17)(8b1a5c0f7785a7a21f6b74ae09898ba8969dddcc)
+  #04 pc 00000000000cfada /system/lib64/chipset-sdk-sp/libc++.so(std::__h::shared_timed_mutex::lock_shared()+74)(8b1a5c0f7785a7a21f6b74ae09898ba8969dddcc)
+  #05 pc 00000000000112b2 /system/lib64/chipset-sdk/libhilog.so
+  #06 pc 000000000000fb35 /system/lib64/chipset-sdk/libhilog.so(HiLogIsLoggable+245)
+  #07 pc 000000000000f3a3 /system/lib64/chipset-sdk/libhilog.so(HiLogPrintArgs+131)
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.cyl.tabbar.harmony-20020057-20261221002224223.log
+kind: sysfreeze; device time: 2026/12/21-00:22:24:223; bundle/process: com.cyl.tabbar.harmony; pid: 4403; Version: 1.0.0; VersionCode: ; Foreground: Yes; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:TestAbility foreground timeout.
+stack of: Tid:4403 Name:.tabbar.harmony (main thread)
+  #00 pc 00000000000bc168 /system/lib/ld-musl-x86_64.so.1
+  #01 pc 0000000000130b2d /system/lib/ld-musl-x86_64.so.1(malloc+61)
+  #02 pc 0000000001288a42 /system/lib64/libskia_canvaskit.z.so(sk_malloc_flags(unsigned long, unsigned int)+18)
+  #03 pc 000000000104d8e8 /system/lib64/libskia_canvaskit.z.so(SkContainerAllocator::allocate(int, double)+120)
+  #04 pc 00000000000cd110 /system/lib64/librosen_text.z.so
+  #05 pc 00000000000cdb57 /system/lib64/librosen_text.z.so
+  #06 pc 00000000000d1d56 /system/lib64/librosen_text.z.so
+  #07 pc 000000000007b832 /system/lib64/librosen_text.z.so(OHOS::Rosen::SPText::ParagraphImpl::Layout(double)+274)
+libmeasure/MeasureTextSize in a stack of the main thread: yes (2 main-thread stack dump(s) in the file, 1 with libmeasure or MeasureTextSize); libmeasure hits in the file: 1; MeasureTextSize hits: 1
+
+### sysfreeze-com.cyl.tabbar.harmony-20020057-20261222113040458.log
+kind: sysfreeze; device time: 2026/12/22-11:30:40:458; bundle/process: com.cyl.tabbar.harmony; pid: 26743; Version: 1.0.0; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:EntryAbility load timeout.
+stack of: none found in the file (no Tid block for the pid)
+  (no frames)
+libmeasure/MeasureTextSize in a stack of the main thread: no (0 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.ohos.sceneboard-20020009-20261220184817671.log
+kind: sysfreeze; device time: 2026/12/20-18:48:17:671; bundle/process: com.ohos.sceneboard; pid: 1524; Version: 2.0.0.68; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:com.ohos.sceneboard.MainAbility load timeout
+stack of: Tid:1524 Name:ohos.sceneboard (main thread)
+  #00 pc 00000000000d4b5b /system/lib/ld-musl-x86_64.so.1(ioctl+187)
+  #01 pc 00000000000102f7 /system/lib64/chipset-sdk-sp/libipc_common.z.so(OHOS::BinderConnector::WriteBinder(unsigned long, void*)+55)
+  #02 pc 000000000007809d /system/lib64/chipset-sdk-sp/libipc_single.z.so(OHOS::BinderInvoker::TransactWithDriver(bool)+269)
+  #03 pc 0000000000076bfc /system/lib64/chipset-sdk-sp/libipc_single.z.so(OHOS::BinderInvoker::WaitForCompletion(OHOS::MessageParcel*)+92)
+  #04 pc 0000000000076261 /system/lib64/chipset-sdk-sp/libipc_single.z.so(OHOS::BinderInvoker::SendRequest(int, unsigned int, OHOS::MessageParcel&, OHOS::MessageParcel&, OHOS::MessageOption&)+497)
+  #05 pc 0000000000052183 /system/lib64/chipset-sdk-sp/libipc_single.z.so(OHOS::IPCObjectProxy::SendRequestInner(bool, unsigned int, OHOS::MessageParcel&, OHOS::MessageParcel&, OHOS::MessageOption&)+131)
+  #06 pc 0000000000052bd8 /system/lib64/chipset-sdk-sp/libipc_single.z.so(OHOS::IPCObjectProxy::SendRequest(unsigned int, OHOS::MessageParcel&, OHOS::MessageParcel&, OHOS::MessageOption&)+168)
+  #07 pc 000000000012f617 /system/lib64/platformsdk/libappexecfwk_core.z.so(OHOS::AppExecFwk::BundleMgrProxy::SendTransactCmdWithErrCode(OHOS::AppExecFwk::BundleMgrInterfaceCode, OHOS::MessageParcel&, OHOS::MessageParcel&)+119)
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.ohos.sceneboard-20020009-20261220184836847.log
+kind: sysfreeze; device time: 2026/12/20-18:48:36:847; bundle/process: com.ohos.sceneboard; pid: 2174; Version: 2.0.0.68; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:com.ohos.sceneboard.MainAbility load timeout
+stack of: Tid:2174 Name:ohos.sceneboard (main thread)
+  #00 pc 00000000000d4b5b /system/lib/ld-musl-x86_64.so.1(ioctl+187)
+  #01 pc 00000000000028e4 /system/lib64/libqos.z.so(QosApplyForOther+108)
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.ohos.sceneboard-20020009-20261220194924452.log
+kind: sysfreeze; device time: 2026/12/20-19:49:24:452; bundle/process: com.ohos.sceneboard; pid: 1553; Version: 2.0.0.68; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:com.ohos.sceneboard.MainAbility load timeout
+stack of: Tid:1553 Name:ohos.sceneboard (main thread)
+  #00 pc 00000000003bc87f /system/lib64/platformsdk/libark_jsruntime.so
+  #01 pc 0000000000563c34 /system/lib64/platformsdk/libark_jsruntime.so
+  #02 pc 0000000000562b9a /system/lib64/platformsdk/libark_jsruntime.so
+  #03 pc 000000000056bcd5 /system/lib64/platformsdk/libark_jsruntime.so
+  #04 pc 000000000056ffd0 /system/lib64/platformsdk/libark_jsruntime.so
+  #05 pc 000000000059c3b3 /system/lib64/platformsdk/libark_jsruntime.so
+  #06 pc 00000000007f9ddb /system/lib64/platformsdk/libark_jsruntime.so(panda::JSNApi::ExecuteModuleBufferSecure(panda::ecmascript::EcmaVM*, unsigned char*, int, std::__h::basic_string<char, std::__h::char_traits<char>, std::__h::allocator<char>> const&, bool)+1067)
+  #07 pc 000000000006000e /system/lib64/platformsdk/libace_napi.z.so(ArkNativeEngine::RunScriptBuffer(std::__h::basic_string<char, std::__h::char_traits<char>, std::__h::allocator<char>> const&, unsigned char*, unsigned long, bool)+286)
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.ohos.sceneboard-20020009-20261222131752727.log
+kind: sysfreeze; device time: 2026/12/22-13:17:52:727; bundle/process: com.ohos.sceneboard; pid: 1481; Version: 2.0.0.68; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:com.ohos.sceneboard.MainAbility load timeout
+stack of: Tid:1481 Name:ohos.sceneboard (main thread)
+  #00 pc 000000000012a323 /system/lib/ld-musl-x86_64.so.1(pread+19)
+  #01 pc 000000000001f932 /system/lib64/chipset-sdk/libextractortool.z.so(OHOS::AbilityBase::ZipFileReaderIo::ReadBuffer(unsigned char*, unsigned long, unsigned long)+82)
+  #02 pc 0000000000018e72 /system/lib64/chipset-sdk/libextractortool.z.so(OHOS::AbilityBase::ZipFile::ParseEndDirectory()+130)
+  #03 pc 0000000000019e85 /system/lib64/chipset-sdk/libextractortool.z.so(OHOS::AbilityBase::ZipFile::Open()+677)
+  #04 pc 0000000000015357 /system/lib64/chipset-sdk/libextractortool.z.so(OHOS::AbilityBase::Extractor::Init()+151)
+  #05 pc 0000000000016a11 /system/lib64/chipset-sdk/libextractortool.z.so(OHOS::AbilityBase::ExtractorUtil::GetExtractor(std::__h::basic_string<char, std::__h::char_traits<char>, std::__h::allocator<char>> const&, bool&, bool)+561)
+  #06 pc 000000000009c804 /system/lib64/platformsdk/libruntime.z.so
+  #07 pc 0000000000075eed /system/lib64/platformsdk/libruntime.z.so(OHOS::AbilityRuntime::JsRuntime::Initialize(OHOS::AbilityRuntime::Runtime::Options const&)+3741)
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-com.ohos.sceneboard-20020009-20261222192658905.log
+kind: sysfreeze; device time: 2026/12/22-19:26:58:905; bundle/process: com.ohos.sceneboard; pid: 1357; Version: 2.0.0.68; VersionCode: ; Foreground: No; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: LIFECYCLE_TIMEOUT; summary line: ; first event: LIFECYCLE_HALF_TIMEOUT; message: ability:com.ohos.sceneboard.MainAbility load timeout
+stack of: Tid:1357 Name:ohos.sceneboard (main thread)
+  #00 pc 00000000003bc87f /system/lib64/platformsdk/libark_jsruntime.so
+  #01 pc 00000000009ef760 /system/lib64/platformsdk/libark_jsruntime.so(panda::panda_file::CodeDataAccessor::CodeDataAccessor(panda::panda_file::File const&, panda::panda_file::File::EntityId)+128)
+  #02 pc 00000000005a0f0b /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::MethodLiteral::Initialize(panda::ecmascript::JSPandaFile const*, panda::ecmascript::JSThread const*, unsigned int)+363)
+  #03 pc 000000000058e582 /system/lib64/platformsdk/libark_jsruntime.so
+  #04 pc 0000000000566e1b /system/lib64/platformsdk/libark_jsruntime.so
+  #05 pc 00000000005673cc /system/lib64/platformsdk/libark_jsruntime.so
+  #06 pc 000000000056c57f /system/lib64/platformsdk/libark_jsruntime.so
+  #07 pc 000000000056ffd0 /system/lib64/platformsdk/libark_jsruntime.so
+libmeasure/MeasureTextSize in a stack of the main thread: no (2 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+
+### sysfreeze-render_service-1003-20261222192055515.log
+kind: sysfreeze; device time: 2026/12/22-19:20:55:515; bundle/process: render_service; pid: 678; Version: ; VersionCode: ; Foreground: ; OS build: emulator 6.0.0.112(SP3DEVC00E112R4P11)
+Reason: SERVICE_BLOCK; summary line: ; first event: SERVICE_WARNING; message: 
+stack of: none found in the file (no Tid block for the pid)
+  (no frames)
+libmeasure/MeasureTextSize in a stack of the main thread: no (0 main-thread stack dump(s) in the file, 0 with libmeasure or MeasureTextSize); libmeasure hits in the file: 0; MeasureTextSize hits: 0
+

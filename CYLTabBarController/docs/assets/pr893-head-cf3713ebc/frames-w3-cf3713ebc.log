@@ -1,0 +1,12 @@
+start ability successfully.
+W3 idle: readout 'tick -' countdown item text ''
+W3 after Read (idle): readout 'state 0, left 0' item ''
+W3 t=  2.4s readout 'state 1, left 4' item ''
+W3 t=  3.6s readout 'state 1, left 3' item ''
+W3 t=  4.8s readout 'state 1, left 2' item ''
+W3 t=  6.0s readout 'state 1, left 1' item ''
+W3 t=  7.2s readout 'state 2, left 0' item ''
+W3 finished after Read: readout 'state 2, left 0' item ''
+W3 after Reset: readout 'state 0, left 0' item ''
+W3 after Reset then Read: readout 'state 0, left 0' item ''
+saved <LOGS>\r37\frames\harmonyos-893-w3-countdown-reset-cf3713ebc.png (3948, 684) 304466 bytes

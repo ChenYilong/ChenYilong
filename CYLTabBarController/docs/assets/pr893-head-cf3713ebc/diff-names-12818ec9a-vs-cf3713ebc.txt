@@ -1,0 +1,8 @@
+.agents/skills/cyl-api-map/SKILL.md
+docs/Agent-Rules-Tasks.md
+docs/Animated-Item.md
+docs/HarmonyOS-API-Map.md
+docs/HarmonyOS-Issues.md
+docs/HarmonyOS-Parity.md
+scripts/harmonyos-api-map.json
+scripts/harmonyos-issues.json

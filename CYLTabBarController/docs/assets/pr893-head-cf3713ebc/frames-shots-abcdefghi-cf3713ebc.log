@@ -1,0 +1,26 @@
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-a-stop-cf3713ebc.png (2632, 977) 134009 bytes
+saved <LOGS>\r37\frames\harmonyos-893-b-last-cf3713ebc.png (2632, 977) 134758 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-c-countdown-cf3713ebc.png (1316, 3008) 294957 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-e-combined-cf3713ebc.png (1316, 1674) 178449 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-d-reading-en-cf3713ebc.png (1316, 3008) 249632 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-d-reading-zh-Hans-cf3713ebc.png (1316, 3008) 244360 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-g-titles-cf3713ebc.png (1184, 2707) 371023 bytes
+saved <LOGS>\r37\frames\harmonyos-893-f-cancelled-cf3713ebc.png (1184, 2741) 379922 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-h-gallery-cf3713ebc.png (1316, 3008) 214005 bytes
+start ability successfully.
+saved <LOGS>\r37\frames\harmonyos-893-i-gallery-cf3713ebc.png (1316, 3008) 246019 bytes
+play-once item, button stop: onAnimationEnd calls 1 -> 2 before the press
+play-once item, button last: onAnimationEnd calls 2 -> 3 before the press
+countdown readout after 5 s: 'state 2, left 0'
+eighth tab text (en): 'Reading'
+eighth tab text (zh-Hans): '阅读'
+cancelled drag readout: 'asked 1, starts 1, moves 76, ends 0, endsWithCancel 1, touches 0, cancelled true, lastDx 23, lastDy 7'
+(h) eighth tab text: 'Reading', box (1152, 2538, 1316, 2734)
+(i) eighth tab text: 'Reading', box (0, 2538, 165, 2734)

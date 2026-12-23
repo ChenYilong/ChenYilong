@@ -1,0 +1,7 @@
+tab centres {'city': (393, 2636), 'message': (921, 2636), 'me': (1183, 2636)}
+click 1 (city): click call 0.26 s, picture returned 1.81 s after the click began
+click 2 (message): click call 0.26 s, picture returned 1.83 s after the click began
+click 3 (me): click call 0.29 s, picture returned 1.89 s after the click began
+click 4 (message): click call 0.25 s, picture returned 1.80 s after the click began
+click 5 (city): click call 0.24 s, picture returned 1.78 s after the click began
+saved <LOGS>\r37\frames\harmonyos-893-tabloop-pages-cf3713ebc.png (1970, 1069) 316900 bytes

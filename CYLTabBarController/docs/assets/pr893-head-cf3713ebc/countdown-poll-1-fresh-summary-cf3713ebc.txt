@@ -1,0 +1,14 @@
+# countdown poll fresh page, 2 parallel loops (fresh, 2 loop(s)); each line: loop, call start (host ISO), call end (host ISO), seconds since the Start tap call began, readout, item texts
+samples 16 (15 readable), rate 1.53 samples/s over 9.8 s (call ends), mean call time 0.70 s, longest gap between two call ends 0.73 s, shortest 0.67 s
+Start tap: call began 2026-12-23T13:59:45.239+13:00, returned 2026-12-23T13:59:45.481+13:00 (latency 0.24 s); times below are seconds after the call began.
+
+reading | first call that saw it (start .. end) | last call that saw it (start .. end) | calls | readout is true for at least | at most
+'tick -' | +-1.95 .. +-1.20 | +-0.51 .. +0.22 | 3 | 0.69 s | 
+'state 1, left 5' | +0.22 .. +0.93 | +0.22 .. +0.93 | 1 | 0.00 s | 2.13 s
+'state 1, left 4' | +0.93 .. +1.62 | +0.93 .. +1.62 | 1 | 0.00 s | 2.10 s
+'state 1, left 3' | +1.62 .. +2.32 | +2.32 .. +3.02 | 2 | 0.00 s | 2.80 s
+'state 1, left 2' | +3.02 .. +3.72 | +3.02 .. +3.72 | 1 | 0.00 s | 2.10 s
+'state 1, left 1' | +3.72 .. +4.42 | +4.42 .. +5.09 | 2 | 0.00 s | 2.76 s
+'state 2, left 0' | +5.09 .. +5.78 | +7.92 .. +8.60 | 5 | 2.13 s | 
+
+Item text (non-empty texts inside the item box cyl-all-p2-countdown): '', None (the layout dump does not expose the item text; the picture countdown-state1-running shows it: "5 s left")

@@ -1,0 +1,14 @@
+head=cf3713ebcc32d3e16928f55b30bbf92f9fed21bb
+build start: 2026-12-23T13:06:21+13:00
+classifymenu 3d09f5c7d6f3f510a569931cc73169d7e0a8b3ec -> <SRC>/g37/CrossPlatform/harmonyos-cyltabbar/cylclassifymenu
+> hvigor BUILD SUCCESSFUL in 37 s 470 ms 
+> hvigor BUILD SUCCESSFUL in 13 s 312 ms 
+> hvigor BUILD SUCCESSFUL in 9 s 816 ms 
+<OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap
+<OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 25 s 887 ms 
+<OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+build exit=0 end: 2026-12-23T13:09:01+13:00
+sha256 973d438e690e1b045808e0288351f8848db7b8345a0871eb64d05a60477f304c  <OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap  (29010073 bytes)  [entry HAP, the one installed on the emulator]
+sha256 20e3daaa0fc9c9af1af668af062a3f6912c2c924a13d83209c51ca22b016e439  <OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap  (33364325 bytes)  [ohosTest HAP]
+sha256 dfd9989692e32e78ad42d7d41de01382a5083cffd0e2faedc09bf1f518716930  <OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap  (39177998 bytes)  [entry HAP, default target, not installed]

@@ -1,0 +1,5 @@
+start ability successfully.
+CD1 idle: item '' readout 'tick -' start box (147, 1244, 476, 1384) read box (504, 1244, 748, 1384)
+CD1 clicks: Start tap returned at +0.27s, Read tap returned at +0.82s, snapshot returned at +1.21s (host clock, t0 = before the Start tap)
+CD1 dump at +2.06s: item '' readout 'state 1, left 4'
+saved <LOGS>\r37\frames\harmonyos-893-countdown-state1-running-cf3713ebc.png (1842, 609) 263246 bytes

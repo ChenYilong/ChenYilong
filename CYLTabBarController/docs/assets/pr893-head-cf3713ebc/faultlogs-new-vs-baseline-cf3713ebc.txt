@@ -1,0 +1,14 @@
+Faultlogs new against the list of the start (faultlogs-before-runI-cf3713ebc.txt, the device state at the start of item 36, 24 files, taken before any build or run, after copying every file to the host).
+Name comparison; the device deletes its oldest files when new ones arrive, so a gone file would also show.
+
+before block 1 (build + run I attempt 1): 24 files; new none; gone none  (faultlogs-before-block1-runI-cf3713ebc.txt)
+after block 1 (attempt 1): 24 files; new none; gone none  (faultlogs-after-block1-runI-cf3713ebc.txt)
+after run I (cold starts + loop): 24 files; new none; gone none  (faultlogs-after-block1b-runI-cf3713ebc.txt)
+before run D: 24 files; new none; gone none  (faultlogs-before-runD-cf3713ebc.txt)
+after run D: 24 files; new none; gone none  (faultlogs-after-runD-cf3713ebc.txt)
+before the frames block: 24 files; new none; gone none  (faultlogs-before-frames-cf3713ebc.txt)
+after the frames block: 24 files; new none; gone none  (faultlogs-after-frames-cf3713ebc.txt)
+after the poll block (final): 24 files; new none; gone none  (faultlogs-after-poll-cf3713ebc.txt)
+
+Per run: run I (ohosTest attempt 1, 30 cold starts, fast loop): new files 0. run D (ohosTest attempt 1 under load, 30 cold starts under load, fast loop under load): new files 0. frames block: 0. countdown poll block: 0.
+The cold-start and loop scripts also compare the folder before and after every single start (column "new" of cold-tabs-*.json / cold-fast-*.json): 0 new in all 60 cold starts and 10 loop rounds.

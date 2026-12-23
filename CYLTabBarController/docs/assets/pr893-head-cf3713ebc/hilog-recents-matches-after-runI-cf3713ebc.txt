@@ -1,0 +1,2 @@
+12-23 08:22:19.802  3289  6533 I C01317/AppKit: [MAINTHD814]ScheduleLaunchAbility called, ability MarketStaticSubscriberExtAbility, type is 5.
+12-23 08:22:20.278  6520  6627 I C01317/AppKit: [MAINTHD814]ScheduleLaunchAbility called, ability ScenarioAdviceExtAbility, type is 5.

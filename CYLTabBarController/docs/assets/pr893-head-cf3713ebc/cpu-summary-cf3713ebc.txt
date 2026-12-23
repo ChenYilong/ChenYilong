@@ -1,0 +1,35 @@
+# CPU summary per segment of the session (total host CPU, 16 logical processors, 100 = all busy; 5 s samples of cpu-sampler-cf3713ebc.txt cut with segments-cf3713ebc.txt)
+
+block0-faultlog-copy: 13:02:17 to 13:02:47, samples 6, mean 3.9 %, max 9 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.1 %, lowest free memory 14240 MB
+block1-idle-check: 13:03:07 to 13:06:09, samples 36, mean 2.7 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14186 MB
+build: 13:06:21 to 13:09:01, samples 32, mean 6.1 %, max 24 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 12369 MB
+runI-ohosTest-attempt1: 13:09:34 to 13:11:56, samples 29, mean 3.6 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.1 %, lowest free memory 13735 MB
+runI-coldstarts: 13:12:21 to 13:19:04, samples 80, mean 3.7 %, max 8 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 13639 MB
+runI-fastloop: 13:19:04 to 13:19:22, samples 4, mean 3.9 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14164 MB
+runD-setup: 13:22:37 to 13:22:55, samples 3, mean 3.6 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14159 MB
+runD-calibration: 13:24:08 to 13:25:10, samples 12, mean 28.1 %, max 37 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.4 %, lowest free memory 13820 MB
+runD-calibration-all: 13:22:59 to 13:30:21, samples 89, mean 47.5 %, max 100 %, samples >= 90 %: 7, longest gap between samples 5.0 s, emulator (qemu) mean 0.8 %, lowest free memory 13525 MB
+runD-ohosTest-attempt1: 13:30:22 to 13:33:01, samples 32, mean 49.7 %, max 84 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.6 %, lowest free memory 13839 MB
+runD-coldstarts-12procs-aborted: 13:33:55 to 13:35:17, samples 17, mean 86.6 %, max 98 %, samples >= 90 %: 8, longest gap between samples 5.0 s, emulator (qemu) mean 1.8 %, lowest free memory 14024 MB
+runD-coldstarts: 13:35:48 to 13:43:33, samples 93, mean 70.8 %, max 98 %, samples >= 90 %: 6, longest gap between samples 5.0 s, emulator (qemu) mean 1.3 %, lowest free memory 13985 MB
+runD-fastloop: 13:43:34 to 13:43:57, samples 5, mean 72.0 %, max 76 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 1.3 %, lowest free memory 14212 MB
+runD-idle-after-check: 13:44:50 to 13:47:52, samples 37, mean 2.4 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.1 %, lowest free memory 14033 MB
+frames-idle-check: 13:47:56 to 13:50:58, samples 36, mean 2.3 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14111 MB
+frames-shots-abcdefghi: 13:51:26 to 13:53:34, samples 25, mean 3.4 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 13884 MB
+frames-countdown-running: 13:53:34 to 13:53:46, samples 3, mean 3.9 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14227 MB
+frames-w3: 13:53:46 to 13:54:15, samples 5, mean 3.8 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 13981 MB
+frames-backids: 13:54:15 to 13:55:08, samples 11, mean 3.4 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 13979 MB
+frames-rive-pag: 13:55:08 to 13:55:22, samples 3, mean 3.8 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.1 %, lowest free memory 14195 MB
+frames-tabloop: 13:55:22 to 13:55:38, samples 3, mean 3.6 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14273 MB
+frames-w4: 13:55:57 to 13:56:30, samples 6, mean 3.0 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.1 %, lowest free memory 14190 MB
+frames-w4-try2: 13:56:37 to 13:57:10, samples 6, mean 3.8 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.3 %, lowest free memory 14132 MB
+frames-w4-try3: 13:57:35 to 13:58:09, samples 7, mean 3.3 %, max 5 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14065 MB
+frames-w4-try4: 13:58:21 to 13:58:56, samples 7, mean 3.7 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14149 MB
+poll-fresh-2loops: 13:59:33 to 14:00:13, samples 8, mean 3.4 %, max 6 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.2 %, lowest free memory 14169 MB
+poll-shown-1loop: 14:00:23 to 14:00:37, samples 3, mean 3.2 %, max 4 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 0.3 %, lowest free memory 14892 MB
+
+GROUP RUN I (ohosTest attempt 1 + 30 cold starts + fast loop): samples 113, mean 3.7 %, max 8 %, samples >= 90 %: 0, longest gap 5.0 s, emulator mean 0.2 %, lowest free memory 13639 MB
+GROUP RUN D (load running: ohosTest attempts + 30 cold starts + fast loop): samples 147, mean 68.1 %, max 98 %, samples >= 90 %: 14, longest gap 5.0 s, emulator mean 1.2 %, lowest free memory 13839 MB
+
+WHOLE SAMPLER FILE: samples 770, mean 22.4 %, max 100 %, samples >= 90 %: 22, longest gap 5.0 s, emulator mean 0.5 %, lowest free memory 12369 MB, first 12:58:15, last 14:02:20
+GAP lines in the sampler file: 0

@@ -1,0 +1,19 @@
+runI: 30 cold starts (force-stop, then aa start; first page = start to the first page visible; tap-to-switched = tap of the tab to its page visible; start-to-switched = aa start to the tab page visible)
+
+City cyl-tab-city: runs 10, switched ok 10/10, new pid after start, none after force-stop 10/10, new faultlogs 0
+  first page s: min 1.4 max 1.7 avg 1.51; over 10 s: 0
+  tap-to-switched s: min 0.9 max 1.0 avg 0.98
+  start-to-switched s: min 2.8 max 3.2 avg 2.96; over 10 s: 0
+  per run (first page / tap-to-switched / start-to-switched s): 1.6/1.0/3.1, 1.7/1.0/3.2, 1.6/1.0/3.1, 1.5/0.9/2.9, 1.4/1.0/2.8, 1.5/1.0/3.0, 1.5/1.0/3.0, 1.4/1.0/2.9, 1.4/1.0/2.8, 1.5/0.9/2.8
+Message cyl-tab-message: runs 10, switched ok 10/10, new pid after start, none after force-stop 10/10, new faultlogs 0
+  first page s: min 1.4 max 1.5 avg 1.44; over 10 s: 0
+  tap-to-switched s: min 0.9 max 1.1 avg 0.98
+  start-to-switched s: min 2.8 max 3.0 avg 2.89; over 10 s: 0
+  per run (first page / tap-to-switched / start-to-switched s): 1.4/1.0/2.9, 1.5/1.0/2.9, 1.4/1.0/3.0, 1.5/0.9/2.9, 1.5/0.9/2.9, 1.4/1.0/2.8, 1.5/1.0/2.9, 1.4/0.9/2.8, 1.4/1.0/2.9, 1.4/1.1/2.9
+Me cyl-tab-CYLMineViewController: runs 10, switched ok 10/10, new pid after start, none after force-stop 10/10, new faultlogs 0
+  first page s: min 1.4 max 1.6 avg 1.49; over 10 s: 0
+  tap-to-switched s: min 0.9 max 1.0 avg 0.97
+  start-to-switched s: min 2.8 max 3.0 avg 2.90; over 10 s: 0
+  per run (first page / tap-to-switched / start-to-switched s): 1.4/1.0/2.8, 1.5/1.0/2.9, 1.5/1.0/2.9, 1.5/1.0/3.0, 1.5/0.9/2.9, 1.6/1.0/3.0, 1.4/0.9/2.9, 1.4/1.0/2.8, 1.6/0.9/2.9, 1.5/1.0/2.9
+ALL 30: switched ok 30/30, start-to-switched max 3.2 s, runs over 10 s start-to-switched 0, new faultlogs 0
+fast loop: rounds 5, click start-to-start gaps s min 0.24 max 0.32 (20 gaps); last page (City probe) shown after each round, s: [1.0, 1.0, 1.0, 1.0, 1.0]; new faultlogs 0

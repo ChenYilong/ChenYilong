@@ -1,0 +1,10 @@
+start ability successfully.
+W4 item box (493, 1676, 823, 1830) log 'no drag yet' log node box (720, 1902, 958, 1955)
+W4 nodes inside the item (before): [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 during (picture at +5.0s, dump at +5.8s): log 'move 6, 2' item box ('', (493, 1676, 823, 1830)) nodes inside item [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (512, 1683, 842, 1837)), ('', 'Stack', '', (526, 1711, 624, 1809)), ('', 'Stack', '', (526, 1711, 624, 1809)), ('', 'Image', '', (526, 1711, 624, 1809)), ('', 'Column', '', (526, 1711, 624, 1809)), ('', 'Text', '', (638, 1732, 828, 1789))]
+W4 second picture at +6.2s saved
+W4 HOME at +7.5s
+W4 after HOME and return: ids ['cyl-all-p4-drag-item', 'cyl-all-p4-veto', 'cyl-all-p4-drag-log']
+W4 after: log node box (367, 1902, 1311, 1955) text 'move 7, 3; endWithCancel 7, 3, cancelled true' item box ('', (493, 1676, 823, 1830)) nodes inside item [('cyl-all-p4-drag-item', '__Common__', '', (493, 1676, 823, 1830)), ('', 'Flex', '', (493, 1676, 823, 1830)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Stack', '', (507, 1704, 605, 1802)), ('', 'Image', '', (507, 1704, 605, 1802)), ('', 'Column', '', (507, 1704, 605, 1802)), ('', 'Text', '', (619, 1725, 809, 1782))]
+W4 3 s later: log 'move 7, 3; endWithCancel 7, 3, cancelled true'
+saved <LOGS>\r37\frames\harmonyos-893-w4-cancelled-dragmovesview-cf3713ebc.png (2367, 493) 167589 bytes

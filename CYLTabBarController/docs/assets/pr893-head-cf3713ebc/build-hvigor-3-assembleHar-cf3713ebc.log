@@ -1,0 +1,36 @@
+head=cf3713ebcc32d3e16928f55b30bbf92f9fed21bb
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)PreBuild...  [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessOHPackageJson... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)CreateHarBuildProfile...  [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)CreateHarModuleInfo... after 2 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)MergeProfile...  [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)GeneratePkgContextInfo... after 8 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessModulePrivacyProfile... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessProfile... after 87 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessRouterMap... after 2 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessShareConfig... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessStartupConfig... after 3 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessResource... after 3 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)GenerateLoaderJson... after 9 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)ProcessLibs...  [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)CompileResource... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :cyldeallocblockexecutor:default(at)DoNativeStrip...  [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessObfuscationFiles... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)Cache-NativeLibs... after 10 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)HarCompileArkTS... after 3 s 995 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)ProcessHarArtifacts... after 29 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)PackageHar... after 20 ms [39m
+> hvigor [33mWARN: Will skip sign 'har'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in <OUT>\b-r37\build-profile.json5.[39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)PackageSignHar... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)PackingCheckHar... after 3 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:default(at)CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :cyldeallocblockexecutor:assembleHar... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 9 s 816 ms [39m
+sha256 973d438e690e1b045808e0288351f8848db7b8345a0871eb64d05a60477f304c  <OUT>/b-r37/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap  (29010073 bytes)  [entry HAP, the one installed on the emulator]
+sha256 20e3daaa0fc9c9af1af668af062a3f6912c2c924a13d83209c51ca22b016e439  <OUT>/b-r37/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap  (33364325 bytes)  [ohosTest HAP]
+sha256 dfd9989692e32e78ad42d7d41de01382a5083cffd0e2faedc09bf1f518716930  <OUT>/b-r37/entry/build/default/outputs/default/entry-default-unsigned.hap  (39177998 bytes)  [entry HAP, default target, not installed]
