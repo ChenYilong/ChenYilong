@@ -13,7 +13,7 @@ SHA256SUMS covers every other file. MANIFEST.txt lists the originals' sha256; sc
 | row55/step3-exp3 | 55 | patched 9807977fd | 20 Dec | ohosTest and unit-test logs |
 | row55/stepA | 55 | not recorded in the folder (by time: faultlogs on the unpatched build, lgExp2 on the exp2 patch) | 20 Dec | Liquid Glass faultlogs with the cylGlassMoveLens chain; the 8 taps with the patch |
 | row56/step5 | 56 | 9807977fd | 20 Dec | gallery screenshots, light and dark, before any fix |
-| row60/step4 | 60 | 9807977fd with the 3-line patch of row 55 | 20 Dec | D1 and D4 screenshots, sequences log |
+| row60/step4 | 60 | 9807977fd with the 4-line patch of row 55 (three lines added, one changed) | 20 Dec | D1 and D4 screenshots, sequences log |
 | rows61-62-merge/rtl | 61, 62, Merge-To-Master | base 9807977fd, fix 6d78a3c8c | 20-21 Dec | results, bounds, ohosTest, node tests, codelinter, build logs, 8 screenshots |
 
 Recounted from these files:
@@ -33,7 +33,8 @@ Recounted from these files:
 ## Read with care
 
 - Without the .hilog files these cannot be rechecked here: "checked in hilog" and the worker's own summary (7, 5, 9 frozen; 8, 6, 10 killed) in row 55.
-  Its THREAD_BLOCK lines were in the removed hilog sections; the faultlogs' own Reason is APP_INPUT_BLOCK or LIFECYCLE_TIMEOUT.
+  The THREAD_BLOCK lines that summary counted were in the removed hilog sections; the faultlogs' own Reason is APP_INPUT_BLOCK or LIFECYCLE_TIMEOUT,
+  except row55/stepA/appfreeze-164841114.log, whose Reason is THREAD_BLOCK_6S.
 - city-run1.jpeg and master/city-run1.jpeg show the launcher; city-run3.jpeg shows the splash screen although driver.out says responsive for that run.
 - ohostest-base-zh-final.txt (21 Dec 01:04) shows 6 pass. Row 61's 2 pass and 4 fail is in the later ohostest-p5-base-zh.txt (02:26).
 - base-zh-results.spliced-old.txt is spliced and must not be used (see MANIFEST.txt).
