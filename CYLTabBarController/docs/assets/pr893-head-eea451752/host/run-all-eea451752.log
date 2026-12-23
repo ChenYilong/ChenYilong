@@ -1,0 +1,27 @@
+00:47:51 preflight: key flood count 0 then 0, device emulator 6.0.0.112(SP3DEVC00E112R4P11) 
+00:47:52 waiting for idle before A1
+GATE GIVE UP 2026-12-24T01:02:57+13:00 n=36 mean 14.7 max 20 not idle busiest: python 6.0, 微信开发者工具 2.2, MsMpEng 1.5, bun 1.4, qemu-system-x86_64 0.8, claude 0.0
+01:02:57 STOP not idle before A1
+01:05:05 preflight: key flood count 0 then 0, device emulator 6.0.0.112(SP3DEVC00E112R4P11) 
+01:05:06 waiting for idle before A1 (mean of 3 min at most 20 %)
+GATE IDLE 2026-12-24T01:05:06+13:00 n=36 mean 17.0 max 28 IDLE busiest: python 6.4, 微信开发者工具 2.4, MsMpEng 2.1, bun 1.5, qemu-system-x86_64 0.6, MSPCManagerCore 0.2
+01:05:06 start A1
+01:05:27 end A1 rc 8
+01:06:36 preflight: key flood count 0 then 0, device emulator 6.0.0.112(SP3DEVC00E112R4P11) 
+01:06:37 waiting for idle before A1 (mean of 3 min at most 20 %)
+GATE IDLE 2026-12-24T01:06:37+13:00 n=36 mean 19.0 max 32 IDLE busiest: python 6.6, MsMpEng 2.7, 微信开发者工具 2.6, bun 1.6, qemu-system-x86_64 0.6, MSPCManagerCore 0.3
+01:06:37 start A1
+01:25:23 end A1 rc 0
+01:25:24 waiting for idle before A2 (mean of 3 min at most 20 %)
+GATE IDLE 2026-12-24T01:25:24+13:00 n=37 mean 15.9 max 28 IDLE busiest: python 6.1, 微信开发者工具 2.2, MsMpEng 1.7, bun 1.4, qemu-system-x86_64 0.5, System 0.2
+01:25:24 start A2
+01:32:22 end A2 rc 0
+01:32:23 waiting for idle before B (mean of 3 min at most 16 %)
+GATE IDLE 2026-12-24T01:32:23+13:00 n=37 mean 13.1 max 24 IDLE busiest: python 5.6, MsMpEng 2.0, 微信开发者工具 1.7, bun 0.8, qemu-system-x86_64 0.7, System 0.0
+01:32:23 start B
+01:35:39 end B rc 0
+01:35:40 waiting for idle before C (mean of 3 min at most 20 %)
+GATE IDLE 2026-12-24T01:35:40+13:00 n=37 mean 15.7 max 30 IDLE busiest: python 5.9, MsMpEng 2.6, 微信开发者工具 1.9, Emulator 1.0, qemu-system-x86_64 0.6, bun 0.5
+01:35:40 start C
+01:43:12 end C rc 0
+01:43:12 all blocks done

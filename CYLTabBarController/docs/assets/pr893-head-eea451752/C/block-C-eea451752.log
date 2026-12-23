@@ -1,0 +1,139 @@
+== block C 2026-12-24T01:35:40+13:00 sha eea4517520efafdce77709638e6d1b4013fbd603 tree 98ad69ad159c7115bdd66007b51251795a2c3f30
+2026-12-24T01:35:40+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+GOT r43-C 2026-12-24T01:35:40+13:00
+faultlog files at the start of block C: 24
+device information for block C, host time 2026-12-24T01:35:41+13:00, sha eea4517520efafdce77709638e6d1b4013fbd603
+
+[host] deployed config.ini of the Mate 70 Pro (path not written)
+  name = Mate 70 Pro
+  hmShowVersion = HarmonyOS 6.0.1(21)
+  guest.version = HarmonyOS 6.0.0.112(SP3)
+  image.sysdir.1 = system-image/HarmonyOS-6.0.1/phone_all_x86/
+  hw.cpu.arch = x86_64
+  hmApiVersion = 21
+  hw.lcd.width = 1316
+  hw.lcd.height = 2832
+[host] running Huawei Emulator.exe (command line with -hvd; paths not written)
+  -hvd "Mate 70 Pro"  process start time 2026-12-23T15:17:04.0319430+13:00
+[device] param get
+  const.product.name = emulator
+  const.product.model = emulator
+  const.ohos.apiversion = 21
+  const.ohos.fullname = OpenHarmony-6.0.1.112
+  const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11)
+
+device line for the pictures:
+Mate 70 Pro emulator, HarmonyOS 6.0.1(21) (guest HarmonyOS 6.0.0.112(SP3)), x86_64, API 21 (device 21), 1316x2832, device OpenHarmony-6.0.1.112, software emulator 6.0.0.112(SP3DEVC00E112R4P11), product emulator / emulator, entry HAP built from a clean git archive of this sha
+2026-12-24T01:35:42+13:00 r43-C-pre (retrospective): 36 samples, mean 15.5 %, max 30 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+<LOGS>/r43/out-C-eea451752/faultlist-C-before-eea451752.txt 24 files
+flood: 0, 5 s later:
+0
+== block C install, host time 2026-12-24T01:35:50+13:00
+== bm uninstall
+error: failed to uninstall bundle.
+code:9568386
+error: uninstall missing installed bundle.
+== host sha256 before install app
+b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 entry-emulator-unsigned.hap 29009635 bytes
+== install app <OUT>\b-r39-eea451752\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap
+[Info]App install path:<OUT>\b-r39-eea451752\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+== host sha256 before install test
+75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 entry-ohosTest-unsigned.hap 33363887 bytes
+== install test <OUT>\b-r39-eea451752\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap
+[Info]App install path:<OUT>\b-r39-eea451752\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+INSTALL CHECK: PASS (two success lines, one per HAP path)
+== aa start (cold start, then a wait of 25 s)
+start ability successfully.
+== bm dump -n com.cyl.tabbar.harmony
+== installed files on the device (ls, sha256sum, find)
+== verdict (device sha256 against the host sha256 taken before each install)
+NOT VERIFIED: no sha256 of an installed file could be read on the device. The device shell answered: ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; sha256sum: /data/app/el1/bundle/public/com.cyl.tabbar.harmony: No such file or directory; find: '/data/app/el1/bundle/public/com.cyl.tabbar.harmony': No such file or directory; ls: /data/app/el1/bundle/public/com.cyl.tabbar.harmony/entry.hap: No such file or directory
+NOT VERIFIED: host entry-emulator-unsigned.hap (sha256 b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741): no file on the device has this sha256 - the installed copy is not called verified
+NOT VERIFIED: host entry-ohosTest-unsigned.hap (sha256 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8): no file on the device has this sha256 - the installed copy is not called verified
+== end of install output, host time 2026-12-24T01:36:21+13:00
+start ability successfully.
+C2 before the tap: {'cyl-p2-ready': 'true', 'cyl-p2-failed': 'true', 'cyl-p2-loaded-failed': 'false', 'cyl-p2-missing-ready': 'false', 'cyl-p2-restarts': '0'}
+C2 after the tap on cyl-p2-restart: {'cyl-p2-ready': 'true', 'cyl-p2-failed': 'true', 'cyl-p2-loaded-failed': 'false', 'cyl-p2-missing-ready': 'false', 'cyl-p2-restarts': '1'}
+C2 expected: ready true, failed true, loaded-failed false, missing-ready false, restarts 0 -> 1
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-c2-batch2-eea451752.png (1316, 1750) 168226 bytes
+start ability successfully.
+C3 tapped cyl-p3-measure at (492, 318, 825, 458)
+C3 scroll step 1: {'cyl-p3-vcenter': (203, 2400, 1113, 2715), 'cyl-p3-vleading-title': None}
+C3 scroll step 2: {'cyl-p3-vcenter': (203, 1131, 1113, 1446), 'cyl-p3-vleading-title': (651, 1894, 951, 1947)}
+C3 items: {'vcenter': (203, 1131, 1113, 1446), 'vleading': (203, 1446, 1113, 1761), 'vcenter-icon': (609, 1204, 707, 1302), 'vleading-icon': (217, 1519, 315, 1617), 'title VCenter nodes': [], 'title VLeading nodes': []}
+C3 title labels: {'cyl-p3-vcenter-title': '365 / 181 / 910', 'cyl-p3-vleading-title': '14 / 213 / 910'}
+C3 gaps from the DUMP (px) vcenter icon left/right: 406 406 (equal within 2 vp = centered)
+C3 gaps from the DUMP (px) vleading icon left/right: 14 798 (left small = leading)
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-c3-batch3-vertical-eea451752.png (1316, 1326) 370708 bytes
+start ability successfully.
+C5 start (items loop): {'cyl-p5-progress': '0.45', 'cyl-p5-playing': 'true', 'cyl-p5-plain-progress': '0.06', 'cyl-p5-plain-playing': 'true'}
+C5 stop: tapped cyl-p5-stop; read at +0.9 s {'cyl-p5-progress': '0.50', 'cyl-p5-playing': 'false'}, at about +3 s {'cyl-p5-progress': '0.50', 'cyl-p5-playing': 'false'}; expected progress 0.50 and playing false, stable
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-c5-batch5-stop-eea451752.png (1316, 3122) 275173 bytes
+C5 last: tapped cyl-p5-last; read at +0.9 s {'cyl-p5-progress': '1.00', 'cyl-p5-playing': 'false'}, at about +3 s {'cyl-p5-progress': '1.00', 'cyl-p5-playing': 'false'}; expected progress 1.00 and playing false, stable
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-c5-batch5-last-eea451752.png (1316, 3122) 281854 bytes
+C5 plain-stop: tapped cyl-p5-plain-stop; read at +0.9 s {'cyl-p5-plain-progress': '0.00', 'cyl-p5-plain-playing': 'false'}, at about +3 s {'cyl-p5-plain-progress': '0.00', 'cyl-p5-plain-playing': 'false'}; expected progress 0.00 and playing false, stable
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-c5-batch5-plain-stop-eea451752.png (1316, 3122) 291291 bytes
+parity-batch-2-5: BEFORE the tap, expected ids on the page that opens: ['cyl-page-home', 'cyl-tab-home']; back id cyl-all-back
+start ability successfully.
+  back id cyl-all-back present, text '‹ Back', type Text, bounds (42, 180, 200, 246)
+  BACKID parity-batch-2-5 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-all-back gone=True (judged 0.9 s after the tap)
+  ids of the page that opened: cyl-page-*: ['cyl-page-home']; cyl-tab-*: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']; cyl-row-*: 0 e.g. []; first 25 ids: ['cyl-nav-title-home', 'cyl-nav-flat-design', 'cyl-nav-liquid-glass', 'cyl-nav-skin-home', 'cyl-page-home', 'cyl-badge-entry', 'cyl-taglist-home', 'CYLTagListItem-0-0', 'CYLTagListItem', 'CYLTagListItem-0-1', 'CYLTagListItem', 'CYLTagListItem-1-0', 'CYLTagListItem', 'CYLTagListItem-1-1', 'CYLTagListItem', 'CYLTagListItem-1-2', 'CYLTagListItem', 'CYLTagListItem-1-3', 'CYLTagListItem', 'CYLTagListItem-1-4', 'CYLTagListItem', 'CYLTagListFold-1', 'CYLTagListItem-2-0', 'CYLTagListItem', 'CYLTagListItem-2-1']
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-back-cyl-all-back-eea451752.png (1316, 1750) 172649 bytes
+parity-batch-2: BEFORE the tap, expected ids on the page that opens: ['cyl-page-home', 'cyl-tab-home']; back id cyl-back
+start ability successfully.
+  back id cyl-back present, text '‹ Back', type Text, bounds (42, 180, 200, 246)
+  BACKID parity-batch-2 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-back gone=True (judged 0.9 s after the tap)
+  ids of the page that opened: cyl-page-*: ['cyl-page-home']; cyl-tab-*: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']; cyl-row-*: 0 e.g. []; first 25 ids: ['cyl-nav-title-home', 'cyl-nav-flat-design', 'cyl-nav-liquid-glass', 'cyl-nav-skin-home', 'cyl-page-home', 'cyl-badge-entry', 'cyl-taglist-home', 'CYLTagListItem-0-0', 'CYLTagListItem', 'CYLTagListItem-0-1', 'CYLTagListItem', 'CYLTagListItem-1-0', 'CYLTagListItem', 'CYLTagListItem-1-1', 'CYLTagListItem', 'CYLTagListItem-1-2', 'CYLTagListItem', 'CYLTagListItem-1-3', 'CYLTagListItem', 'CYLTagListItem-1-4', 'CYLTagListItem', 'CYLTagListFold-1', 'CYLTagListItem-2-0', 'CYLTagListItem', 'CYLTagListItem-2-1']
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-back-cyl-back-eea451752.png (1316, 1750) 172831 bytes
+parity-batch-3: BEFORE the tap, expected ids on the page that opens: ['cyl-page-home', 'cyl-tab-home']; back id cyl-p3-back
+start ability successfully.
+  back id cyl-p3-back present, text '‹ Back', type Text, bounds (42, 180, 200, 246)
+  BACKID parity-batch-3 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p3-back gone=True (judged 0.9 s after the tap)
+  ids of the page that opened: cyl-page-*: ['cyl-page-home']; cyl-tab-*: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']; cyl-row-*: 0 e.g. []; first 25 ids: ['cyl-nav-title-home', 'cyl-nav-flat-design', 'cyl-nav-liquid-glass', 'cyl-nav-skin-home', 'cyl-page-home', 'cyl-badge-entry', 'cyl-taglist-home', 'CYLTagListItem-0-0', 'CYLTagListItem', 'CYLTagListItem-0-1', 'CYLTagListItem', 'CYLTagListItem-1-0', 'CYLTagListItem', 'CYLTagListItem-1-1', 'CYLTagListItem', 'CYLTagListItem-1-2', 'CYLTagListItem', 'CYLTagListItem-1-3', 'CYLTagListItem', 'CYLTagListItem-1-4', 'CYLTagListItem', 'CYLTagListFold-1', 'CYLTagListItem-2-0', 'CYLTagListItem', 'CYLTagListItem-2-1']
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-back-cyl-p3-back-eea451752.png (1316, 1750) 198815 bytes
+parity-batch-4: BEFORE the tap, expected ids on the page that opens: ['cyl-page-home', 'cyl-tab-home']; back id cyl-p4-back
+start ability successfully.
+  back id cyl-p4-back present, text '‹ Back', type Text, bounds (42, 180, 200, 246)
+  BACKID parity-batch-4 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p4-back gone=True (judged 0.9 s after the tap)
+  ids of the page that opened: cyl-page-*: ['cyl-page-home']; cyl-tab-*: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']; cyl-row-*: 0 e.g. []; first 25 ids: ['cyl-nav-title-home', 'cyl-nav-flat-design', 'cyl-nav-liquid-glass', 'cyl-nav-skin-home', 'cyl-page-home', 'cyl-badge-entry', 'cyl-taglist-home', 'CYLTagListItem-0-0', 'CYLTagListItem', 'CYLTagListItem-0-1', 'CYLTagListItem', 'CYLTagListItem-1-0', 'CYLTagListItem', 'CYLTagListItem-1-1', 'CYLTagListItem', 'CYLTagListItem-1-2', 'CYLTagListItem', 'CYLTagListItem-1-3', 'CYLTagListItem', 'CYLTagListItem-1-4', 'CYLTagListItem', 'CYLTagListFold-1', 'CYLTagListItem-2-0', 'CYLTagListItem', 'CYLTagListItem-2-1']
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-back-cyl-p4-back-eea451752.png (1316, 1750) 198263 bytes
+parity-batch-5: BEFORE the tap, expected ids on the page that opens: ['cyl-page-home', 'cyl-tab-home']; back id cyl-p5-back
+start ability successfully.
+  back id cyl-p5-back present, text '‹ Back', type Text, bounds (42, 180, 200, 246)
+  BACKID parity-batch-5 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p5-back gone=True (judged 1.0 s after the tap)
+  ids of the page that opened: cyl-page-*: ['cyl-page-home']; cyl-tab-*: ['cyl-tab-CYLMineViewController', 'cyl-tab-bar', 'cyl-tab-bar-container', 'cyl-tab-city', 'cyl-tab-home', 'cyl-tab-message']; cyl-row-*: 0 e.g. []; first 25 ids: ['cyl-nav-title-home', 'cyl-nav-flat-design', 'cyl-nav-liquid-glass', 'cyl-nav-skin-home', 'cyl-page-home', 'cyl-badge-entry', 'cyl-taglist-home', 'CYLTagListItem-0-0', 'CYLTagListItem', 'CYLTagListItem-0-1', 'CYLTagListItem', 'CYLTagListItem-1-0', 'CYLTagListItem', 'CYLTagListItem-1-1', 'CYLTagListItem', 'CYLTagListItem-1-2', 'CYLTagListItem', 'CYLTagListItem-1-3', 'CYLTagListItem', 'CYLTagListItem-1-4', 'CYLTagListItem', 'CYLTagListFold-1', 'CYLTagListItem-2-0', 'CYLTagListItem', 'CYLTagListItem-2-1']
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-back-cyl-p5-back-eea451752.png (1316, 1750) 177865 bytes
+start ability successfully.
+W3 running: picture finished at +1.6 s after the Start tap, layout dump at +2.5 s reads 'state 1, left 4', item ''
+W3 t=  3.9s readout 'state 1, left 2'
+W3 t=  5.3s readout 'state 1, left 1'
+W3 t=  6.6s readout 'state 2, left 0'
+W3 idle: value line 'state 0, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 running (dump after the picture): value line 'state 1, left 4', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 finished: value line 'state 2, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 after Reset: value line 'state 0, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-w3-countdown-four-states-eea451752.png (3156, 521) 193943 bytes
+start ability successfully.
+W4 before: item box (493, 1676, 823, 1830) log 'no drag yet'
+W4 during: log 'move 6, 2', picture at +4.6 s, item box (493, 1676, 823, 1830)
+W4 HOME at +5.1 s
+W4 after HOME and return: log 'end 7, 2; endWithCancel 7, 2, cancelled false', item box (493, 1676, 823, 1830); 3 s later log 'end 7, 2; endWithCancel 7, 2, cancelled false'
+W4 after: value line 'end 7, 2; endWithCancel 7, 2, cancelled false', box (378, 1902, 1299, 1955), picture width 1316: FAIL (whole line inside the picture, expected text)
+saved <LOGS>\r43\out-C-eea451752\frames\harmonyos-893-w4-cancelled-drag-eea451752.png (2961, 609) 278704 bytes
+back-id assertions FAIL: 0
+  BACKID parity-batch-2-5 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-all-back gone=True (judged 0.9 s after the tap)
+  BACKID parity-batch-2 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-back gone=True (judged 0.9 s after the tap)
+  BACKID parity-batch-3 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p3-back gone=True (judged 0.9 s after the tap)
+  BACKID parity-batch-4 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p4-back gone=True (judged 0.9 s after the tap)
+  BACKID parity-batch-5 PASS expected=['cyl-page-home', 'cyl-tab-home'] present=['cyl-page-home', 'cyl-tab-home'] missing=[] back_id cyl-p5-back gone=True (judged 1.0 s after the tap)
+force stop process successfully.
+<LOGS>/r43/out-C-eea451752/faultlist-C-after-eea451752.txt 24 files
+uninstall bundle successfully.
+== block C done 2026-12-24T01:43:12+13:00
+faultlog files at the end of block C: 24, new: 0
+RELEASED

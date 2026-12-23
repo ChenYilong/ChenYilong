@@ -1,0 +1,22 @@
+device information for block A1, host time 2026-12-24T01:06:38+13:00, sha eea4517520efafdce77709638e6d1b4013fbd603
+
+[host] deployed config.ini of the Mate 70 Pro (path not written)
+  name = Mate 70 Pro
+  hmShowVersion = HarmonyOS 6.0.1(21)
+  guest.version = HarmonyOS 6.0.0.112(SP3)
+  image.sysdir.1 = system-image/HarmonyOS-6.0.1/phone_all_x86/
+  hw.cpu.arch = x86_64
+  hmApiVersion = 21
+  hw.lcd.width = 1316
+  hw.lcd.height = 2832
+[host] running Huawei Emulator.exe (command line with -hvd; paths not written)
+  -hvd "Mate 70 Pro"  process start time 2026-12-23T15:17:04.0319430+13:00
+[device] param get
+  const.product.name = emulator
+  const.product.model = emulator
+  const.ohos.apiversion = 21
+  const.ohos.fullname = OpenHarmony-6.0.1.112
+  const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11)
+
+device line for the pictures:
+Mate 70 Pro emulator, HarmonyOS 6.0.1(21) (guest HarmonyOS 6.0.0.112(SP3)), x86_64, API 21 (device 21), 1316x2832, device OpenHarmony-6.0.1.112, software emulator 6.0.0.112(SP3DEVC00E112R4P11), product emulator / emulator, entry HAP built from a clean git archive of this sha

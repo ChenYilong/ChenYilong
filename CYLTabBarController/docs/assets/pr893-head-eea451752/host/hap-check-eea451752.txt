@@ -1,0 +1,32 @@
+2026-12-23T23:40:23+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+MISSING line for entry-emulator-unsigned.hap in the build output (build not finished?)
+MISSING line for entry-ohosTest-unsigned.hap in the build output (build not finished?)
+RESULT STOP: line or file missing
+2026-12-24T00:15:57+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:05:07+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:06:38+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:25:24+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:32:24+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:35:40+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output
+2026-12-24T01:43:42+13:00 HAP check against <LOGS>/r39/build-eea451752.out
+EQUAL  entry-emulator-unsigned.hap file b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes | build output b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 29009635 bytes
+EQUAL  entry-ohosTest-unsigned.hap file 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes | build output 75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 33363887 bytes
+RESULT OK, same files as the build output

@@ -1,0 +1,60 @@
+# faultlogger listing: A2 before
+# device time when listed: 2026-12-23 20:25:25
+# device clock = host minus 5 h; mtime = file mtime on the device; "time in file" = TIMESTAMP line of the file head
+
+| name | kind | module / process | Reason line | time in file | mtime | size (bytes) |
+|:---|:---|:---|:---|:---|:---|---:|
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222190805393.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-19:08:05:393 | 2026-12-22 19:08 | 372300 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222191734784.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-19:17:34:784 | 2026-12-22 19:17 | 372668 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222192349543.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-19:23:49:543 | 2026-12-22 19:24 | 321686 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222193934248.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-19:39:34:248 | 2026-12-22 19:39 | 361971 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222200853416.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-20:08:53:416 | 2026-12-22 20:09 | 364775 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222204350009.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-20:43:50:9 | 2026-12-22 20:44 | 365938 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222223055547.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-22:30:55:547 | 2026-12-22 22:31 | 367210 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222231453168.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-23:14:53:168 | 2026-12-22 23:15 | 357932 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261222231945612.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/22-23:19:45:612 | 2026-12-22 23:19 | 361781 |
+| appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log | appfreeze | com.cyl.tabbar.harmony | THREAD_BLOCK_6S | 2026/12/23-04:14:53:275 | 2026-12-23 04:15 | 369346 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261220133655579.log | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b67aa18 | 2026-12-20 13:36:55.579 | 2026-12-20 13:36 | 533873 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261220133700010.log | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f400b66f6e8 | 2026-12-20 13:37:00.010 | 2026-12-20 13:37 | 540357 |
+| cppcrash-com.cyl.classifymenu.rn-20020061-20261221123432344.log | cppcrash | com.cyl.classifymenu.rn | Signal:SIGSEGV(SEGV_MAPERR)(at)0x00007f637fcbc398 | 2026-12-21 12:34:32.344 | 2026-12-21 12:34 | 534919 |
+| cppcrash-processdump-1202-20261220174701730.log | cppcrash | processdump |  | 2026-12-20 17:47:01.730 | 2026-12-20 17:47 | 81590 |
+| cppcrash-processdump-1202-20261222192346643.log | cppcrash | processdump |  | 2026-12-22 19:23:46.643 | 2026-12-22 19:23 | 81697 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261220195229546.log | sysfreeze | com.cyl.tabbar.harmony | LIFECYCLE_TIMEOUT | 2026/12/20-19:52:29:546 | 2026-12-20 19:52 | 440826 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261221002224223.log | sysfreeze | com.cyl.tabbar.harmony | LIFECYCLE_TIMEOUT | 2026/12/21-00:22:24:223 | 2026-12-21 00:22 | 444217 |
+| sysfreeze-com.cyl.tabbar.harmony-20020057-20261222113040458.log | sysfreeze | com.cyl.tabbar.harmony | LIFECYCLE_TIMEOUT | 2026/12/22-11:30:40:458 | 2026-12-22 11:30 | 129459 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220184817671.log | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT | 2026/12/20-18:48:17:671 | 2026-12-20 18:49 | 124583 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220184836847.log | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT | 2026/12/20-18:48:36:847 | 2026-12-20 18:48 | 167879 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261220194924452.log | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT | 2026/12/20-19:49:24:452 | 2026-12-20 19:49 | 144717 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261222131752727.log | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT | 2026/12/22-13:17:52:727 | 2026-12-22 13:18 | 117497 |
+| sysfreeze-com.ohos.sceneboard-20020009-20261222192658905.log | sysfreeze | com.ohos.sceneboard | LIFECYCLE_TIMEOUT | 2026/12/22-19:26:58:905 | 2026-12-22 19:27 | 132063 |
+| sysfreeze-render_service-1003-20261222192055515.log | sysfreeze | render_service | SERVICE_BLOCK | 2026/12/22-19:20:55:515 | 2026-12-22 19:21 | 174626 |
+
+# files: 24
+
+# raw `ls -l /data/log/faultlog/faultlogger`:
+total 7307264
+-rw-rw-r-- 1 hiview system 372300 2026-12-22 19:08 appfreeze-com.cyl.tabbar.harmony-20020057-20261222190805393.log
+-rw-rw-r-- 1 hiview system 372668 2026-12-22 19:17 appfreeze-com.cyl.tabbar.harmony-20020057-20261222191734784.log
+-rw-rw-r-- 1 hiview system 321686 2026-12-22 19:24 appfreeze-com.cyl.tabbar.harmony-20020057-20261222192349543.log
+-rw-rw-r-- 1 hiview system 361971 2026-12-22 19:39 appfreeze-com.cyl.tabbar.harmony-20020057-20261222193934248.log
+-rw-rw-r-- 1 hiview system 364775 2026-12-22 20:09 appfreeze-com.cyl.tabbar.harmony-20020057-20261222200853416.log
+-rw-rw-r-- 1 hiview system 365938 2026-12-22 20:44 appfreeze-com.cyl.tabbar.harmony-20020057-20261222204350009.log
+-rw-rw-r-- 1 hiview system 367210 2026-12-22 22:31 appfreeze-com.cyl.tabbar.harmony-20020057-20261222223055547.log
+-rw-rw-r-- 1 hiview system 357932 2026-12-22 23:15 appfreeze-com.cyl.tabbar.harmony-20020057-20261222231453168.log
+-rw-rw-r-- 1 hiview system 361781 2026-12-22 23:19 appfreeze-com.cyl.tabbar.harmony-20020057-20261222231945612.log
+-rw-rw-r-- 1 hiview system 369346 2026-12-23 04:15 appfreeze-com.cyl.tabbar.harmony-20020057-20261223041453275.log
+-rw-rw-r-- 1 hiview system 533873 2026-12-20 13:36 cppcrash-com.cyl.classifymenu.rn-20020061-20261220133655579.log
+-rw-rw-r-- 1 hiview system 540357 2026-12-20 13:37 cppcrash-com.cyl.classifymenu.rn-20020061-20261220133700010.log
+-rw-rw-r-- 1 hiview system 534919 2026-12-21 12:34 cppcrash-com.cyl.classifymenu.rn-20020061-20261221123432344.log
+-rw-rw-r-- 1 hiview system  81590 2026-12-20 17:47 cppcrash-processdump-1202-20261220174701730.log
+-rw-rw-r-- 1 hiview system  81697 2026-12-22 19:23 cppcrash-processdump-1202-20261222192346643.log
+-rw-rw-r-- 1 hiview system 440826 2026-12-20 19:52 sysfreeze-com.cyl.tabbar.harmony-20020057-20261220195229546.log
+-rw-rw-r-- 1 hiview system 444217 2026-12-21 00:22 sysfreeze-com.cyl.tabbar.harmony-20020057-20261221002224223.log
+-rw-rw-r-- 1 hiview system 129459 2026-12-22 11:30 sysfreeze-com.cyl.tabbar.harmony-20020057-20261222113040458.log
+-rw-rw-r-- 1 hiview system 124583 2026-12-20 18:49 sysfreeze-com.ohos.sceneboard-20020009-20261220184817671.log
+-rw-rw-r-- 1 hiview system 167879 2026-12-20 18:48 sysfreeze-com.ohos.sceneboard-20020009-20261220184836847.log
+-rw-rw-r-- 1 hiview system 144717 2026-12-20 19:49 sysfreeze-com.ohos.sceneboard-20020009-20261220194924452.log
+-rw-rw-r-- 1 hiview system 117497 2026-12-22 13:18 sysfreeze-com.ohos.sceneboard-20020009-20261222131752727.log
+-rw-rw-r-- 1 hiview system 132063 2026-12-22 19:27 sysfreeze-com.ohos.sceneboard-20020009-20261222192658905.log
+-rw-rw-r-- 1 hiview system 174626 2026-12-22 19:21 sysfreeze-render_service-1003-20261222192055515.log
+

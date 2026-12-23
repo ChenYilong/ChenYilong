@@ -1,0 +1,7 @@
+2026-12-24T01:05:09+13:00 r43-A1-pre (retrospective): 37 samples, mean 17.3 %, max 28 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> IDLE
+2026-12-24T01:06:40+13:00 r43-A1-pre (retrospective): 36 samples, mean 18.8 %, max 32 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+2026-12-24T01:25:10+13:00 r43-A1-post (prospective): 36 samples, mean 16.0 %, max 28 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+2026-12-24T01:25:26+13:00 r43-A2-pre (retrospective): 36 samples, mean 15.9 %, max 28 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+2026-12-24T01:32:10+13:00 r43-A2-post (prospective): 37 samples, mean 13.9 %, max 26 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+2026-12-24T01:32:25+13:00 r43-B-pre (retrospective): 36 samples, mean 13.0 %, max 24 %, limit of the mean 16 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT
+2026-12-24T01:35:42+13:00 r43-C-pre (retrospective): 36 samples, mean 15.5 %, max 30 %, limit of the mean 20 %, over 60 %: 0, gap in window: False -> WITHIN THE LIMIT

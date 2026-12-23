@@ -1,0 +1,186 @@
+2026-12-24T01:07:16.410+13:00 BEGIN label=A1 band=55.0-70.0 window=3 settle=2 maxn=14 tick=5.0s dry=False start_n=8
+2026-12-24T01:07:16.438+13:00 STEP start_n=8 own=8
+2026-12-24T01:07:21.463+13:00 tick=1 cpu=90.5 mean1=90.5 own_before=8 action=settle (1/2) own_after=8
+2026-12-24T01:07:26.479+13:00 tick=2 cpu=89.7 mean2=90.1 own_before=8 action=end pid=70104 own_after=7
+2026-12-24T01:07:31.480+13:00 tick=3 cpu=83.1 mean1=83.1 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:07:36.830+13:00 tick=4 cpu=84.4 mean2=83.8 own_before=7 action=end pid=12800 own_after=6
+2026-12-24T01:07:41.836+13:00 tick=5 cpu=77.8 mean1=77.8 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:07:46.843+13:00 tick=6 cpu=77.4 mean2=77.6 own_before=6 action=end pid=74124 own_after=5
+2026-12-24T01:07:51.862+13:00 tick=7 cpu=62.4 mean1=62.4 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:07:56.863+13:00 tick=8 cpu=61.5 mean2=62.0 own_before=5 action=in band (1) own_after=5
+2026-12-24T01:08:01.865+13:00 tick=9 cpu=66.8 mean3=63.6 own_before=5 action=in band (2) own_after=5
+2026-12-24T01:08:06.869+13:00 tick=10 cpu=62.4 mean3=63.6 own_before=5 action=in band (3) own_after=5
+2026-12-24T01:08:06.870+13:00 READY own=5 mean=63.6
+2026-12-24T01:08:11.871+13:00 tick=11 cpu=67.6 mean3=65.6 own_before=5 action=in band (4) own_after=5
+2026-12-24T01:08:16.872+13:00 tick=12 cpu=79.0 mean3=69.7 own_before=5 action=in band (5) own_after=5
+2026-12-24T01:08:21.875+13:00 tick=13 cpu=89.3 mean3=78.6 own_before=5 action=end pid=63492 own_after=4
+2026-12-24T01:08:26.877+13:00 tick=14 cpu=59.8 mean1=59.8 own_before=4 action=settle (1/2) own_after=4
+2026-12-24T01:08:31.880+13:00 tick=15 cpu=32.8 mean2=46.3 own_before=4 action=add 1 pid=[29280] own_after=5
+2026-12-24T01:08:36.881+13:00 tick=16 cpu=51.8 mean1=51.8 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:08:41.884+13:00 tick=17 cpu=45.1 mean2=48.4 own_before=5 action=add 1 pid=[43232] own_after=6
+2026-12-24T01:08:46.885+13:00 tick=18 cpu=69.8 mean1=69.8 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:08:51.886+13:00 tick=19 cpu=55.8 mean2=62.8 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:08:56.887+13:00 tick=20 cpu=49.1 mean3=58.2 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:09:01.890+13:00 tick=21 cpu=55.8 mean3=53.6 own_before=6 action=add 1 pid=[71140] own_after=7
+2026-12-24T01:09:07.286+13:00 tick=22 cpu=83.5 mean1=83.5 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:09:12.336+13:00 tick=23 cpu=81.5 mean2=82.5 own_before=7 action=end pid=71140 own_after=6
+2026-12-24T01:09:17.338+13:00 tick=24 cpu=64.8 mean1=64.8 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:09:22.521+13:00 tick=25 cpu=62.5 mean2=63.6 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:09:27.523+13:00 tick=26 cpu=54.6 mean3=60.6 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:09:32.524+13:00 tick=27 cpu=53.5 mean3=56.8 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:09:37.528+13:00 tick=28 cpu=69.3 mean3=59.1 own_before=6 action=in band (4) own_after=6
+2026-12-24T01:09:42.530+13:00 tick=29 cpu=73.8 mean3=65.5 own_before=6 action=in band (5) own_after=6
+2026-12-24T01:09:47.651+13:00 tick=30 cpu=41.0 mean3=61.4 own_before=6 action=in band (6) own_after=6
+2026-12-24T01:09:52.659+13:00 tick=31 cpu=64.9 mean3=59.9 own_before=6 action=in band (7) own_after=6
+2026-12-24T01:09:57.660+13:00 tick=32 cpu=70.5 mean3=58.8 own_before=6 action=in band (8) own_after=6
+2026-12-24T01:10:02.662+13:00 tick=33 cpu=71.2 mean3=68.9 own_before=6 action=in band (9) own_after=6
+2026-12-24T01:10:07.666+13:00 tick=34 cpu=52.1 mean3=64.6 own_before=6 action=in band (10) own_after=6
+2026-12-24T01:10:12.670+13:00 tick=35 cpu=44.3 mean3=55.9 own_before=6 action=in band (11) own_after=6
+2026-12-24T01:10:17.673+13:00 tick=36 cpu=53.5 mean3=49.9 own_before=6 action=add 1 pid=[79216] own_after=7
+2026-12-24T01:10:22.677+13:00 tick=37 cpu=47.5 mean1=47.5 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:10:27.860+13:00 tick=38 cpu=80.9 mean2=64.2 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:10:32.861+13:00 tick=39 cpu=76.8 mean3=68.4 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:10:37.866+13:00 tick=40 cpu=70.0 mean3=75.9 own_before=7 action=end pid=79216 own_after=6
+2026-12-24T01:10:43.127+13:00 tick=41 cpu=66.3 mean1=66.3 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:10:48.131+13:00 tick=42 cpu=68.4 mean2=67.4 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:10:53.146+13:00 tick=43 cpu=61.7 mean3=65.5 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:10:58.350+13:00 tick=44 cpu=64.5 mean3=64.9 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:11:03.351+13:00 tick=45 cpu=66.0 mean3=64.1 own_before=6 action=in band (4) own_after=6
+2026-12-24T01:11:08.511+13:00 tick=46 cpu=64.9 mean3=65.2 own_before=6 action=in band (5) own_after=6
+2026-12-24T01:11:13.537+13:00 tick=47 cpu=78.0 mean3=69.7 own_before=6 action=in band (6) own_after=6
+2026-12-24T01:11:18.548+13:00 tick=48 cpu=75.6 mean3=72.8 own_before=6 action=end pid=43232 own_after=5
+2026-12-24T01:11:23.592+13:00 tick=49 cpu=67.6 mean1=67.6 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:11:28.596+13:00 tick=50 cpu=36.4 mean2=52.0 own_before=5 action=add 1 pid=[45316] own_after=6
+2026-12-24T01:11:33.742+13:00 tick=51 cpu=71.5 mean1=71.5 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:11:38.772+13:00 tick=52 cpu=94.4 mean2=82.9 own_before=6 action=end pid=45316 (spike 94.4%) own_after=5
+2026-12-24T01:11:43.773+13:00 tick=53 cpu=53.7 mean1=53.7 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:11:48.777+13:00 tick=54 cpu=48.3 mean2=51.0 own_before=5 action=add 1 pid=[74108] own_after=6
+2026-12-24T01:11:53.780+13:00 tick=55 cpu=56.6 mean1=56.6 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:11:59.224+13:00 tick=56 cpu=75.2 mean2=65.9 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:12:04.225+13:00 tick=57 cpu=60.5 mean3=64.1 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:12:09.226+13:00 tick=58 cpu=65.9 mean3=67.2 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:12:14.230+13:00 tick=59 cpu=67.6 mean3=64.7 own_before=6 action=in band (4) own_after=6
+2026-12-24T01:12:19.232+13:00 tick=60 cpu=61.1 mean3=64.9 own_before=6 action=in band (5) own_after=6
+2026-12-24T01:12:24.237+13:00 tick=61 cpu=57.0 mean3=61.9 own_before=6 action=in band (6) own_after=6
+2026-12-24T01:12:29.283+13:00 tick=62 cpu=84.1 mean3=67.4 own_before=6 action=in band (7) own_after=6
+2026-12-24T01:12:34.284+13:00 tick=63 cpu=58.5 mean3=66.5 own_before=6 action=in band (8) own_after=6
+2026-12-24T01:12:39.445+13:00 tick=64 cpu=63.3 mean3=68.6 own_before=6 action=in band (9) own_after=6
+2026-12-24T01:12:44.447+13:00 tick=65 cpu=74.0 mean3=65.3 own_before=6 action=in band (10) own_after=6
+2026-12-24T01:12:49.451+13:00 tick=66 cpu=73.0 mean3=70.1 own_before=6 action=end pid=74108 own_after=5
+2026-12-24T01:12:54.631+13:00 tick=67 cpu=49.6 mean1=49.6 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:12:59.638+13:00 tick=68 cpu=60.8 mean2=55.2 own_before=5 action=in band (1) own_after=5
+2026-12-24T01:13:04.848+13:00 tick=69 cpu=48.8 mean3=53.1 own_before=5 action=add 1 pid=[81892] own_after=6
+2026-12-24T01:13:09.858+13:00 tick=70 cpu=70.8 mean1=70.8 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:13:14.867+13:00 tick=71 cpu=80.8 mean2=75.8 own_before=6 action=end pid=81892 own_after=5
+2026-12-24T01:13:20.023+13:00 tick=72 cpu=80.0 mean1=80.0 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:13:25.028+13:00 tick=73 cpu=66.1 mean2=73.0 own_before=5 action=end pid=29280 own_after=4
+2026-12-24T01:13:30.029+13:00 tick=74 cpu=41.8 mean1=41.8 own_before=4 action=settle (1/2) own_after=4
+2026-12-24T01:13:35.227+13:00 tick=75 cpu=57.8 mean2=49.8 own_before=4 action=add 1 pid=[42404] own_after=5
+2026-12-24T01:13:40.228+13:00 tick=76 cpu=59.7 mean1=59.7 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:13:45.231+13:00 tick=77 cpu=75.7 mean2=67.7 own_before=5 action=in band (1) own_after=5
+2026-12-24T01:13:50.314+13:00 tick=78 cpu=66.4 mean3=67.3 own_before=5 action=in band (2) own_after=5
+2026-12-24T01:13:55.316+13:00 tick=79 cpu=50.4 mean3=64.2 own_before=5 action=in band (3) own_after=5
+2026-12-24T01:14:00.550+13:00 tick=80 cpu=50.5 mean3=55.8 own_before=5 action=in band (4) own_after=5
+2026-12-24T01:14:05.554+13:00 tick=81 cpu=48.5 mean3=49.8 own_before=5 action=add 1 pid=[22656] own_after=6
+2026-12-24T01:14:10.555+13:00 tick=82 cpu=52.0 mean1=52.0 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:14:15.592+13:00 tick=83 cpu=46.6 mean2=49.3 own_before=6 action=add 1 pid=[56920] own_after=7
+2026-12-24T01:14:20.983+13:00 tick=84 cpu=78.8 mean1=78.8 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:14:25.987+13:00 tick=85 cpu=80.9 mean2=79.8 own_before=7 action=end pid=56920 own_after=6
+2026-12-24T01:14:30.991+13:00 tick=86 cpu=47.7 mean1=47.7 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:14:36.007+13:00 tick=87 cpu=63.6 mean2=55.7 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:14:41.012+13:00 tick=88 cpu=70.3 mean3=60.6 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:14:46.017+13:00 tick=89 cpu=52.6 mean3=62.2 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:14:51.265+13:00 tick=90 cpu=79.2 mean3=67.4 own_before=6 action=in band (4) own_after=6
+2026-12-24T01:14:56.266+13:00 tick=91 cpu=64.7 mean3=65.5 own_before=6 action=in band (5) own_after=6
+2026-12-24T01:15:01.372+13:00 tick=92 cpu=51.8 mean3=65.3 own_before=6 action=in band (6) own_after=6
+2026-12-24T01:15:06.376+13:00 tick=93 cpu=74.8 mean3=63.8 own_before=6 action=in band (7) own_after=6
+2026-12-24T01:15:11.381+13:00 tick=94 cpu=53.4 mean3=60.0 own_before=6 action=in band (8) own_after=6
+2026-12-24T01:15:16.385+13:00 tick=95 cpu=65.3 mean3=64.5 own_before=6 action=in band (9) own_after=6
+2026-12-24T01:15:21.386+13:00 tick=96 cpu=49.8 mean3=56.1 own_before=6 action=in band (10) own_after=6
+2026-12-24T01:15:26.387+13:00 tick=97 cpu=57.3 mean3=57.4 own_before=6 action=in band (11) own_after=6
+2026-12-24T01:15:31.391+13:00 tick=98 cpu=52.4 mean3=53.2 own_before=6 action=add 1 pid=[71360] own_after=7
+2026-12-24T01:15:36.648+13:00 tick=99 cpu=64.8 mean1=64.8 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:15:41.681+13:00 tick=100 cpu=65.8 mean2=65.3 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:15:46.990+13:00 tick=101 cpu=61.1 mean3=63.9 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:15:51.994+13:00 tick=102 cpu=60.8 mean3=62.6 own_before=7 action=in band (3) own_after=7
+2026-12-24T01:15:57.237+13:00 tick=103 cpu=64.3 mean3=62.1 own_before=7 action=in band (4) own_after=7
+2026-12-24T01:16:02.249+13:00 tick=104 cpu=73.0 mean3=66.0 own_before=7 action=in band (5) own_after=7
+2026-12-24T01:16:07.259+13:00 tick=105 cpu=76.3 mean3=71.2 own_before=7 action=end pid=71360 own_after=6
+2026-12-24T01:16:12.349+13:00 tick=106 cpu=58.7 mean1=58.7 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:16:17.350+13:00 tick=107 cpu=56.4 mean2=57.6 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:16:22.351+13:00 tick=108 cpu=63.2 mean3=59.5 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:16:27.356+13:00 tick=109 cpu=70.0 mean3=63.2 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:16:32.366+13:00 tick=110 cpu=90.8 mean3=74.7 own_before=6 action=end pid=22656 own_after=5
+2026-12-24T01:16:37.368+13:00 tick=111 cpu=49.8 mean1=49.8 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:16:42.371+13:00 tick=112 cpu=41.4 mean2=45.6 own_before=5 action=add 1 pid=[67232] own_after=6
+2026-12-24T01:16:47.494+13:00 tick=113 cpu=50.5 mean1=50.5 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:16:52.499+13:00 tick=114 cpu=42.6 mean2=46.5 own_before=6 action=add 1 pid=[17768] own_after=7
+2026-12-24T01:16:57.501+13:00 tick=115 cpu=52.7 mean1=52.7 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:17:02.504+13:00 tick=116 cpu=54.5 mean2=53.6 own_before=7 action=add 1 pid=[48644] own_after=8
+2026-12-24T01:17:07.704+13:00 tick=117 cpu=70.7 mean1=70.7 own_before=8 action=settle (1/2) own_after=8
+2026-12-24T01:17:12.705+13:00 tick=118 cpu=66.8 mean2=68.8 own_before=8 action=in band (1) own_after=8
+2026-12-24T01:17:17.707+13:00 tick=119 cpu=58.9 mean3=65.5 own_before=8 action=in band (2) own_after=8
+2026-12-24T01:17:22.708+13:00 tick=120 cpu=72.0 mean3=65.9 own_before=8 action=in band (3) own_after=8
+2026-12-24T01:17:27.712+13:00 tick=121 cpu=66.0 mean3=65.6 own_before=8 action=in band (4) own_after=8
+2026-12-24T01:17:32.721+13:00 tick=122 cpu=74.2 mean3=70.7 own_before=8 action=end pid=48644 own_after=7
+2026-12-24T01:17:37.937+13:00 tick=123 cpu=83.6 mean1=83.6 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:17:42.949+13:00 tick=124 cpu=84.5 mean2=84.0 own_before=7 action=end pid=17768 own_after=6
+2026-12-24T01:17:47.952+13:00 tick=125 cpu=66.9 mean1=66.9 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:17:52.953+13:00 tick=126 cpu=68.3 mean2=67.6 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:17:57.955+13:00 tick=127 cpu=72.9 mean3=69.4 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:18:02.960+13:00 tick=128 cpu=84.1 mean3=75.1 own_before=6 action=end pid=67232 own_after=5
+2026-12-24T01:18:07.980+13:00 tick=129 cpu=82.1 mean1=82.1 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:18:12.994+13:00 tick=130 cpu=84.5 mean2=83.3 own_before=5 action=end pid=42404 own_after=4
+2026-12-24T01:18:18.219+13:00 tick=131 cpu=69.3 mean1=69.3 own_before=4 action=settle (1/2) own_after=4
+2026-12-24T01:18:23.228+13:00 tick=132 cpu=55.4 mean2=62.4 own_before=4 action=in band (1) own_after=4
+2026-12-24T01:18:28.290+13:00 tick=133 cpu=42.3 mean3=55.7 own_before=4 action=in band (2) own_after=4
+2026-12-24T01:18:33.294+13:00 tick=134 cpu=34.2 mean3=44.0 own_before=4 action=add 1 pid=[64480] own_after=5
+2026-12-24T01:18:38.296+13:00 tick=135 cpu=46.5 mean1=46.5 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:18:43.300+13:00 tick=136 cpu=52.0 mean2=49.2 own_before=5 action=add 1 pid=[74540] own_after=6
+2026-12-24T01:18:48.315+13:00 tick=137 cpu=55.1 mean1=55.1 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:18:53.316+13:00 tick=138 cpu=67.1 mean2=61.1 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:18:58.494+13:00 tick=139 cpu=59.1 mean3=60.4 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:19:03.497+13:00 tick=140 cpu=77.5 mean3=67.9 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:19:08.502+13:00 tick=141 cpu=65.1 mean3=67.2 own_before=6 action=in band (4) own_after=6
+2026-12-24T01:19:13.504+13:00 tick=142 cpu=59.4 mean3=67.4 own_before=6 action=in band (5) own_after=6
+2026-12-24T01:19:18.505+13:00 tick=143 cpu=66.7 mean3=63.7 own_before=6 action=in band (6) own_after=6
+2026-12-24T01:19:23.508+13:00 tick=144 cpu=40.5 mean3=55.5 own_before=6 action=in band (7) own_after=6
+2026-12-24T01:19:28.711+13:00 tick=145 cpu=54.7 mean3=54.0 own_before=6 action=add 1 pid=[77140] own_after=7
+2026-12-24T01:19:33.715+13:00 tick=146 cpu=66.2 mean1=66.2 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:19:38.963+13:00 tick=147 cpu=73.0 mean2=69.6 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:19:44.192+13:00 tick=148 cpu=83.6 mean3=74.2 own_before=7 action=end pid=77140 own_after=6
+2026-12-24T01:19:49.193+13:00 tick=149 cpu=80.1 mean1=80.1 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:19:54.194+13:00 tick=150 cpu=58.2 mean2=69.2 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:19:59.197+13:00 tick=151 cpu=43.4 mean3=60.6 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:20:04.210+13:00 tick=152 cpu=45.6 mean3=49.1 own_before=6 action=add 1 pid=[75952] own_after=7
+2026-12-24T01:20:09.211+13:00 tick=153 cpu=49.1 mean1=49.1 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:20:14.213+13:00 tick=154 cpu=67.1 mean2=58.1 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:20:19.216+13:00 tick=155 cpu=69.8 mean3=62.0 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:20:24.221+13:00 tick=156 cpu=55.1 mean3=64.0 own_before=7 action=in band (3) own_after=7
+2026-12-24T01:20:29.234+13:00 tick=157 cpu=69.8 mean3=64.9 own_before=7 action=in band (4) own_after=7
+2026-12-24T01:20:34.610+13:00 tick=158 cpu=83.6 mean3=69.5 own_before=7 action=in band (5) own_after=7
+2026-12-24T01:20:39.621+13:00 tick=159 cpu=65.4 mean3=72.9 own_before=7 action=end pid=75952 own_after=6
+2026-12-24T01:20:44.624+13:00 tick=160 cpu=73.5 mean1=73.5 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:20:49.637+13:00 tick=161 cpu=57.5 mean2=65.5 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:20:54.638+13:00 tick=162 cpu=53.5 mean3=61.5 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:20:59.641+13:00 tick=163 cpu=60.3 mean3=57.1 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:21:04.646+13:00 tick=164 cpu=49.5 mean3=54.4 own_before=6 action=add 1 pid=[45560] own_after=7
+2026-12-24T01:21:09.647+13:00 tick=165 cpu=65.9 mean1=65.9 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:21:14.650+13:00 tick=166 cpu=60.3 mean2=63.1 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:21:19.881+13:00 tick=167 cpu=67.3 mean3=64.5 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:21:24.890+13:00 tick=168 cpu=70.6 mean3=66.1 own_before=7 action=in band (3) own_after=7
+2026-12-24T01:21:29.891+13:00 tick=169 cpu=53.5 mean3=63.8 own_before=7 action=in band (4) own_after=7
+2026-12-24T01:21:35.139+13:00 tick=170 cpu=77.1 mean3=67.0 own_before=7 action=in band (5) own_after=7
+2026-12-24T01:21:40.148+13:00 tick=171 cpu=69.1 mean3=66.5 own_before=7 action=in band (6) own_after=7
+2026-12-24T01:21:45.149+13:00 tick=172 cpu=55.1 mean3=67.1 own_before=7 action=in band (7) own_after=7
+2026-12-24T01:21:50.169+13:00 tick=173 cpu=72.9 mean3=65.7 own_before=7 action=in band (8) own_after=7
+2026-12-24T01:21:55.174+13:00 tick=174 cpu=84.8 mean3=70.9 own_before=7 action=end pid=45560 own_after=6
+2026-12-24T01:22:00.176+13:00 tick=175 cpu=62.2 mean1=62.2 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:22:05.178+13:00 tick=176 cpu=58.0 mean2=60.1 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:22:05.179+13:00 CLEANUP ended own pid=74540
+2026-12-24T01:22:05.182+13:00 CLEANUP ended own pid=64480
+2026-12-24T01:22:05.184+13:00 CLEANUP ended own pid=76408
+2026-12-24T01:22:05.186+13:00 CLEANUP ended own pid=26012
+2026-12-24T01:22:05.189+13:00 CLEANUP ended own pid=55416
+2026-12-24T01:22:05.192+13:00 CLEANUP ended own pid=78084
+2026-12-24T01:22:05.192+13:00 END ticks=176 started=27 ended=27 own_left=0

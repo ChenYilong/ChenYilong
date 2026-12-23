@@ -1,0 +1,36 @@
+# commit eea4517520efafdce77709638e6d1b4013fbd603 tree 98ad69ad159c7115bdd66007b51251795a2c3f30 attempt a-cls-3 (this line is written by the host script)
+
+OHOS_REPORT_SUM: 1
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=1
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0 and its first tag
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=1
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=lays out a 360-tag list within 8 s including its own 1 s wait, with a list of height above 0 and its first tag
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=3475
+
+
+OHOS_REPORT_STATUS: class=CYLTagListFirstMeasure
+OHOS_REPORT_STATUS: suiteconsuming=3475
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 1, Failure: 0, Error: 0, Pass: 1, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=3475
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.

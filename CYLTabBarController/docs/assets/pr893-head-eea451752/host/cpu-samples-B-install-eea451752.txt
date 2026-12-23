@@ -1,0 +1,7 @@
+2026-12-24T01:32:28.191+13:00 cpu=14.3 top5=python:5.5,MsMpEng:3.0,微信开发者工具:2.0,qemu-system-x86_64:0.7,InstallMonitor:0.4 freeMB=20298 emu=0.7 dt=5.0 me=0.0
+2026-12-24T01:32:33.195+13:00 cpu=26.3 top5=python:7.2,MsMpEng:6.3,微信开发者工具:2.5,Emulator:2.5,MSPCManagerCore:1.2 freeMB=20458 emu=1.0 dt=5.0 me=0.0
+2026-12-24T01:32:38.201+13:00 cpu=21.3 top5=python:6.4,MsMpEng:3.8,微信开发者工具:2.4,Emulator:2.4,Orca:1.1 freeMB=20874 emu=1.0 dt=5.0 me=0.0
+2026-12-24T01:32:43.192+13:00 cpu=30.2 top5=MsMpEng:7.0,python:6.2,Emulator:3.1,微信开发者工具:3.0,claude:2.0 freeMB=20684 emu=1.2 dt=5.0 me=0.0
+2026-12-24T01:32:48.207+13:00 cpu=24.4 top5=python:8.5,MsMpEng:3.4,微信开发者工具:3.0,Emulator:2.6,bun:1.4 freeMB=20518 emu=1.2 dt=5.0 me=0.0
+2026-12-24T01:32:53.195+13:00 cpu=21.4 top5=python:8.1,Emulator:2.9,MsMpEng:2.4,微信开发者工具:2.4,bun:1.7 freeMB=20504 emu=1.1 dt=5.0 me=0.0
+2026-12-24T01:32:58.202+13:00 cpu=22.7 top5=python:7.7,Emulator:3.1,MsMpEng:3.1,微信开发者工具:2.5,bun:1.6 freeMB=20475 emu=1.6 dt=5.0 me=0.0

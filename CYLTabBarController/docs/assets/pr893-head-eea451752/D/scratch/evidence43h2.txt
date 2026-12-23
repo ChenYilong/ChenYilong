@@ -1,0 +1,5 @@
+W4 before: item box (493, 1676, 823, 1830) log 'no drag yet'
+W4 during: log 'move 5, 2', picture at +9.8 s, item box (493, 1676, 823, 1830)
+W4 HOME at +10.1 s
+W4 after HOME and return: log 'move 5, 2; endWithCancel 5, 2, cancelled true', item box (493, 1676, 823, 1830); 3 s later log 'move 5, 2; endWithCancel 5, 2, cancelled true'
+W4 after: value line 'move 5, 2; endWithCancel 5, 2, cancelled true', box (367, 1902, 1311, 1955), picture width 1316: PASS (whole line inside the picture, expected text)

@@ -1,0 +1,47 @@
+2026-12-24T01:26:02.254+13:00 BEGIN label=A2 band=55.0-70.0 window=3 settle=2 maxn=14 tick=5.0s dry=False start_n=8
+2026-12-24T01:26:02.277+13:00 STEP start_n=8 own=8
+2026-12-24T01:26:07.316+13:00 tick=1 cpu=98.6 mean1=98.6 own_before=8 action=end pid=82416 (spike 98.6%) own_after=7
+2026-12-24T01:26:12.363+13:00 tick=2 cpu=97.9 mean1=97.9 own_before=7 action=end pid=81604 (spike 97.9%) own_after=6
+2026-12-24T01:26:17.755+13:00 tick=3 cpu=94.8 mean1=94.8 own_before=6 action=end pid=4264 (spike 94.8%) own_after=5
+2026-12-24T01:26:22.768+13:00 tick=4 cpu=81.8 mean1=81.8 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:26:27.774+13:00 tick=5 cpu=64.7 mean2=73.2 own_before=5 action=end pid=75180 own_after=4
+2026-12-24T01:26:32.774+13:00 tick=6 cpu=60.6 mean1=60.6 own_before=4 action=settle (1/2) own_after=4
+2026-12-24T01:26:37.779+13:00 tick=7 cpu=48.1 mean2=54.4 own_before=4 action=add 1 pid=[75984] own_after=5
+2026-12-24T01:26:42.781+13:00 tick=8 cpu=41.0 mean1=41.0 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:26:47.785+13:00 tick=9 cpu=63.5 mean2=52.2 own_before=5 action=add 1 pid=[53668] own_after=6
+2026-12-24T01:26:52.788+13:00 tick=10 cpu=70.8 mean1=70.8 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:26:57.790+13:00 tick=11 cpu=67.0 mean2=68.9 own_before=6 action=in band (1) own_after=6
+2026-12-24T01:27:02.794+13:00 tick=12 cpu=65.6 mean3=67.8 own_before=6 action=in band (2) own_after=6
+2026-12-24T01:27:07.795+13:00 tick=13 cpu=72.7 mean3=68.4 own_before=6 action=in band (3) own_after=6
+2026-12-24T01:27:07.795+13:00 READY own=6 mean=68.4
+2026-12-24T01:27:13.304+13:00 tick=14 cpu=88.6 mean3=75.6 own_before=6 action=end pid=53668 own_after=5
+2026-12-24T01:27:18.307+13:00 tick=15 cpu=79.7 mean1=79.7 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:27:23.309+13:00 tick=16 cpu=52.7 mean2=66.2 own_before=5 action=in band (1) own_after=5
+2026-12-24T01:27:28.365+13:00 tick=17 cpu=39.5 mean3=57.3 own_before=5 action=in band (2) own_after=5
+2026-12-24T01:27:33.370+13:00 tick=18 cpu=50.3 mean3=47.5 own_before=5 action=add 1 pid=[73556] own_after=6
+2026-12-24T01:27:38.371+13:00 tick=19 cpu=71.6 mean1=71.6 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:27:43.436+13:00 tick=20 cpu=70.2 mean2=70.9 own_before=6 action=end pid=73556 own_after=5
+2026-12-24T01:27:48.437+13:00 tick=21 cpu=41.6 mean1=41.6 own_before=5 action=settle (1/2) own_after=5
+2026-12-24T01:27:53.543+13:00 tick=22 cpu=51.2 mean2=46.4 own_before=5 action=add 1 pid=[74088] own_after=6
+2026-12-24T01:27:58.544+13:00 tick=23 cpu=63.6 mean1=63.6 own_before=6 action=settle (1/2) own_after=6
+2026-12-24T01:28:03.547+13:00 tick=24 cpu=38.7 mean2=51.1 own_before=6 action=add 1 pid=[82864] own_after=7
+2026-12-24T01:28:08.550+13:00 tick=25 cpu=53.3 mean1=53.3 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:28:13.951+13:00 tick=26 cpu=79.9 mean2=66.6 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:28:18.955+13:00 tick=27 cpu=63.6 mean3=65.6 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:28:23.958+13:00 tick=28 cpu=45.6 mean3=63.0 own_before=7 action=in band (3) own_after=7
+2026-12-24T01:28:28.962+13:00 tick=29 cpu=39.1 mean3=49.4 own_before=7 action=add 1 pid=[13320] own_after=8
+2026-12-24T01:28:34.241+13:00 tick=30 cpu=92.7 mean1=92.7 own_before=8 action=end pid=13320 (spike 92.7%) own_after=7
+2026-12-24T01:28:39.245+13:00 tick=31 cpu=75.3 mean1=75.3 own_before=7 action=settle (1/2) own_after=7
+2026-12-24T01:28:44.247+13:00 tick=32 cpu=56.1 mean2=65.7 own_before=7 action=in band (1) own_after=7
+2026-12-24T01:28:49.247+13:00 tick=33 cpu=50.0 mean3=60.5 own_before=7 action=in band (2) own_after=7
+2026-12-24T01:28:54.250+13:00 tick=34 cpu=54.9 mean3=53.7 own_before=7 action=add 1 pid=[81276] own_after=8
+2026-12-24T01:28:59.508+13:00 tick=35 cpu=80.3 mean1=80.3 own_before=8 action=settle (1/2) own_after=8
+2026-12-24T01:29:04.512+13:00 tick=36 cpu=81.7 mean2=81.0 own_before=8 action=end pid=81276 own_after=7
+2026-12-24T01:29:04.513+13:00 CLEANUP ended own pid=82864
+2026-12-24T01:29:04.515+13:00 CLEANUP ended own pid=74088
+2026-12-24T01:29:04.520+13:00 CLEANUP ended own pid=75984
+2026-12-24T01:29:04.522+13:00 CLEANUP ended own pid=76352
+2026-12-24T01:29:04.524+13:00 CLEANUP ended own pid=71812
+2026-12-24T01:29:04.526+13:00 CLEANUP ended own pid=55704
+2026-12-24T01:29:04.530+13:00 CLEANUP ended own pid=80936
+2026-12-24T01:29:04.530+13:00 END ticks=36 started=15 ended=15 own_left=0

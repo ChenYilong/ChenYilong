@@ -1,0 +1,14 @@
+C2 before the tap: {'cyl-p2-ready': 'true', 'cyl-p2-failed': 'true', 'cyl-p2-loaded-failed': 'false', 'cyl-p2-missing-ready': 'false', 'cyl-p2-restarts': '0'}
+C2 after the tap on cyl-p2-restart: {'cyl-p2-ready': 'true', 'cyl-p2-failed': 'true', 'cyl-p2-loaded-failed': 'false', 'cyl-p2-missing-ready': 'false', 'cyl-p2-restarts': '1'}
+C2 expected: ready true, failed true, loaded-failed false, missing-ready false, restarts 0 -> 1
+C3 tapped cyl-p3-measure at (492, 318, 825, 458)
+C3 scroll step 1: {'cyl-p3-vcenter': (203, 2400, 1113, 2715), 'cyl-p3-vleading-title': None}
+C3 scroll step 2: {'cyl-p3-vcenter': (203, 1131, 1113, 1446), 'cyl-p3-vleading-title': (651, 1894, 951, 1947)}
+C3 items: {'vcenter': (203, 1131, 1113, 1446), 'vleading': (203, 1446, 1113, 1761), 'vcenter-icon': (609, 1204, 707, 1302), 'vleading-icon': (217, 1519, 315, 1617), 'title VCenter nodes': [], 'title VLeading nodes': []}
+C3 title labels: {'cyl-p3-vcenter-title': '365 / 181 / 910', 'cyl-p3-vleading-title': '14 / 213 / 910'}
+C3 gaps from the DUMP (px) vcenter icon left/right: 406 406 (equal within 2 vp = centered)
+C3 gaps from the DUMP (px) vleading icon left/right: 14 798 (left small = leading)
+C5 start (items loop): {'cyl-p5-progress': '0.45', 'cyl-p5-playing': 'true', 'cyl-p5-plain-progress': '0.06', 'cyl-p5-plain-playing': 'true'}
+C5 stop: tapped cyl-p5-stop; read at +0.9 s {'cyl-p5-progress': '0.50', 'cyl-p5-playing': 'false'}, at about +3 s {'cyl-p5-progress': '0.50', 'cyl-p5-playing': 'false'}; expected progress 0.50 and playing false, stable
+C5 last: tapped cyl-p5-last; read at +0.9 s {'cyl-p5-progress': '1.00', 'cyl-p5-playing': 'false'}, at about +3 s {'cyl-p5-progress': '1.00', 'cyl-p5-playing': 'false'}; expected progress 1.00 and playing false, stable
+C5 plain-stop: tapped cyl-p5-plain-stop; read at +0.9 s {'cyl-p5-plain-progress': '0.00', 'cyl-p5-plain-playing': 'false'}, at about +3 s {'cyl-p5-plain-progress': '0.00', 'cyl-p5-plain-playing': 'false'}; expected progress 0.00 and playing false, stable

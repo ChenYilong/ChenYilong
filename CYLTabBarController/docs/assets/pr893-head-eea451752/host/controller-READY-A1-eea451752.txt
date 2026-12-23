@@ -1,0 +1,1 @@
+2026-12-24T01:08:06.870+13:00 READY after 10 ticks, own=5, mean=63.6

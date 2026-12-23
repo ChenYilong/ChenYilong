@@ -1,0 +1,18 @@
+# CPU summary per segment (total host CPU, 16 logical processors, 100 = all busy; 5 s samples of cpu-sampler-eea451752.txt cut with segments-eea451752.txt)
+
+A1-install: 01:06:43 to 01:07:15, samples 7, mean 24.8 %, max 34 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 1.2 %, lowest free memory 19014 MB
+A1-load-ramp: 01:07:16 to 01:08:09, samples 11, mean 73.4 %, max 91 %, samples >= 90 %: 1, longest gap between samples 5.0 s, emulator (qemu) mean 3.3 %, lowest free memory 18607 MB
+a-cur-1: 01:08:24 to 01:10:56, samples 30, mean 61.2 %, max 82 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 2.5 %, lowest free memory 18570 MB  [>= run A attempt 3 (54.6 %)]
+a-cur-2: 01:11:12 to 01:13:43, samples 30, mean 64.7 %, max 96 %, samples >= 90 %: 1, longest gap between samples 5.0 s, emulator (qemu) mean 2.5 %, lowest free memory 18893 MB  [>= run A attempt 3 (54.6 %)]
+a-cur-3: 01:13:59 to 01:16:29, samples 30, mean 62.2 %, max 82 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 2.4 %, lowest free memory 19023 MB  [>= run A attempt 3 (54.6 %)]
+a-cur-4: 01:16:44 to 01:19:13, samples 29, mean 64.4 %, max 87 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 2.7 %, lowest free memory 18610 MB  [>= run A attempt 3 (54.6 %)]
+a-cur-5: 01:19:30 to 01:21:58, samples 29, mean 64.9 %, max 88 %, samples >= 90 %: 0, longest gap between samples 5.0 s, emulator (qemu) mean 2.6 %, lowest free memory 18614 MB  [>= run A attempt 3 (54.6 %)]
+A1-all-attempts: 01:08:09 to 01:22:02, samples 166, mean 63.4 %, max 96 %, samples >= 90 %: 1, longest gap between samples 5.0 s, emulator (qemu) mean 2.5 %, lowest free memory 18570 MB
+
+GROUP A1 whole ohosTest, commit order, under load (5 segments: a-cur-1, a-cur-2, a-cur-3, a-cur-4, a-cur-5): samples 148, mean 63.5 %, max 96 %, samples >= 90 %: 1, longest gap between samples 5.0 s, emulator (qemu) mean 2.5 %, lowest free memory 18570 MB
+GROUP A2 -s class CYLTagListFirstMeasure, under load (0 segments: ): no samples
+GROUP B one attempt, quiet computer, no load added (0 segments: ): no samples
+GROUP C frames (0 segments: ): no samples
+
+WHOLE SAMPLER FILE: samples 1257, mean 56.3 %, max 100 %, samples >= 90 %: 227, longest gap between samples 10.2 s, emulator (qemu) mean 2.6 %, lowest free memory 1975 MB, first 23:40:18, last 01:25:08
+GAP lines in the sampler file: 0

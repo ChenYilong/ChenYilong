@@ -1,0 +1,20 @@
+commit eea4517520efafdce77709638e6d1b4013fbd603 tree 98ad69ad159c7115bdd66007b51251795a2c3f30
+attempt a-cur-5 mode=full host start 2026-12-24T01:19:17+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-23 20:19:28
+aa test exit code: 0 (124 = the host timeout of 480 s ended it)  seconds: 148  host end 2026-12-24T01:21:58+13:00
+device clock after: 2026-12-23 20:21:57
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+a-cur-5-eea451752.log 116 cases 116 PASS 0 FAIL; over 15000 ms: []
+slowest 5:
+   11061 ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+   9150 CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering
+   7953 ParityBatch3 | contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom
+   7151 ParityBatch3 | an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset
+   7121 ParityBatch5 | stopAnimation() after a play-once pass ended on its still image shows the animation again (still image hidden)
+OHOS_REPORT_RESULT: stream=Tests run: 116, Failure: 0, Error: 0, Pass: 116, Ignore: 0
+OHOS_REPORT_CODE: 0
+host done 2026-12-24T01:22:02+13:00

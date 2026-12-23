@@ -1,0 +1,2 @@
+tar: Example-Swift/LocalPackages/CYLTabBarController-Swift: Cannot create symlink to '../..': Too many levels of symbolic links
+tar: Exiting with failure status due to previous errors

@@ -52,7 +52,9 @@ These files are gone or were never written. Nothing was rebuilt or run again to 
 - The four other document checks of `gate1` printed nothing and ended with exit code 0, so there is no file for them.
 
 Two fault files of the type `THREAD_BLOCK_6S` (12:38 and 12:39 device time) were also read in `gate2`. They are older than that round
-and the build that caused them is not known, so they are not in this folder. Their names are in `gate2-faultlogs-after-block2.txt`.
+and are not in this folder. Their names are in `gate2-faultlogs-after-block2.txt`. They do not come from 98b2290ca: its package was
+removed at 16:47 NZDT (11:47 device time), and at 12:38 and 12:39 a mixed local package of other work was installed (corrected on 24 Dec;
+the first version of this page said that the build was not known).
 
 ## Notes on the files
 

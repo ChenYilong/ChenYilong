@@ -1,0 +1,1 @@
+Mate 70 Pro emulator, HarmonyOS 6.0.1(21) (guest HarmonyOS 6.0.0.112(SP3)), x86_64, API 21 (device 21), 1316x2832, device OpenHarmony-6.0.1.112, software emulator 6.0.0.112(SP3DEVC00E112R4P11), product emulator / emulator, entry HAP built from a clean git archive of this sha

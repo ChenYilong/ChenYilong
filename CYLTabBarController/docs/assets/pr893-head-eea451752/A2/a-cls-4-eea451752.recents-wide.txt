@@ -1,0 +1,4 @@
+12-23 20:27:25.194 10018 11585 I C01317/AppKit: [a92ab1be2d22257, 796fde, 3882e7d] [MAINTHD814]ScheduleLaunchAbility called, ability TestAbility, type is 1.
+12-23 20:27:47.433 11579 12000 I C01317/AppKit: [a92ab1be4361ffc, 38ecf56, 5ed21b] [MAINTHD814]ScheduleLaunchAbility called, ability TestAbility, type is 1.
+12-23 20:28:08.541 11998 12429 I C01317/AppKit: [a92ab1be5876602, 1032caf, 19a3eb2] [MAINTHD814]ScheduleLaunchAbility called, ability TestAbility, type is 1.
+12-23 20:28:29.632 12427 12860 I C01317/AppKit: [a92ab1be6d90d2e, fd1f9e, 257e854] [MAINTHD814]ScheduleLaunchAbility called, ability TestAbility, type is 1.

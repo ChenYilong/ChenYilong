@@ -1,0 +1,20 @@
+commit eea4517520efafdce77709638e6d1b4013fbd603 tree 98ad69ad159c7115bdd66007b51251795a2c3f30
+attempt a-cur-3 mode=full host start 2026-12-24T01:13:47+13:00
+flood before: 0 then (5 s later) 0
+device clock before: 2026-12-23 20:13:57
+aa test exit code: 0 (124 = the host timeout of 480 s ended it)  seconds: 150  host end 2026-12-24T01:16:29+13:00
+device clock after: 2026-12-23 20:16:28
+flood after: 0
+recents strict lines: 0   wide lines (also normal launches): 0
+hilog lines THREAD_BLOCK/APP_FREEZE: 0
+new faultlog files: 0 ()
+a-cur-3-eea451752.log 116 cases 116 PASS 0 FAIL; over 15000 ms: []
+slowest 5:
+   10687 ParityBatch3 | accessoryWidth and accessoryHeight resize the accessory image itself, and the item only when they exceed its box
+   9213 CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering
+   7625 ParityBatch3 | contentInset adds left + right to the width, and the item is as high as the larger of the plain item and content + padding + top + bottom
+   7220 ParityBatch3 | an inset on one side only: a left or right inset grows the width by it, and the height is the larger of the reference and content + padding + the top or bottom inset
+   7078 ParityBatch2 | startCountdown(5) reads running with 3 to 5 seconds left, counts down, then finishes with none
+OHOS_REPORT_RESULT: stream=Tests run: 116, Failure: 0, Error: 0, Pass: 116, Ignore: 0
+OHOS_REPORT_CODE: 0
+host done 2026-12-24T01:16:32+13:00

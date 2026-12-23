@@ -1,0 +1,17 @@
+== block A1 install, host time 2026-12-24T01:05:12+13:00
+== bm uninstall
+error: failed to uninstall bundle.
+code:9568386
+error: uninstall missing installed bundle.
+== host sha256 before install app
+b53ca2143e310f3a90bffa029caa0e51c78587137e699fdbe480dcba7bc98741 entry-emulator-unsigned.hap 29009635 bytes
+== install app <OUT>/b-r39-eea451752/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+[Fail]Error opening file: no such file or directory, path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+[F][2026-12-24 01:05:13] open path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap, localPath:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap, error:no such file or directory, dir:0, master:1
+== host sha256 before install test
+75ee1e34ef151692a15e5c6041c3b3943a6adc479771b33b1a0ed6977fb6bcd8 entry-ohosTest-unsigned.hap 33363887 bytes
+== install test <OUT>/b-r39-eea451752/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+[Fail]Error opening file: no such file or directory, path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+[F][2026-12-24 01:05:14] open path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap, localPath:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap, error:no such file or directory, dir:0, master:1
+INSTALL CHECK: FAIL: 0 success lines in the file, expected exactly 2; section "install app": 0 success lines, expected 1; section "install app": failure text: [Fail]Error opening file: no such file or directory, path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap; section "install test": 0 success lines, expected 1; section "install test": failure text: [Fail]Error opening file: no such file or directory, path:<LOGS>\r43\<OUT>/b-r39-eea451752/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+STOP: install check failed (see the sections above)

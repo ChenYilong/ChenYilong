@@ -1,0 +1,13 @@
+W3 running: picture finished at +1.6 s after the Start tap, layout dump at +2.5 s reads 'state 1, left 4', item ''
+W3 t=  3.9s readout 'state 1, left 2'
+W3 t=  5.3s readout 'state 1, left 1'
+W3 t=  6.6s readout 'state 2, left 0'
+W3 idle: value line 'state 0, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 running (dump after the picture): value line 'state 1, left 4', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 finished: value line 'state 2, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W3 after Reset: value line 'state 0, left 0', box (980, 1288, 1252, 1341), picture width 1316: PASS (whole line inside the picture, expected text)
+W4 before: item box (493, 1676, 823, 1830) log 'no drag yet'
+W4 during: log 'move 6, 2', picture at +4.6 s, item box (493, 1676, 823, 1830)
+W4 HOME at +5.1 s
+W4 after HOME and return: log 'end 7, 2; endWithCancel 7, 2, cancelled false', item box (493, 1676, 823, 1830); 3 s later log 'end 7, 2; endWithCancel 7, 2, cancelled false'
+W4 after: value line 'end 7, 2; endWithCancel 7, 2, cancelled false', box (378, 1902, 1299, 1955), picture width 1316: FAIL (whole line inside the picture, expected text)

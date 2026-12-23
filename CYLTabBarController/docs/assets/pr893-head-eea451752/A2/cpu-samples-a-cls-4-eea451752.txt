@@ -1,0 +1,1 @@
+2026-12-24T01:28:33.236+13:00 cpu=82.0 top5=python:44.4,微信开发者工具:9.3,MsMpEng:8.0,Emulator:6.8,bun:4.6 freeMB=19860 emu=3.7 dt=5.0 me=0.0
