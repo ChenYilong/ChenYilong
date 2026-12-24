@@ -198,3 +198,14 @@ build.py 修正监听器后没有从空白项目完整重跑过；本次的监�
 - 测试: `screenshots/mascot_red/` (test-result.json、all-gestures.png、blue-vs-red.png)。比对底版为只换了 body 的 v8。
 
 - 完整运行时测试 (2.61.0): 眨眼 10/10，视线 9/9，静默时无手势，说话 150 秒 63 次手势、13 种、V 手势 0 次、相邻重复 0。
+
+## mascot_red v2 (2026-12-23)
+
+- `mascot_red-openrive.v2.riv`: 胸前字样 PORSCHE -> iTeaTime (仍以拉链分开: `iTea` | `Time`)；袖子盾形徽章换成 CYLTabBarController `Example` 的 AppIcon (裁成原盾形)。与 v1 相比非图片对象不变；图片变化在这两处，另有重建带来的少量零散像素 (每张几十个以内)。
+- 改动: `scripts/racing.py`，新增 `assets/mascot_red_cyltabbar_appicon.png`。重建命令同 v1。`layers-red/` 里已提交的中间图层仍是 v1 的。
+
+### mascot_red v2 补充 (2026-12-23)
+
+- `layers-red/`、`layers-gesture/`、`layers-rig/` 下 `mascot_red` 的夹克图层已换成 v2 (临时副本重建的 `.riv` 与 v2 逐字节一致)。
+- runtime 测试: `screenshots/mascot_red-v2/` (`rig_test.js`，old = v1，new = v2)。`screenshots/mascot_red/` 是 v1 的记录。
+- 旧版标注: OpenRive 工程 `duo` (nMyUGqn4zxnz) 以及 `portrait-duo/private/duo.riv`、`duo.oriv` 是旧版 (PORSCHE 字样)，保留不改名不删除；定稿是工程 `duo.v2` (YmjJW8cKlmeD)。`mascot_red` 单独版不建 `.oriv`。

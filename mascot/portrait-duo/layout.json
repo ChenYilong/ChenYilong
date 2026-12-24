@@ -1,0 +1,32 @@
+{
+  "artboard": [
+    2000,
+    3000
+  ],
+  "mascots": {
+    "mascot_red": {
+      "riv": "mascot_red-openrive.v2.riv",
+      "scale": 0.44,
+      "anchor": [814, 1220],
+      "tilt": -30,
+      "crop_height": 1060
+    },
+    "mascot_blue": {
+      "riv": "mascot_blue-openrive.v14.riv",
+      "scale": 0.414,
+      "anchor": [1362, 1254],
+      "tilt": 30,
+      "crop_height": 968
+    }
+  },
+  "shoulders": {
+    "region": [
+      300,
+      1100,
+      1800,
+      1700
+    ],
+    "threshold": 200,
+    "overlap": 20
+  }
+}
