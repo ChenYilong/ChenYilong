@@ -9,20 +9,19 @@ import numpy as np
 
 WHITE = np.array((238, 240, 242), np.float32)  # BGR
 ZIP_DARK, ZIP_METAL = np.array((26, 24, 30), np.float32), np.array((170, 176, 184), np.float32)
-CREST_PHOTO = "../assets/mascot_red_Aime-Leon-Dore-x-Porsche-Leather-Red-Jacket.webp"
+CREST_ICON = "../assets/mascot_red_cyltabbar_appicon.png"  # CYLTabBarController Example AppIcon
 CREST_OUTLINE = [(184, 350), (243, 343), (301, 350), (299, 440), (283, 481), (243, 510), (204, 481), (187, 440)]
 
-# wordmark as polylines in a 1 x 1 box
-ARC = lambda cx, cy, rx, ry, a0, a1: [(cx + rx * np.cos(t), cy + ry * np.sin(t)) for t in np.radians(np.linspace(a0, a1, 12))]
-LETTERS = {
-    "P": [[(0, 1), (0, 0), (0.75, 0)] + ARC(0.75, 0.27, 0.25, 0.27, -90, 90) + [(0, 0.54)]],
-    "O": [[(0.25, 0), (0.75, 0)] + ARC(0.75, 0.5, 0.25, 0.5, -90, 90) + [(0.25, 1)] + ARC(0.25, 0.5, 0.25, 0.5, 90, 270)],
-    "R": [[(0, 1), (0, 0), (0.75, 0)] + ARC(0.75, 0.27, 0.25, 0.27, -90, 90) + [(0, 0.54)], [(0.55, 0.54), (1, 1)]],
-    "S": [[(1, 0), (0.25, 0)] + ARC(0.25, 0.25, 0.25, 0.25, 270, 90) + [(0.75, 0.5)] + ARC(0.75, 0.75, 0.25, 0.25, -90, 90) + [(0, 1)]],
-    "C": [[(1, 0), (0.25, 0)] + ARC(0.25, 0.5, 0.25, 0.5, 270, 90) + [(1, 1)]],
-    "H": [[(0, 0), (0, 1)], [(1, 0), (1, 1)], [(0, 0.5), (1, 0.5)]],
-    "E": [[(1, 0), (0, 0), (0, 1), (1, 1)], [(0, 0.5), (0.8, 0.5)]],
+# wordmark as polylines; x in px from the glyph's left edge, y in 0..1 of the cap height
+ARC = lambda cx, cy, rx, ry, a0, a1: [(cx + rx * np.cos(t), cy + ry * np.sin(t)) for t in np.radians(np.linspace(a0, a1, 16))]
+LETTERS = {  # name: (width, polylines); lowercase sits at x-height 0.3
+    "i": (4, [[(2, 0.36), (2, 1)], [(2, 0.02), (2, 0.07)]]),
+    "T": (32, [[(0, 0), (32, 0)], [(16, 0), (16, 1)]]),
+    "e": (28, [[(1, 0.65), (28, 0.65)] + ARC(14, 0.65, 14, 0.35, 0, -180) + ARC(14, 0.65, 14, 0.35, 180, 50)]),
+    "a": (27, [ARC(13, 0.65, 13, 0.35, 0, 360), [(27, 0.32), (27, 1)]]),
+    "m": (36, [[(0, 0.3), (0, 1)], ARC(9, 0.51, 9, 0.21, 180, 360) + [(18, 1)], ARC(27, 0.51, 9, 0.21, 180, 360) + [(36, 1)]]),
 }
+GAP = 12
 
 
 def stripes(t):
@@ -31,15 +30,18 @@ def stripes(t):
 
 
 def crest(root, height):
-    """the crest cut out of the reference photo, BGR + alpha, "height" pixels tall"""
-    from PIL import Image
-    photo = cv2.cvtColor(np.array(Image.open(os.path.join(root, CREST_PHOTO)).convert("RGB")), cv2.COLOR_RGB2BGR)
-    m = np.zeros(photo.shape[:2], np.uint8)
-    cv2.fillPoly(m, [np.array(CREST_OUTLINE, np.int32)], 255, cv2.LINE_AA)
-    x, y, w, h = cv2.boundingRect(m)
-    im = np.dstack([photo[y:y + h, x:x + w], m[y:y + h, x:x + w]]).astype(np.float32)
-    im[..., :3] = np.clip((im[..., :3] - 8) * 1.18, 0, 255)  # the photo is dim
-    return cv2.resize(im, (int(round(w * height / h)), int(height)), interpolation=cv2.INTER_AREA)
+    """the app icon cut to the crest's shield outline, BGR + alpha, "height" pixels tall"""
+    pts = np.array(CREST_OUTLINE, np.float32)
+    lo, size = pts.min(0), np.ptp(pts, axis=0)
+    big = 8 * int(size[1])
+    icon = cv2.imread(os.path.join(root, CREST_ICON), cv2.IMREAD_COLOR)
+    icon = cv2.resize(icon, (big, big), interpolation=cv2.INTER_AREA)  # covers the shield's height
+    w = int(round(size[0] * 8))
+    x = int(round(big * 0.53 - w / 2))  # keep the ring and the crescent, trim the sides evenly about them
+    m = np.zeros((big, w), np.uint8)
+    cv2.fillPoly(m, [np.round((pts - lo) * 8).astype(np.int32)], 255, cv2.LINE_AA)
+    im = np.dstack([icon[:, x:x + w], m]).astype(np.float32)
+    return cv2.resize(im, (int(round(size[0] * height / size[1])), int(height)), interpolation=cv2.INTER_AREA)
 
 
 def decal(canvas, art, centre, angle=0.0):
@@ -91,10 +93,12 @@ def details(canvas, cover, c, red, fabric, mask, root, S=2):
         put(ZIP_METAL, teeth.astype(np.float32) / 255 * cover)
     # wordmark, split by the open front
     letters = np.zeros((h, w), np.float32)
-    for text, x in (("POR", 432), ("SCHE", 756)):
-        for i, ch in enumerate(text):
-            for line in LETTERS[ch]:
-                letters = stroke(letters, [(x + i * 46 + px * 35, 298 + py * 36) for px, py in line], 9)
+    for text, x in (("iTea", 432), ("Time", 756)):
+        for ch in text:
+            width, strokes = LETTERS[ch]
+            for line in strokes:
+                letters = stroke(letters, [(x + px, 298 + py * 36) for px, py in line], 8)
+            x += width + GAP
     put(WHITE, letters * cover)
     # striped rib hem and cuffs
     wrist = None
