@@ -46,3 +46,10 @@ on API 29.
 
 A phone, a floating keyboard, `RecyclerView`, API 23 to 28 on an emulator, `adjustNothing` below API 30, and the React Native and
 Flutter examples.
+
+## The empty strip above the keyboard (25 Dec 2026, PR 898)
+
+`android-api34-demo-strip-before-after.png`: the keyboard page of the demo app, System style, edge to edge, `adjustResize`, with AppCompat's
+action bar layout. Emulator, Android 14 (API 34), debug build. Upper row `b7791ed7e`, lower row with commit `74ec5717a`; from left to right: at
+rest, keyboard up, keyboard closed again. Between the end of the page and the top of the keyboard there were 168 px, now 0 px. FlatDesign had 0 px
+before and after. Own run, not independent; not run on a phone.
