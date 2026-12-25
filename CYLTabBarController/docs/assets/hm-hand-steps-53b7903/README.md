@@ -32,7 +32,7 @@ Words used: **passed**, **looks right** (judged from pictures), **not possible h
 | e2 (head, cover line left out) | same, without the cover | looks right: flat draws the icon step by step then rests (plays once); glass and default show the finished icon at once (no play) | pictures/e2-head-without-cover-flat.png, -glass.png, -default.png |
 | e (old state) | same on fd786fa59 | default: looks right (icon partly drawn at 1990 ms after start = plays). flat and glass: not possible here (the cover hides the icon first, same as on the head) | pictures/e-old-default.png, e-old-flat.png, e-old-glass.png |
 | f | drag 40 vp or more, HOME with the finger down: cancelled true, item back | passed (endWithCancel 124 vp, cancelled true, item in its place) | pictures/f-drag-then-home.png |
-| g | engine stack: "Restart" draws once; "Restart, stop" halts | passed (Restart: drawn in about 1 s, then still, complete); Restart, stop: looks right, but see the open question | pictures/g-engine-Restart.png, g-engine-Restart-stop.png |
+| g | engine stack: "Restart" draws once; "Restart, stop" halts | passed (Restart: drawn in about 1 s, then still, complete); Restart, stop: looks right, see the question below | pictures/g-engine-Restart.png, g-engine-Restart-stop.png |
 | parity 2 to 5 | page at rest, old vs head | looks right, no visible difference in layout (old needs 4 screens, head 3, only because the animated "hold" icon text changed the page signature) | pictures/pp25-before-after.png |
 | parity 3 | page at rest, en and ar | looks right. Differs: head adds an item "T0" in the iconHidden row, new Edges numbers (28/42/140/70 for 42/56/154/84), and about 7 more screens (alignment, insets, accessories, corner part); old ends after 2 | pictures/pp3-en-before-after.png, pp3-ar-before-after.png |
 | parity 4 | page at rest | looks right. Differs: head adds readout parts (taps, longs, accessory) and the sections P4 Gestures, Get code, P4 Midoff, SwitchOn, SwitchOff | pictures/pp4-before-after.png |
@@ -40,7 +40,7 @@ Words used: **passed**, **looks right** (judged from pictures), **not possible h
 | gallery badges | five scenes with a badge | looks right. Differs: Liquid Glass scene, badge "1" on Photo is red on old, blue on head; the other four: no visible difference | pictures/pgal-before-after.png |
 | tab bar demo start | cold start 1 of 3, default style | looks right: no visible difference (still house, then the cover 1.5 s later; the engine icon is seen for one frame on head only) | pictures/ptab-old-coldstart1.png, ptab-head-coldstart1.png |
 
-**Open question:** "Restart, stop" goes back to the resting first frame (0.1 % from the picture at rest) after about 0.4 s of drawing, instead of standing still in the middle of the pass. Is that meant?
+**Question, answered:** "Restart, stop" goes back to the resting first frame (0.1 % from the picture at rest) after about 0.4 s of drawing, and does not stand still in the middle of the pass. Answered on 25 Dec: this is meant, `stopAnimation()` goes back to `animationRestingProgress` (0 on this page), as on iOS.
 
 Points of the Mac's list (as sent to me): section 8 and its negative run = steps 8, 8n; section 9 = d; sections 10 and 11 = steps 10 and 11; parity batch 2 and the SVGA cold start = the rows above; hand steps a to g = a, b, c, d, e (e2), f, g. No step: the plain countdown `cyl-p2-plain-cd-item` (own test page PlainCountdown, not driven); the spoken order and labels of a and b; a before picture of the parity 3 corner part (not on the old state).
 
