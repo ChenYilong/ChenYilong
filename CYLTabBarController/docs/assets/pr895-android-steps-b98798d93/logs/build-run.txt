@@ -1,0 +1,14 @@
+Example-Android 678 files in the commit, 0 missing on disk []
+Example-Shared 221 files in the commit, 0 missing on disk []
+docs 297 files in the commit, 0 missing on disk []
+scripts 97 files in the commit, 0 missing on disk []
+CrossPlatform/harmonyos-cyltabbar/classifymenu.pin 1 files in the commit, 0 missing on disk []
+CYLTabBarController.podspec 1 files in the commit, 0 missing on disk []
+LICENSE 1 files in the commit, 0 missing on disk []
+Performing Streamed Install
+Success 
+apk sha256 9cc2a23954bf96071ac7d66fe4047058d288f41250ada8df19f0a8b9e7f6e6fd
+
+real	0m59.672s
+user	0m0.000s
+sys	0m0.000s

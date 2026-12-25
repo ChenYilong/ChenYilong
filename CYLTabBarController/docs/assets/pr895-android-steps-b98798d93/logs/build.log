@@ -1,0 +1,202 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :tabpages:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :tabpages:processResources
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :classifymenu:preBuild UP-TO-DATE
+> Task :classifymenu:preDebugBuild UP-TO-DATE
+> Task :cylanimateditem:preBuild UP-TO-DATE
+> Task :cylanimateditem:preDebugBuild UP-TO-DATE
+> Task :cylbadge:preBuild UP-TO-DATE
+> Task :cylbadge:preDebugBuild UP-TO-DATE
+> Task :classifymenu:writeDebugAarMetadata
+> Task :cyltabbar:preBuild UP-TO-DATE
+> Task :cyltabbar:preDebugBuild UP-TO-DATE
+> Task :cylbadge:writeDebugAarMetadata
+> Task :cylanimateditem:writeDebugAarMetadata
+> Task :cylutils:preBuild UP-TO-DATE
+> Task :cylutils:preDebugBuild UP-TO-DATE
+> Task :cyltabbar:writeDebugAarMetadata
+> Task :demokit:preBuild UP-TO-DATE
+> Task :demokit:preDebugBuild UP-TO-DATE
+> Task :cylutils:writeDebugAarMetadata
+> Task :demokit:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :classifymenu:generateDebugResValues
+> Task :classifymenu:generateDebugResources
+> Task :app:checkDebugAarMetadata
+> Task :classifymenu:packageDebugResources
+> Task :cylanimateditem:generateDebugResValues
+> Task :cylanimateditem:generateDebugResources
+> Task :cylanimateditem:packageDebugResources
+> Task :cylbadge:generateDebugResValues
+> Task :cylbadge:generateDebugResources
+> Task :cylbadge:packageDebugResources
+> Task :cyltabbar:generateDebugResValues
+> Task :cyltabbar:generateDebugResources
+> Task :tabpages:compileKotlin
+> Task :cyltabbar:packageDebugResources
+> Task :tabpages:compileJava NO-SOURCE
+> Task :tabpages:classes
+> Task :tabpages:jar
+> Task :cylutils:generateDebugResValues
+> Task :cylutils:generateDebugResources
+> Task :cylutils:packageDebugResources
+> Task :demokit:generateDebugResValues
+> Task :demokit:generateDebugResources
+> Task :demokit:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :classifymenu:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :cylanimateditem:extractDeepLinksDebug
+> Task :cylbadge:extractDeepLinksDebug
+> Task :cyltabbar:extractDeepLinksDebug
+> Task :cylutils:extractDeepLinksDebug
+> Task :demokit:extractDeepLinksDebug
+> Task :classifymenu:processDebugManifest
+> Task :cyltabbar:processDebugManifest
+> Task :cylbadge:processDebugManifest
+> Task :cylanimateditem:processDebugManifest
+> Task :cylutils:processDebugManifest
+> Task :classifymenu:parseDebugLocalResources
+> Task :demokit:processDebugManifest
+> Task :cylanimateditem:compileDebugLibraryResources
+> Task :cylanimateditem:parseDebugLocalResources
+> Task :classifymenu:generateDebugRFile
+> Task :classifymenu:compileDebugLibraryResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :cylbadge:compileDebugLibraryResources
+> Task :app:processDebugManifestForPackage
+> Task :cylbadge:parseDebugLocalResources
+> Task :cylanimateditem:generateDebugRFile
+> Task :cyltabbar:compileDebugLibraryResources
+> Task :cylutils:compileDebugLibraryResources
+> Task :cyltabbar:parseDebugLocalResources
+> Task :cylutils:parseDebugLocalResources
+> Task :demokit:compileDebugLibraryResources
+> Task :cylanimateditem:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :cylbadge:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :cylutils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :cylbadge:generateDebugRFile
+> Task :cylutils:javaPreCompileDebug
+> Task :cylbadge:javaPreCompileDebug
+> Task :cyltabbar:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :cylanimateditem:javaPreCompileDebug
+> Task :cylutils:generateDebugRFile
+> Task :cyltabbar:javaPreCompileDebug
+> Task :demokit:parseDebugLocalResources
+> Task :cyltabbar:generateDebugRFile
+> Task :classifymenu:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :demokit:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :classifymenu:javaPreCompileDebug
+> Task :demokit:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :classifymenu:mergeDebugShaders
+> Task :classifymenu:compileDebugShaders NO-SOURCE
+> Task :classifymenu:generateDebugAssets UP-TO-DATE
+> Task :classifymenu:packageDebugAssets
+> Task :demokit:generateDebugRFile
+> Task :cylanimateditem:mergeDebugShaders
+> Task :cylanimateditem:compileDebugShaders NO-SOURCE
+> Task :cylanimateditem:generateDebugAssets UP-TO-DATE
+> Task :cylanimateditem:packageDebugAssets
+> Task :cylbadge:mergeDebugShaders
+> Task :cylbadge:compileDebugShaders NO-SOURCE
+> Task :cylbadge:generateDebugAssets UP-TO-DATE
+> Task :cylbadge:packageDebugAssets
+> Task :cyltabbar:mergeDebugShaders
+> Task :cyltabbar:compileDebugShaders NO-SOURCE
+> Task :cyltabbar:generateDebugAssets UP-TO-DATE
+> Task :cyltabbar:packageDebugAssets
+> Task :cylutils:mergeDebugShaders
+> Task :cylutils:compileDebugShaders NO-SOURCE
+> Task :cylutils:generateDebugAssets UP-TO-DATE
+> Task :cylutils:packageDebugAssets
+> Task :demokit:mergeDebugShaders
+> Task :demokit:compileDebugShaders NO-SOURCE
+> Task :demokit:generateDebugAssets UP-TO-DATE
+> Task :cylutils:compileDebugKotlin
+> Task :app:mergeDebugResources
+> Task :demokit:packageDebugAssets
+> Task :cylutils:compileDebugJavaWithJavac
+> Task :cylutils:bundleLibCompileToJarDebug
+> Task :app:mergeDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :cylutils:processDebugJavaRes
+> Task :cylutils:bundleLibRuntimeToJarDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :classifymenu:mergeDebugJniLibFolders
+> Task :classifymenu:mergeDebugNativeLibs NO-SOURCE
+> Task :classifymenu:copyDebugJniLibsProjectOnly
+> Task :cylanimateditem:mergeDebugJniLibFolders
+> Task :cylanimateditem:mergeDebugNativeLibs NO-SOURCE
+> Task :cylanimateditem:copyDebugJniLibsProjectOnly
+> Task :cylbadge:mergeDebugJniLibFolders
+> Task :cylbadge:mergeDebugNativeLibs NO-SOURCE
+> Task :cylbadge:copyDebugJniLibsProjectOnly
+> Task :cyltabbar:mergeDebugJniLibFolders
+> Task :cyltabbar:mergeDebugNativeLibs NO-SOURCE
+> Task :cyltabbar:copyDebugJniLibsProjectOnly
+> Task :cylutils:mergeDebugJniLibFolders
+> Task :cylutils:mergeDebugNativeLibs NO-SOURCE
+> Task :cylutils:copyDebugJniLibsProjectOnly
+> Task :demokit:mergeDebugJniLibFolders
+> Task :demokit:mergeDebugNativeLibs NO-SOURCE
+> Task :demokit:copyDebugJniLibsProjectOnly
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compressDebugAssets
+> Task :app:processDebugResources
+> Task :cylbadge:compileDebugKotlin
+> Task :cylbadge:compileDebugJavaWithJavac NO-SOURCE
+> Task :cylbadge:bundleLibCompileToJarDebug
+> Task :cylbadge:processDebugJavaRes
+> Task :cylbadge:bundleLibRuntimeToJarDebug
+> Task :app:mergeExtDexDebug
+> Task :cylanimateditem:compileDebugKotlin
+> Task :cylanimateditem:compileDebugJavaWithJavac
+> Task :cylanimateditem:bundleLibCompileToJarDebug
+> Task :cylanimateditem:bundleLibRuntimeToJarDebug
+> Task :cylanimateditem:processDebugJavaRes
+> Task :classifymenu:compileDebugKotlin
+> Task :classifymenu:compileDebugJavaWithJavac NO-SOURCE
+> Task :classifymenu:bundleLibCompileToJarDebug
+> Task :classifymenu:bundleLibRuntimeToJarDebug
+> Task :classifymenu:processDebugJavaRes
+> Task :cyltabbar:compileDebugKotlin
+> Task :cyltabbar:compileDebugJavaWithJavac
+> Task :cyltabbar:processDebugJavaRes
+> Task :cyltabbar:bundleLibCompileToJarDebug
+> Task :cyltabbar:bundleLibRuntimeToJarDebug
+> Task :demokit:compileDebugKotlin
+> Task :demokit:compileDebugJavaWithJavac NO-SOURCE
+> Task :demokit:processDebugJavaRes
+> Task :demokit:bundleLibCompileToJarDebug
+> Task :demokit:bundleLibRuntimeToJarDebug
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeLibDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 54s
+147 actionable tasks: 147 executed

@@ -1,0 +1,109 @@
+--- A4 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 851, in a4
+    c.close_ok()
+  File "<LOGS>\r64-dev\run.py", line 578, in close_ok
+    self.dev.tap(sh.ok.cx, sh.ok.cy)
+                 ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'cx'
+
+--- A10 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 996, in a10
+    reopen_page(c)
+  File "<LOGS>\r64-dev\run.py", line 949, in reopen_page
+    return c.go_page(tabs)
+           ^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 509, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- A11 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1004, in a11
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 556, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 509, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- A14 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1064, in a14
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 556, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 509, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- A15 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1088, in a15
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 556, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 509, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- A16 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1777, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1117, in a16
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 556, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 509, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- C2 attempt 1
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1782, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1517, in c2
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 561, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 514, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+
+--- C2 attempt 2
+Traceback (most recent call last):
+  File "<LOGS>\r64-dev\run.py", line 1782, in run_step
+    fn(c)
+  File "<LOGS>\r64-dev\run.py", line 1517, in c2
+    c.fresh()
+  File "<LOGS>\r64-dev\run.py", line 561, in fresh
+    d = self.go_page(tabs)
+        ^^^^^^^^^^^^^^^^^^
+  File "<LOGS>\r64-dev\run.py", line 514, in go_page
+    if row is None: raise RuntimeError("row keepsTabBarItemsSymmetric not found")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: row keepsTabBarItemsSymmetric not found
+

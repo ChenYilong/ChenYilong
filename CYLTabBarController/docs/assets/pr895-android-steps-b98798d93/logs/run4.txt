@@ -1,0 +1,11 @@
+{"header": true, "run": "2026-12-24 08:37:50", "commit": "b9e6202e1094757328be3f76064c7045fe3bb81c", "apk_sha256": "9cc2a23954bf96071ac7d66fe4047058d288f41250ada8df19f0a8b9e7f6e6fd", "fingerprint": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys", "api": 37, "screen": "1080x2400", "density": 420, "variant": "debug", "serial": "emulator-5558", "avd": "CYL_Second_API_37"}
+B9   PASS                 58.8s  
+A3   PASS                 15.5s  
+A18  PASS                 24.3s  
+C1   LOOK                 61.1s  colors of the sheet and the card, dark and light (pictures sheet-dark, sheet-light, card-light, card-dark)
+C2   FAIL                129.7s  harness: RuntimeError: row keepsTabBarItemsSymmetric not found
+C3   NOT POSSIBLE HERE    16.2s  force right to left did not mirror the layout on this image (settings put global debug.force_rtl + setprop)
+C4   LOOK                 61.5s  a fade only, no scale: compare card-first-frame and card-later
+C8   PASS                107.4s  
+C9   NOT POSSIBLE HERE    59.9s  the app did not take the per-app locale 'de' (no 'Mehr' in the bar): cmd locale set-app-locales unavailable or ignored
+done in 536 s
