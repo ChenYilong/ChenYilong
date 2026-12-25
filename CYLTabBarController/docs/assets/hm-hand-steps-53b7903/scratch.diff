@@ -1,0 +1,159 @@
+--- a/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/ets/testability/TestAbility.ets
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/ets/testability/TestAbility.ets
+(at)(at) -2,6 +2,7 (at)(at)
+ import { abilityDelegatorRegistry } from '(at)kit.TestKit';
+ import { window } from '(at)kit.ArkUI';
+ import { Hypium } from '(at)ohos/hypium';
++import { cyl_setLocalizationContext, CYLSetLocalizationLanguage } from 'cyl-tab-bar-controller';
+ import testsuite from '../test/List.test';
+ 
+ /**
+(at)(at) -9,14 +10,26 (at)(at)
+  * [CN] 运行 hypium 测试套件，然后显示 UI 测试读取的回退页面（testability/pages/Index）。
+  */
+ export default class TestAbility extends UIAbility {
++  private cylPage: string = '';
++
+   onCreate(want: Want, launchParam: AbilityConstant.LaunchParam) {
++    const page = want.parameters?.['cylPage'];
++    if (typeof page === 'string' && (page as string).length > 0) {
++      this.cylPage = page as string;
++      cyl_setLocalizationContext(this.context);
++      const language = want.parameters?.['CYLDemoLanguage'];
++      if (typeof language === 'string') {
++        CYLSetLocalizationLanguage(language as string);
++      }
++      return;
++    }
+     const delegator = abilityDelegatorRegistry.getAbilityDelegator();
+     const args = abilityDelegatorRegistry.getArguments();
+     Hypium.hypiumTest(delegator, args, testsuite);
+   }
+ 
+   onWindowStageCreate(windowStage: window.WindowStage) {
+-    windowStage.loadContent('testability/pages/Index', () => {
++    windowStage.loadContent(this.cylPage.length > 0 ? this.cylPage : 'testability/pages/Index', () => {
+       // [EN] For tests that read the component tree (CYLAnimatedItemBadgeAnchor.test). [CN] 供读取组件树的测试使用。
+       AppStorage.setOrCreate('cylTestUIContext', windowStage.getMainWindowSync().getUIContext());
+     });
+--- a/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/ets/testability/pages/TagListFixture.ets
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/ets/testability/pages/TagListFixture.ets
+(at)(at) -13,7 +13,7 (at)(at)
+  */
+ function fixtureSections(): DemoSection[] {
+   const sections: DemoSection[] = [];
+-  for (let s = 0; s < 12; s++) {
++  for (let s = 0; s < 11; s++) {
+     const rows: DemoRow[] = [];
+     for (let r = 0; r < 30; r++) {
+       const row: DemoRow = { id: `fx-${s}-${r}`, title: r % 4 === 0 ? `Tag ${s}-${r} with a longer title that wraps` : `Tag ${s}-${r}`, subtitle: `subtitle ${s}-${r}`, action: () => {} };
+--- a/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/resources/base/profile/test_pages.json
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/resources/base/profile/test_pages.json
+(at)(at) -1 +1 (at)(at)
+-{ "src": ["testability/pages/Index", "testability/pages/ParityBatch2", "testability/pages/ParityBatch3", "testability/pages/ParityBatch3Rtl", "testability/pages/ParityBatch4", "testability/pages/ParityBatch5", "testability/pages/TagListFixture", "testability/pages/StackTaps", "testability/pages/CountdownPoll", "testability/pages/PlainCountdown"] }
++{ "src": ["testability/pages/Index", "testability/pages/ParityBatch2", "testability/pages/ParityBatch3", "testability/pages/ParityBatch3Rtl", "testability/pages/ParityBatch4", "testability/pages/ParityBatch5", "testability/pages/TagListFixture", "testability/pages/StackTaps", "testability/pages/CountdownPoll", "testability/pages/R92TagList", "testability/pages/PlainCountdown"] }
+--- a/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/pages/Index.ets
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/main/ets/pages/Index.ets
+(at)(at) -307,7 +307,7 (at)(at)
+       this.badges[3].centerOffset = { horizontal: -1, vertical: 3 };
+       this.badges[3].showBadgeValue('NEW', CYLBadgeAnimationType.Breathe);
+       // [EN] The cover replaces the Home button, so its badge is cleared (MainTabBarController.m). [CN] 封面替换首页按钮，因此清除其角标。
+-      this.covers = [$r('app.media.home_select_cover_light')];
++      // r92 scratch: the cover of the first tab is left out, so the first tab can be watched.
+       this.badges[0].clearBadge();
+     }, 1500);
+   }
+--- /dev/null
++++ b/CrossPlatform/harmonyos-cyltabbar/entry/src/ohosTest/ets/testability/pages/R92TagList.ets
+(at)(at) -0,0 +1,91 (at)(at)
++import { CYLTagListView, CYLTagListState, CYLMenuDataSource, CYLIndexPath } from 'cyl-collection-view-classify-menu';
++
++/**
++ * [EN] Scratch page of the hand steps (not part of the product): one tag list of the pinned cylclassifymenu in editing mode with three tags that can be
++ *      renamed and deleted through the data source (menuRenameItem, menuRemoveItem). Three labels count what happened: `cyl-r92-asked` (the rename
++ *      indicator asked for a rename: the list's renameRequestHandler ran), `cyl-r92-renamed` (the data source renamed) and `cyl-r92-deleted`.
++ * [CN] 手工步骤用的临时页面（不属于产品）：固定版本 cylclassifymenu 的一个编辑模式 TagList，三个可通过数据源重命名和删除的 Tag。
++ */
++class R92Source implements CYLMenuDataSource {
++  titles: string[] = ['Row 1', 'Row 2', 'New item'];
++  onRenamed: () => void = (): void => {};
++  onDeleted: () => void = (): void => {};
++
++  numberOfSectionsInMenu(): number {
++    return 1;
++  }
++
++  menuNumberOfItemsInSection(section: number): number {
++    return this.titles.length;
++  }
++
++  menuTitleForSection(section: number): string {
++    return 'Tags';
++  }
++
++  menuTitleForItem(indexPath: CYLIndexPath): string {
++    return this.titles[indexPath.item];
++  }
++
++  menuSectionAllowsEditing = (section: number): boolean => true;
++  menuItemIsDeletable = (indexPath: CYLIndexPath): boolean => true;
++  menuRenameItem = (indexPath: CYLIndexPath, title: string): void => {
++    this.titles[indexPath.item] = title;
++    this.onRenamed();
++  }
++  menuRemoveItem = (indexPath: CYLIndexPath): void => {
++    this.titles.splice(indexPath.item, 1);
++    this.onDeleted();
++  }
++}
++
++(at)Entry
++(at)Component
++struct R92TagListPage {
++  (at)State listHeight: number = 0;
++  (at)State asked: number = 0;
++  (at)State renamed: number = 0;
++  (at)State deleted: number = 0;
++  private source: R92Source = new R92Source();
++  private list: CYLTagListState = new CYLTagListState();
++
++  aboutToAppear(): void {
++    this.source.onRenamed = (): void => {
++      this.renamed += 1;
++    };
++    this.source.onDeleted = (): void => {
++      this.deleted += 1;
++    };
++    this.list.menuDataSource = this.source;
++    this.list.menuDelegate = {
++      menuDidChangeContentHeight: (menu: Object, height: number) => {
++        this.listHeight = height;
++      }
++    };
++    this.list.renameRequestHandler = (indexPath: CYLIndexPath, title: string): void => {
++      this.asked += 1;
++      setTimeout(() => this.list.finishRenaming(`${title} (renamed)`), 100);
++    };
++    this.list.setEditing(true);
++  }
++
++  build() {
++    Column({ space: 8 }) {
++      Text(`asked ${this.asked}`).id('cyl-r92-asked')
++      Text(`renamed ${this.renamed}`).id('cyl-r92-renamed')
++      Text(`deleted ${this.deleted}`).id('cyl-r92-deleted')
++      List() {
++        ListItem() {
++          CYLTagListView({ tagList: this.list })
++            .height(this.listHeight)
++            .id('cyl-r92-taglist')
++        }
++      }
++      .width('100%')
++      .height('100%')
++    }
++    .width('100%')
++    .height('100%')
++    .padding({ top: 48 })
++  }
++}

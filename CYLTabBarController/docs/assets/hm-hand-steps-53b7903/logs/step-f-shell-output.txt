@@ -1,0 +1,15 @@
+( uitest uiInput swipe 658 1753 1276 1753 200; echo "SWIPE-END $(date +%s%N)" ) > /data/local/tmp/r92-swipe.txt 2>&1 & sleep 2; snapshot_display -f /data/local/tmp/r92-held.jpeg; echo "HELD $(date +%s%N)"; sleep 1.5; uitest uiInput keyEvent Home; echo "HOME $(date +%s%N)"; sleep 2; echo DONE; cat /data/local/tmp/r92-swipe.txt 2>/dev/null
+---
+fileType: 
+process: display 0, file type: jpeg, width: 1316, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/r92-held.jpeg as jpeg, width: 1316, height: 2832
+HELD 1798161462542324397
+No Error
+HOME 1798161464345134943
+DONE
+No Error
+SWIPE-END 1798161465819215475
