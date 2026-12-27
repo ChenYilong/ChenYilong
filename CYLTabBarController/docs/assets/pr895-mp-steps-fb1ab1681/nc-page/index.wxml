@@ -1,0 +1,29 @@
+<!-- Native components at fixed places under the sheet. -->
+<page-meta page-style="{{rtl ? 'direction: rtl;' : ''}}"></page-meta>
+<view class="cyl-ms-page" dir="{{rtl ? 'rtl' : 'ltr'}}" style="direction: {{rtl ? 'rtl' : 'ltr'}};">
+  <text class="cyl-ms-title" aria-role="heading">{{texts['More sheet']}}</text>
+  <text class="cyl-ms-label">{{texts['Tabs']}}</text>
+  <view class="cyl-ms-pills">
+    <view wx:for="{{counts}}" wx:key="*this" class="cyl-ms-pill {{tabs === item ? 'cyl-ms-pill-selected' : ''}}" bindtap="cylSetTabs" data-value="{{item}}" aria-role="button" aria-selected="{{tabs === item}}" aria-label="{{item}}"><text aria-hidden="true">{{item}}</text></view>
+  </view>
+  <view class="cyl-ms-row">
+    <text aria-hidden="true">{{texts['Reordering']}}</text>
+    <switch checked="{{reordering}}" bindchange="cylToggleReordering" aria-label="{{texts['Reordering']}}" />
+  </view>
+  <view class="cyl-ms-row">
+    <text aria-hidden="true">{{texts['Save the order']}}</text>
+    <switch checked="{{saving}}" bindchange="cylToggleSaving" aria-label="{{texts['Save the order']}}" />
+  </view>
+  <view class="cyl-ms-row cyl-ms-button" bindtap="cylReset" aria-role="button" aria-label="{{texts['Reset order']}}"><text aria-hidden="true">{{texts['Reset order']}}</text></view>
+  <text wx:if="{{order}}" class="cyl-ms-label">{{texts['Order']}}: {{order}}</text>
+  <text wx:if="{{chosen}}" class="cyl-ms-label">{{texts['Chosen']}}: {{chosen}}</text>
+  <input id="nc-input" data-n="input" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:20px;top:330px;width:170px;height:40px;background:#ffd;border:1px solid #c90" value="input" />
+  <textarea id="nc-textarea" data-n="textarea" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:200px;top:330px;width:170px;height:60px;background:#dff" value="textarea"></textarea>
+  <canvas id="nc-canvas2d" data-n="canvas2d" bindtap="ncLog" bindfocus="ncLog" type="2d" style="position:absolute;z-index:{{ncz}};left:20px;top:400px;width:170px;height:90px"></canvas>
+  <canvas id="nc-canvas-legacy" data-n="canvaslegacy" bindtap="ncLog" bindfocus="ncLog" canvas-id="legacy" style="position:absolute;left:200px;top:400px;width:170px;height:90px;background:#fdd"></canvas>
+  <map id="nc-map" data-n="map" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:20px;top:510px;width:170px;height:100px" latitude="-36.85" longitude="174.76" scale="12"></map>
+  <video id="nc-video" data-n="video" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:200px;top:510px;width:170px;height:100px" src="https://example.invalid/none.mp4" controls="{{true}}" show-center-play-btn="{{true}}"></video>
+  <live-player id="nc-live" data-n="live" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:20px;top:620px;width:170px;height:70px" src="https://example.invalid/none.flv" mode="live"></live-player>
+  <camera id="nc-camera" data-n="camera" bindtap="ncLog" bindfocus="ncLog" style="position:absolute;left:200px;top:620px;width:170px;height:70px" device-position="back"></camera>
+  <cyl-tab-bar id="cyl-more-sheet-tab-bar" logged-in="{{true}}" configuration="{{configuration}}" strings="{{strings}}" symbols-by-theme="{{symbolsByTheme}}" selected-identifier="{{selected}}" more-sheet-reordering-enabled="{{reordering}}" tab-order-storage-key="{{storageKey}}" bind:select="cylOnSelect" bind:reselect="cylOnSelect" bind:plustap="cylOnPlusTap" bind:longpressitem="cylOnLongPressItem" bind:reorder="cylOnReorder" />
+</view>

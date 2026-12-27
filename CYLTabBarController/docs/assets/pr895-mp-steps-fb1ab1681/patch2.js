@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const R = process.argv[2] + '/miniprogram/';
+const f = R + 'pages/more-sheet/index.js';
+let js = fs.readFileSync(f, 'utf8');
+js = js.replace("this.setData({ tabs: o.tabs, configuration: cfg,", "if (o.disabledRow) cfg.CYLTabBarControllerTabBarItemsAttributes[1].CYLTabBarItemLongPressItems = cfg.CYLTabBarControllerTabBarItemsAttributes[1].CYLTabBarItemLongPressItems.map((row, i) => (i ? { ...row, enabled: false } : row));\n    this.setData({ tabs: o.tabs, rtl: Boolean(o.rtl), configuration: cfg,");
+js = js.replace('cylOnPlusTap() {', "cylOnPlusTap() {\n    this.probe('plustap');");
+fs.writeFileSync(f, js);
+const x = R + 'pages/nc/index.wxml';
+fs.writeFileSync(x, fs.readFileSync(x, 'utf8').replace('position:absolute;z-index:-1;left:20px', 'position:absolute;z-index:{{ncz}};left:20px'));
+const n = R + 'pages/nc/index.js';
+fs.writeFileSync(n, fs.readFileSync(n, 'utf8').replace("hostLongPress: false,", "hostLongPress: false,\n    ncz: 'auto',"));

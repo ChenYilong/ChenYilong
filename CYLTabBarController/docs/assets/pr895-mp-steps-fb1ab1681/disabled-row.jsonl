@@ -1,0 +1,6 @@
+{"style":"system","try":1,"styleTypeSeen":"system","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:36:16.736Z","device":"iPhone 12/13 (Pro), 390 x 844"}
+{"style":"system","try":2,"styleTypeSeen":"system","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:36:39.388Z","device":"iPhone 12/13 (Pro), 390 x 844"}
+{"style":"system","try":3,"styleTypeSeen":"system","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:37:00.764Z","device":"iPhone 12/13 (Pro), 390 x 844"}
+{"style":"default","try":1,"styleTypeSeen":"default","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:37:22.229Z","device":"iPhone 12/13 (Pro), 390 x 844"}
+{"style":"default","try":2,"styleTypeSeen":"default","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:37:44.259Z","device":"iPhone 12/13 (Pro), 390 x 844"}
+{"style":"default","try":3,"styleTypeSeen":"default","disabledRows":1,"stillOpen":true,"events":["touchstart","touchend","tap"],"pass":true,"time":"2026-12-27T18:38:05.628Z","device":"iPhone 12/13 (Pro), 390 x 844"}
