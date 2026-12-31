@@ -150,9 +150,9 @@ it IPC waiting (section 2).
 
 ## Update 1 January 2027: PR 960 head moved; PR 960 numbers above need a re-run
 
-- The PR 960 numbers above were taken on head 47a0a1694. At that head the demo pages stopped at 5 tag sections: Android tab 2 and HarmonyOS tabs 2-4 (reported on the PR thread). Those pages built fewer sections than master, so the lower PR 960 times partly reflect less work. Do not read them as the gain of the text-measuring change.
+- The PR 960 numbers above were taken on head 47a0a1694. At that head the demo pages stopped at 5 tag sections: Android tab 2, and HarmonyOS tabs 1 and 2 (per the PR thread; tabs 3 and 4 were not tested there). Those pages built fewer sections than master, so the lower PR 960 times partly reflect less work. Do not read them as the gain of the text-measuring change.
 - The PR head is now a77d4a99e, five commits after 47a0a1694. The fixes for the stop-at-5 pages are in it: Android checks the page fill again when the list is laid out, and HarmonyOS keeps one state per page and applies the longer list. These commits have not been timed here.
-- Text-measuring fixes in the tag list library, CollectionViewClassifyMenu pull request 119: Android commit c3fe8017 (library unit tests: 397 run, 0 failures, local run); HarmonyOS commit 281f386f (library and demo build on macOS). Not timed.
+- Text-measuring fixes in the tag list library, CollectionViewClassifyMenu pull request 119, as reported on the PR thread and not re-run here: Android commit c3fe8017 (library unit tests: 397 run, 0 failures, local run on that side); HarmonyOS commit 281f386f (library and demo build on macOS; unit tests not checked). Not timed.
 - Numbers posted on the PR thread that this report did not produce: PR 960 HarmonyOS with five cold-start runs (1665 ms), and return to tab 1 (median of five: Android 18 ms on master and 20 ms on PR 960; HarmonyOS 77 ms and 91 ms). The traces are not published; they are not verified here.
-- Not run: Flutter, React Native, WeChat Mini Program, and a device run of head a77d4a99e on Android or HarmonyOS. Device runs wait for free space on C: above the 13 GiB start line.
-- Correction: the 804 ms master HarmonyOS trace is run 1, tab 3 (this report first said run 3).
+- Not run: Flutter, React Native, WeChat Mini Program, and a device run of head a77d4a99e on Android or HarmonyOS. Device runs wait for free space on C: above the 15 GiB floor (C: was 11.18 GiB at the last read).
+- Correction: the 804 ms master HarmonyOS trace is run 1, tab 3 (an earlier version of this report said run 3).
