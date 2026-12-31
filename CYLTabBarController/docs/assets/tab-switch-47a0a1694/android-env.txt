@@ -1,0 +1,8 @@
+label 47a0a1694-release
+commit 47a0a1694
+160dec89f4f61dda30f30ff97c68821301ebf2c7d3597ec060553a49ce77dbae *47a0a1694-release.apk
+2026-12-31T20:19:23+13:00
+free_ram_kib 32262928
+Filesystem        1B-blocks         Used   Available Use% Mounted on
+C:             999111520256 985418579968 13692940288  99% /c
+E:             128018542592  99654250496 28364292096  78% /e

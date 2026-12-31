@@ -1,0 +1,9 @@
+label hm-47a0a1694
+commit 47a0a1694
+3830175ee53b65c5f790316e5d5d8fcd2064f665f0e0410311a83133cbff8b04 *47a0a1694-hm-m179.hap
+2026-12-31T20:46:00+13:00
+free_ram_kib 38120900
+Filesystem        1B-blocks         Used   Available Use% Mounted on
+C:             999111520256 985924640768 13186879488  99% /c
+E:             128018542592 102238883840 25779658752  80% /e
+OpenHarmony-6.0.1.112 

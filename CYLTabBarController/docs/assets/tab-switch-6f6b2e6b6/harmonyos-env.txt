@@ -1,0 +1,9 @@
+label hm-6f6b2e6b6
+commit 6f6b2e6b6
+7545f6ca93e412a6f414ad3ea7349a3df31ea3459252428b28b99e9306caf12a *6f6b2e6b6-hm-m179.hap
+2026-12-31T20:38:08+13:00
+free_ram_kib 37299548
+Filesystem        1B-blocks         Used   Available Use% Mounted on
+C:             999111520256 985789173760 13322346496  99% /c
+E:             128018542592 100913541120 27105001472  79% /e
+OpenHarmony-6.0.1.112 
