@@ -1,0 +1,15 @@
+# <task> build log
+# tested commit: 8ac49ec093e2cef976b0fda953398fa2af8c692c
+# source tree: b887b0e12b199c3aecffdcefb720b592e98ea3e8
+# build dir: <build-dir> (existing, sources replaced by the build script)
+# started: 2026-12-31T17:13:48+13:00
+# C: free GiB at start: 15.54
+> hvigor BUILD SUCCESSFUL in 36 s 832 ms 
+> hvigor BUILD SUCCESSFUL in 12 s 316 ms 
+> hvigor BUILD SUCCESSFUL in 8 s 708 ms 
+<build-dir>/entry/build/default/outputs/default/entry-default-unsigned.hap
+<build-dir>/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+<build-dir>/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+> hvigor BUILD SUCCESSFUL in 15 s 651 ms 
+<build-dir>/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+build rc=0 2026-12-31T17:15:56+13:00

@@ -1,0 +1,4 @@
+Localization check of the HarmonyOS port (keys with English text, generated locale files up to date)
+head: 8ac49ec093e2cef976b0fda953398fa2af8c692c
+exit code: 0
+output: none (the check prints nothing on success)

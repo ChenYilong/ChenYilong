@@ -1,0 +1,42 @@
+== freshness and provenance 2026-12-31T17:16:04+13:00; C: free 15.54 GiB
+entry-emulator-unsigned.hap mtime 1798690514, build started 1798690428: fresh
+entry-ohosTest-unsigned.hap mtime 1798690556, build started 1798690428: fresh
+88fdc4574ff29f0d98b7aaaf98e555b992e350385ee7b504d7d6587a49c34e7d *<build-dir>/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+fc3fb60a721d4c360ec6a65800d6d08e6c2cb572db962503e289d9cbde884200 *<build-dir>/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap
+entry-emulator-unsigned.hap entries 297 pag entries ['resources/rawfile/pag/demo.pag']
+entry-ohosTest-unsigned.hap entries 298 pag entries ['resources/rawfile/pag/demo.pag']
+== uninstall, device, install
+force stop process successfully.
+uninstall bundle successfully.
+const.ohos.apiversion = 21 
+const.product.cpu.abilist = x86_64 
+const.product.model = emulator 
+const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11) 
+[Info]App install path:<build-dir>\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+[Info]App install path:<build-dir>\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap msg:install bundle successfully. 
+AppMod finish
+== lock state 2026-12-31T17:16:12+13:00
+last lock event before the run: 12-31 11:59:09.730 21991 21991 I A00001/MusicSDK_C_AccountServiceImpl: receive COMMON_EVENT_SCREEN_UNLOCKED
+== app start 2026-12-31T17:16:16+13:00
+start ability successfully.
+== full run, once 2026-12-31T17:16:36+13:00 (expected 204)
+full: aa test exit 0; Tests run: 204, Failure: 0, Error: 0
+summary: OHOS_REPORT_RESULT: stream=Tests run: 204, Failure: 0, Error: 0, Pass: 204, Ignore: 0
+terminal entries: 204 unique titles: 204
+non-zero codes (failure -2, error -1):
+cases over 12000 ms:
+slowest 5:
+   11220 ms code 0 ParityBatch5 | stopAnimation() posts didStop once while playing and not again
+   11081 ms code 0 ParityBatch4 | a drag that starts on the accessory reports no accessory tap
+   10600 ms code 0 CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering
+   10514 ms code 0 ParityBatch5 | a new probe is shown for the last-frame flag case
+   10186 ms code 0 ParityBatch4 | dragMovesView switched on during a drag: the item follows from then on
+sum consuming ms: 495957
+full: expected 204; reported [Tests run: 204, Failure: 0, Error: 0]
+case budget exceeded lines: 0
+error and failure status codes: 0
+GetMediaById error lines in hilog: 0
+force stop process successfully.
+RUN SCRIPT DONE 2026-12-31T17:24:59+13:00; lock still held by <lock-tag> (release after reruns)
+device script rc=0

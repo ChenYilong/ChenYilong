@@ -1,0 +1,2 @@
+[Info]App install path:<build-dir>\entry\build\default\outputs\ohosTest\entry-ohosTest-unsigned.hap msg:install bundle successfully. 
+AppMod finish

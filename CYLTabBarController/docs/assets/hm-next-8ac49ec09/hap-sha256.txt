@@ -1,0 +1,2 @@
+88fdc4574ff29f0d98b7aaaf98e555b992e350385ee7b504d7d6587a49c34e7d *<build-dir>/entry/build/default/outputs/emulator/entry-emulator-unsigned.hap
+fc3fb60a721d4c360ec6a65800d6d08e6c2cb572db962503e289d9cbde884200 *<build-dir>/entry/build/default/outputs/ohosTest/entry-ohosTest-unsigned.hap

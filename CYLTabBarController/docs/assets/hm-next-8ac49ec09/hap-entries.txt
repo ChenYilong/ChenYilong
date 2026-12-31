@@ -1,0 +1,2 @@
+entry-emulator-unsigned.hap entries 297 pag entries ['resources/rawfile/pag/demo.pag']
+entry-ohosTest-unsigned.hap entries 298 pag entries ['resources/rawfile/pag/demo.pag']

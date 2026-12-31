@@ -1,0 +1,2 @@
+[Info]App install path:<build-dir>\entry\build\default\outputs\emulator\entry-emulator-unsigned.hap msg:install bundle successfully. 
+AppMod finish

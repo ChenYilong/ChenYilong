@@ -1,0 +1,11 @@
+summary: OHOS_REPORT_RESULT: stream=Tests run: 204, Failure: 0, Error: 0, Pass: 204, Ignore: 0
+terminal entries: 204 unique titles: 204
+non-zero codes (failure -2, error -1):
+cases over 12000 ms:
+slowest 5:
+   11220 ms code 0 ParityBatch5 | stopAnimation() posts didStop once while playing and not again
+   11081 ms code 0 ParityBatch4 | a drag that starts on the accessory reports no accessory tap
+   10600 ms code 0 CYLTabSlotWidths | taps and a drag land on the widened slots, and the app keeps answering
+   10514 ms code 0 ParityBatch5 | a new probe is shown for the last-frame flag case
+   10186 ms code 0 ParityBatch4 | dragMovesView switched on during a drag: the item follows from then on
+sum consuming ms: 495957

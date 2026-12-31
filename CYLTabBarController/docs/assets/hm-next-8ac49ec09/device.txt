@@ -1,0 +1,4 @@
+const.ohos.apiversion = 21 
+const.product.cpu.abilist = x86_64 
+const.product.model = emulator 
+const.product.software.version = emulator 6.0.0.112(SP3DEVC00E112R4P11) 
