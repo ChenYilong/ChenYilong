@@ -38,5 +38,5 @@ case budget exceeded lines: 0
 error and failure status codes: 0
 GetMediaById error lines in hilog: 0
 force stop process successfully.
-RUN SCRIPT DONE 2026-12-31T17:24:59+13:00; lock still held by <lock-tag> (release after reruns)
+RUN SCRIPT DONE 2026-12-31T17:24:59+13:00
 device script rc=0

@@ -1,0 +1,9 @@
+persist.global.language = 
+const.global.language = Get parameter "const.global.language" fail! errNum is:1002!
+persist.global.locale = 
+const.global.locale = Get parameter "const.global.locale" fail! errNum is:1002!
+start ability successfully.
+DumpLayout saved to:/data/local/tmp/lang.json
+ScreenCap saved to /data/local/tmp/lang.png
+texts 75 with Chinese 54 with Arabic 0
+['扁平样式', '扁平样式', '液态玻璃', '首页', '换肤', 'CYLBadge 角标  ›', '通用', 'TabBar 外观', '滚动隐藏：模拟意外情况（issue #13）', '原地更新 Tab', '🌐 语言：🇨🇳 简体中文', '🌐 语言：🇨🇳 简体中文', '🌐 语言：🇨🇳 简体中文', '模拟内存警告', '模拟内存警告', '模拟内存警告', '标题偏移', '标题偏移', '标题偏移', 'standardAppearance 主题', 'standardAppearance 主题', 'standardAppearance 主题', '显示 / 隐藏 CYLFlatDesignTabBar', '显示 / 隐藏 CYLFlatDesignTabBar', '显示 / 隐藏 CYLFlatDesignTabBar', '换肤', '换肤', '换肤', '滚动时缩小 / 隐藏 TabBar', '滚动时缩小 / 隐藏 TabBar', '滚动时缩小 / 隐藏 TabBar', '显示全部标签', '1. AlertDialog', '1. AlertDialog', '1. AlertDialog', '2. Action menu', '2. Action menu', '2. Action menu', '3. A full screen page, then back', '3. A full screen page, then back']

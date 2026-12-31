@@ -13,7 +13,9 @@ Device: x86_64 emulator, API 21, software 6.0.0.112. The run was on 31 December 
 - Failures: none, so no case was repeated.
 - Slowest case: 11220 ms, ParityBatch5, "stopAnimation() posts didStop once while playing and not again". No case reached the 13 s budget, and the run wrote no "case budget exceeded" line.
 - Media lookup errors in the device log buffer read after the run: 0.
-- Language check: the localization check of the HarmonyOS port (every key has English text, generated locale files are up to date) exits 0 on this head; see `language-check.txt`.
+- Language check, two parts, both on this head:
+  - Localization check of the HarmonyOS port (every key has English text, generated locale files are up to date): exit 0, see `language-check.txt`.
+  - Device check: the app was started with no language option and no language parameter was set on the device. The first page showed 75 texts, 54 with Chinese characters and none with Arabic; the option reads "简体中文". See `language-check-device.txt`, the picture `language-after-run.png` and the layout dump `language-layout.json`.
 
 ## Not covered
 
@@ -24,9 +26,10 @@ Device: x86_64 emulator, API 21, software 6.0.0.112. The run was on 31 December 
 
 - `ohostest-full.log`: the raw output of the whole run (only the command header line was rewritten).
 - `analyze-full.txt`: per-case summary: counts, the five slowest cases and the sum of case times.
-- `run-summary.txt`: freshness check, install, device state, run and result lines.
+- `run-summary.txt`: freshness check, install, device state, run and result lines. The published copy omits one line that names an internal lock tag; the original is `device-run.txt` in `raw-sha256.txt`.
 - `build-summary.txt`, `hap-sha256.txt`, `hap-entries.txt`, `hap-mtime.txt`: build provenance.
 - `install-app.txt`, `install-test.txt`, `uninstall-before.txt`, `device.txt`: install and device state.
 - `language-check.txt`: result of the localization check.
+- `language-check-device.txt`, `language-after-run.png`, `language-layout.json`: result of the device check (readings, picture, layout dump).
 - `raw-sha256.txt`: the hash of each original file before private paths were replaced by words; the device log buffer is not published (too large), only its hash is listed.
 - `SHA256SUMS.txt`: the hash of each published file.
